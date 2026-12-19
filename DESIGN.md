@@ -78,3 +78,14 @@ Base: paleta oficial de la Biblia de Arte 32×32 (`docs/06_Produccion_y_MVP/Bibl
 
 - Grafo de relaciones y línea de tiempo (colores por facción ya definidos).
 - Selector manual de tema (hoy sigue al sistema).
+
+## Landing (`/`): excepción de estilo
+
+La landing es el cartel del juego y **rompe a propósito** las reglas «sin gradientes ni sombras difusas» de la wiki. Todo su CSS vive en `src/app/landing.css` bajo `.landing`; no debe filtrarse a `/wiki`.
+
+- **Siempre oscura** (tokens redefinidos en `.landing`), con luces de sirena rojo `--siren-r` / azul `--siren-b` y ámbar de acento.
+- **Tipografía:** titulares en Anton (`next/font/google`, autoalojada en build, clase `.display`); cuerpo en la pila del sistema.
+- **Formas:** secciones en bandas inclinadas (`clip-path`, `.sec--panel|siren` + `--down|--up`), tarjetas de esquinas cortadas (`.cut` / `Cut`), octógono con borde cónico giratorio en el hero, escalera de carrera, bento de distritos, cintas en marquesina, cinta de precaución.
+- **Movimiento:** aparición al hacer scroll (`Reveal`), inclinación 3D (`Tilt`), contadores (`Counter`), paralaje del hero (`HeroStage`), barra de progreso y enlace activo en la cabecera. Botones (`.btn`) con barrido de brillo, escala y flecha en hover.
+- **Accesibilidad:** con `prefers-reduced-motion` todo queda estático y visible; sin JS el contenido sigue visible (`@media (scripting: none)`); las formas decorativas son `aria-hidden`.
+- **Sin spoilers:** las reglas de contenido de `src/config/site.ts` siguen vigentes.
