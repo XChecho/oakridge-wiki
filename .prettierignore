@@ -1,0 +1,5 @@
+content/
+out/
+.next/
+pnpm-lock.yaml
+public/
