@@ -16,6 +16,10 @@
    {
     "file": "char_prota_retrato_serio.png",
     "label": "serio"
+   },
+   {
+    "file": "char_prota_civil_retrato_neutral.png",
+    "label": "civil neutral"
    }
   ],
   "sprite": null

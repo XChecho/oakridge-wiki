@@ -1,11 +1,11 @@
-"""Genera public/og.png (512x512): retrato del protagonista ampliado con vecino más cercano (8x)
+"""Genera public/og.png (512x512): retrato del protagonista ampliado con vecino más cercano (4x)
 sobre fondo --bg. Solo stdlib. Uso: python3 scripts/make-og.py"""
 import struct, zlib, pathlib
 
 SRC = pathlib.Path('public/personajes/protagonista/char_prota_retrato_serio.png')
 OUT = pathlib.Path('public/og.png')
 BG = (18, 22, 29)
-SCALE = 8
+SCALE = 4
 
 data = SRC.read_bytes()
 assert data[:8] == b'\x89PNG\r\n\x1a\n'

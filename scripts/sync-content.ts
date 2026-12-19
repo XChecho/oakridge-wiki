@@ -71,31 +71,51 @@ function loadLore(): Lore {
   return JSON.parse(JSON.stringify(lore)) as Lore;
 }
 
+/** Archivos PNG de la carpeta; si existe `v2/` (arte más detallado), sus archivos sustituyen a los de la raíz. */
+function sourceFiles(srcDir: string): Map<string, string> {
+  const map = new Map<string, string>();
+  for (const dir of [srcDir, path.join(srcDir, 'v2')]) {
+    if (!fs.existsSync(dir)) continue;
+    for (const f of fs.readdirSync(dir)) {
+      if (f.endsWith('.png') && fs.statSync(path.join(dir, f)).isFile()) {
+        map.set(f, path.join(dir, f));
+      }
+    }
+  }
+  return map;
+}
+
 function collectPortraits(folder: string): { portraits: Portrait[]; sprite: string | null } {
   const srcDir = path.join(SOURCE, 'assets', 'personajes', folder);
   if (!fs.existsSync(srcDir)) return { portraits: [], sprite: null };
   const outDir = path.join(OUT_PUBLIC, folder);
-  const files = fs.readdirSync(srcDir).filter((f) => f.endsWith('.png'));
+  const files = sourceFiles(srcDir);
   const portraits: Portrait[] = [];
   let sprite: string | null = null;
-  for (const f of files.sort()) {
+  for (const f of [...files.keys()].sort()) {
     const isPortrait = /retrato/i.test(f);
     const isSprite = /idle_down\.png$/i.test(f);
     if (!isPortrait && !isSprite) continue;
     fs.mkdirSync(outDir, { recursive: true });
-    fs.copyFileSync(path.join(srcDir, f), path.join(outDir, f));
+    fs.copyFileSync(files.get(f) as string, path.join(outDir, f));
     if (isPortrait) {
-      const label =
+      const base =
         f
           .replace(/\.png$/i, '')
           .split('retrato')
           .pop()
           ?.replace(/^_/, '') || 'base';
+      // Los retratos de ropa civil se distinguen de los de uniforme.
+      const label = /_civil_/i.test(f) ? `civil ${base}` : base;
       portraits.push({ file: f, label });
     } else {
       sprite = f;
     }
   }
+  // Uniforme primero: los consumidores usan `portraits[0]` como retrato principal.
+  portraits.sort(
+    (a, b) => Number(a.label.startsWith('civil')) - Number(b.label.startsWith('civil')),
+  );
   return { portraits, sprite };
 }
 
