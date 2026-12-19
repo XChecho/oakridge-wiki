@@ -84,7 +84,7 @@ export default async function CharacterPage({ params }: { params: Promise<Params
             <dt className="text-muted font-mono text-xs tracking-wide uppercase">Facción</dt>
             <dd>
               {gang ? (
-                <Link href={`/pandillas/${gang.k}/`}>
+                <Link href={`/wiki/pandillas/${gang.k}/`}>
                   <FactionBadge faction={c.f} label={factionName} />
                 </Link>
               ) : (
@@ -104,7 +104,10 @@ export default async function CharacterPage({ params }: { params: Promise<Params
                 return (
                   <li key={`${id}-${label}`}>
                     {target ? (
-                      <Link href={`/personajes/${target}/`} className="text-accent font-semibold">
+                      <Link
+                        href={`/wiki/personajes/${target}/`}
+                        className="text-accent font-semibold"
+                      >
                         {name}
                       </Link>
                     ) : (
@@ -134,12 +137,12 @@ export default async function CharacterPage({ params }: { params: Promise<Params
           className="mt-10 flex justify-between gap-4 text-sm"
         >
           {prev && (
-            <Link href={`/personajes/${prev.entry.slug}/`} className="panel lift px-3 py-2">
+            <Link href={`/wiki/personajes/${prev.entry.slug}/`} className="panel lift px-3 py-2">
               ← {prev.lore.n}
             </Link>
           )}
           {next && (
-            <Link href={`/personajes/${next.entry.slug}/`} className="panel lift px-3 py-2">
+            <Link href={`/wiki/personajes/${next.entry.slug}/`} className="panel lift px-3 py-2">
               {next.lore.n} →
             </Link>
           )}

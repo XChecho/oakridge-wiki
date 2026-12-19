@@ -34,7 +34,11 @@ export default async function StoryPage({ params }: { params: Promise<Params> })
           {s.who.map((id) => {
             const slug = getCharacterSlugById(id);
             return slug ? (
-              <Link key={id} href={`/personajes/${slug}/`} className="text-accent font-semibold">
+              <Link
+                key={id}
+                href={`/wiki/personajes/${slug}/`}
+                className="text-accent font-semibold"
+              >
                 {getCharacterName(id)}
               </Link>
             ) : (

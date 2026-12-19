@@ -1,11 +1,28 @@
-import type { Metadata } from 'next';
-import { Header } from '@/components/Header';
+import type { Metadata, Viewport } from 'next';
+import { site } from '@/config/site';
 import './globals.css';
 
+export const viewport: Viewport = { themeColor: '#12161d' };
+
 export const metadata: Metadata = {
-  title: { default: 'Oakridge PD — Wiki', template: '%s · Oakridge PD Wiki' },
-  description:
-    'Wiki de consulta de Proyecto A: personajes, pandillas, historias y documentos de diseño del RPG policial Oakridge PD.',
+  ...(site.url ? { metadataBase: new URL(site.url) } : {}),
+  title: { default: `${site.name} — RPG policial 2D pixel art`, template: `%s · ${site.name}` },
+  description: site.description,
+  openGraph: {
+    title: `${site.name} — RPG policial 2D pixel art`,
+    description: site.description,
+    type: 'website',
+    locale: 'es_ES',
+    images: [
+      { url: '/og.png', width: 512, height: 512, alt: 'Retrato del protagonista de Oakridge PD' },
+    ],
+  },
+  twitter: {
+    card: 'summary',
+    title: site.name,
+    description: site.description,
+    images: ['/og.png'],
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -18,13 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Saltar al contenido
         </a>
-        <Header />
-        <main id="contenido" className="mx-auto max-w-6xl px-4 py-8">
-          {children}
-        </main>
-        <footer className="text-muted mx-auto max-w-6xl px-4 py-8 font-mono text-xs">
-          Proyecto A — Oakridge PD. Contenido en revisión: lo marcado «propuesta» no es canon.
-        </footer>
+        {children}
       </body>
     </html>
   );

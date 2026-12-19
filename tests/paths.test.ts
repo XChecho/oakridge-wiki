@@ -18,11 +18,11 @@ describe('slugify / assetFolder', () => {
 
 describe('resolveWikiHref', () => {
   it('enlaza fichas de personajes', () => {
-    expect(resolveWikiHref('Sargento_Vance.md', ctx)).toBe('/personajes/sargento-vance/');
+    expect(resolveWikiHref('Sargento_Vance.md', ctx)).toBe('/wiki/personajes/sargento-vance/');
   });
   it('enlaza documentos relativos con ancla', () => {
     expect(resolveWikiHref('../01_Historia_y_Guion/05_Historias_NPC.md#h', ctx)).toBe(
-      '/docs/01-historia-y-guion/05-historias-npc/#h',
+      '/wiki/docs/01-historia-y-guion/05-historias-npc/#h',
     );
   });
   it('ignora externos, mailto y anclas', () => {

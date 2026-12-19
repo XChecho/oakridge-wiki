@@ -17,7 +17,7 @@ export default function GangsPage() {
         {lore.factions.map((f) => (
           <li key={f.k}>
             <Link
-              href={`/pandillas/${f.k}/`}
+              href={`/wiki/pandillas/${f.k}/`}
               className={clsx('panel lift block h-full border-l-8 p-5', FACTION_CLASS[f.k].border)}
             >
               <p className="text-muted font-mono text-xs tracking-widest uppercase">

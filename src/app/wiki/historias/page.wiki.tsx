@@ -15,7 +15,7 @@ export default function StoriesPage() {
       <ul className="grid gap-4 md:grid-cols-2">
         {lore.stories.map((s) => (
           <li key={s.n}>
-            <Link href={`/historias/${s.n}/`} className="panel lift block h-full p-5">
+            <Link href={`/wiki/historias/${s.n}/`} className="panel lift block h-full p-5">
               <p className="text-muted font-mono text-xs tracking-widest uppercase">
                 {String(s.n).padStart(2, '0')} · {lore.storyTypes[s.tp] ?? s.tp} · {s.ini}
               </p>

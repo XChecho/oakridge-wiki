@@ -103,7 +103,7 @@ export function linkContext(from: string): LinkContext {
 }
 
 export function docHref(entry: DocEntry): string {
-  return `/docs/${entry.segments.join('/')}/`;
+  return `/wiki/docs/${entry.segments.join('/')}/`;
 }
 
 function must<T>(value: T | undefined, what: string): T {

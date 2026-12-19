@@ -83,7 +83,7 @@ export default async function GangPage({ params }: { params: Promise<Params> }) 
               <li key={k + text}>
                 {rival ? (
                   <Link
-                    href={`/pandillas/${k}/`}
+                    href={`/wiki/pandillas/${k}/`}
                     className={clsx('font-bold', FACTION_CLASS[k].text)}
                   >
                     {rival.n}
@@ -114,7 +114,7 @@ export default async function GangPage({ params }: { params: Promise<Params> }) 
             return (
               <li key={m.id} className="panel p-3">
                 {slug ? (
-                  <Link href={`/personajes/${slug}/`} className="text-accent font-bold">
+                  <Link href={`/wiki/personajes/${slug}/`} className="text-accent font-bold">
                     {m.n}
                   </Link>
                 ) : (

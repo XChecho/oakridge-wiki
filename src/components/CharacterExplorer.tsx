@@ -114,7 +114,7 @@ export function CharacterExplorer({ items, factionNames, blocks }: Props) {
           {visible.map((c) => (
             <li key={c.id}>
               <Link
-                href={`/personajes/${c.slug}/`}
+                href={`/wiki/personajes/${c.slug}/`}
                 className="panel lift hover:border-accent flex h-full gap-3 p-3"
               >
                 <div className="border-line size-20 shrink-0 overflow-hidden border-2">

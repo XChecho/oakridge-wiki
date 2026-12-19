@@ -44,9 +44,9 @@ export function resolveWikiHref(href: string, ctx: LinkContext): string | null {
   const target = path.normalize(path.join(path.dirname(ctx.from), decodeURI(rawPath)));
   const suffix = hash ? `#${hash}` : '';
   const character = ctx.characterByPath.get(target);
-  if (character) return `/personajes/${character}/${suffix}`;
+  if (character) return `/wiki/personajes/${character}/${suffix}`;
   if (target.endsWith('.md')) {
-    return `/docs/${target.replace(/\.md$/i, '').split('/').map(slugify).join('/')}/${suffix}`;
+    return `/wiki/docs/${target.replace(/\.md$/i, '').split('/').map(slugify).join('/')}/${suffix}`;
   }
   return null;
 }

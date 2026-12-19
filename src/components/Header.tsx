@@ -1,17 +1,17 @@
 import Link from 'next/link';
 
 const NAV = [
-  { href: '/personajes/', label: 'Personajes' },
-  { href: '/pandillas/', label: 'Pandillas' },
-  { href: '/historias/', label: 'Historias' },
-  { href: '/docs/', label: 'Documentos' },
+  { href: '/wiki/personajes/', label: 'Personajes' },
+  { href: '/wiki/pandillas/', label: 'Pandillas' },
+  { href: '/wiki/historias/', label: 'Historias' },
+  { href: '/wiki/docs/', label: 'Documentos' },
 ];
 
 export function Header() {
   return (
     <header className="border-line bg-surface/95 sticky top-0 z-20 border-b-2 backdrop-blur">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
-        <Link href="/" className="font-mono text-sm font-bold tracking-widest uppercase">
+        <Link href="/wiki/" className="font-mono text-sm font-bold tracking-widest uppercase">
           <span className="text-amber">★</span> Oakridge PD{' '}
           <span className="text-muted">/ wiki</span>
         </Link>
@@ -26,6 +26,12 @@ export function Header() {
             </Link>
           ))}
         </nav>
+        <Link
+          href="/"
+          className="text-muted hover:text-accent ml-auto font-mono text-xs tracking-wide uppercase"
+        >
+          ← Sitio del juego
+        </Link>
       </div>
     </header>
   );

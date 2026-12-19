@@ -30,7 +30,7 @@ export default async function DocPage({ params }: { params: Promise<Params> }) {
   return (
     <article>
       <nav className="text-muted mb-4 font-mono text-xs tracking-wide uppercase">
-        <Link href="/docs/" className="hover:text-accent">
+        <Link href="/wiki/docs/" className="hover:text-accent">
           Documentos
         </Link>{' '}
         / {doc.section}
