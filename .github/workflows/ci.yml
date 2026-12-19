@@ -16,3 +16,5 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm test
       - run: pnpm build
+      - name: Build público (solo landing)
+        run: NEXT_PUBLIC_WIKI=off pnpm build && NEXT_PUBLIC_WIKI=off pnpm check:links
