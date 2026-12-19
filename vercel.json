@@ -1,5 +1,4 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "pnpm install --frozen-lockfile --ignore-scripts",
-  "buildCommand": "NEXT_PUBLIC_WIKI=off pnpm build"
+  "installCommand": "pnpm install --frozen-lockfile --ignore-scripts"
 }
