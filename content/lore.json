@@ -1,0 +1,4277 @@
+{
+ "chars": [
+  {
+   "id": "01",
+   "n": "Protagonista",
+   "al": "Placa #408",
+   "ed": 25,
+   "rol": "Oficial novato → Senior",
+   "f": "opd",
+   "b": "A",
+   "mvp": 1,
+   "look": "Personalizable. Uniforme azul de patrulla, placa #408; ropa civil desde el armario.",
+   "bio": "Único personaje sin pasado fijo. Ingresa a la Academia con un trasfondo elegible y el resto de su historia lo escriben las decisiones del jugador.",
+   "cv": [
+    "Antes de la Academia — oficio previo: paramédico, mecánico/conductor o estudiante de derecho",
+    "Invierno, Año 0 — ingresa a la Academia del Condado de Oakridge",
+    "Graduación — recibe placa #408, $500 y la Patrulla 04"
+   ],
+   "mot": "Construir una carrera limpia. La doble reputación (Comisaría y Ciudad) decide qué tipo de policía llega a ser.",
+   "sec": "Ninguno fijo. Propuesta: cada trasfondo abre un vínculo personal oculto (paramédico → Nora Hayes, mecánico → Sam Morales, derecho → Ortiz o Thorne).",
+   "rel": [
+    [
+     "03",
+     "FTO y mentor"
+    ],
+    [
+     "02",
+     "Jefe directo"
+    ],
+    [
+     "04",
+     "Voz por radio"
+    ],
+    [
+     "06",
+     "Rival de promoción"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Aprende criterio de llamados con Vance"
+    ],
+    [
+     "A2–3",
+     "Autonomía; cae el primer capo y aparece el vacío de poder"
+    ],
+    [
+     "A4–5",
+     "Corrupción interna y decisión sobre el Examen de Detective"
+    ]
+   ],
+   "q": "Placa 408, en servicio.",
+   "hook": "Eje de todo el juego. Su tablero de hilos es la mecánica que enlaza a las cinco facciones."
+  },
+  {
+   "id": "02",
+   "n": "Arthur Miller",
+   "al": "El Capitán",
+   "ed": 54,
+   "rol": "Jefe de Comisaría",
+   "f": "opd",
+   "b": "A",
+   "mvp": 1,
+   "look": "Camisa blanca, bigote canoso, taza de café siempre a mano.",
+   "bio": "Veterano honesto por obstinación, atrapado entre la presión política del alcalde y su propia placa.",
+   "cv": [
+    "22 — se gradúa en la misma promoción que Harlan Cole",
+    "35 — capitán joven del OPD; rechaza una oferta de Holloway para «modernizar» las estadísticas",
+    "46 — empieza a notar que los reportes de droga de Cole desaparecen",
+    "54 — entrega tu placa #408 en el auditorio de la Academia"
+   ],
+   "mot": "Que la comisaría sobreviva a esta administración sin perder su honor.",
+   "sec": "Sospecha de Cole desde hace años y nunca actuó: no tenía pruebas y le tenía afecto. Lo carga como culpa.",
+   "rel": [
+    [
+     "05",
+     "Antiguo amigo; hoy su mayor duda"
+    ],
+    [
+     "27",
+     "Quien lo presiona"
+    ],
+    [
+     "03",
+     "Su hombre de confianza"
+    ],
+    [
+     "25",
+     "Desconfía de su prensa"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Evalúa tu progreso al cierre de cada estación"
+    ],
+    [
+     "A3",
+     "Cede ante Holloway e infla arrestos; nace la cultura de chivos expiatorios"
+    ],
+    [
+     "A4–5",
+     "Con pruebas sólidas rompe con Cole"
+    ]
+   ],
+   "q": "Las cosas raras siempre empiezan pequeñas.",
+   "hook": "Evaluaciones estacionales y decisión final de arresto contra Cole."
+  },
+  {
+   "id": "03",
+   "n": "Marcus Vance",
+   "al": "El Sargento",
+   "ed": 42,
+   "rol": "FTO / Instructor",
+   "f": "opd",
+   "b": "A",
+   "mvp": 1,
+   "look": "Uniforme azul impecable, aviadores en el bolsillo, cicatriz en el antebrazo izquierdo. Revisa los neumáticos antes de subir.",
+   "bio": "Mentor cínico que enseña con dureza porque ya enterró a un compañero. Protocolo, papeleo y fuerza progresiva son su religión.",
+   "cv": [
+    "24 — entra al OPD; forma pareja con Daniel Brandt",
+    "32 — Operación Lantern Street: Brandt muere; el expediente desaparece (nuevo)",
+    "33 — deja la calle y pasa a instruir en la Academia",
+    "42 — te asigna a la Patrulla 04"
+   ],
+   "mot": "Que el novato vuelva a casa vivo.",
+   "sec": "Investiga por su cuenta quién filtró Lantern Street. Ya sospecha de Cole y no lo dice sin pruebas.",
+   "rel": [
+    [
+     "05",
+     "Lo sospecha"
+    ],
+    [
+     "07",
+     "Quien guarda el archivo"
+    ],
+    [
+     "16",
+     "Sobrino distanciado"
+    ],
+    [
+     "11",
+     "Forense que firmó el caso Brandt"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "FTO a tiempo completo; te enseña a leer la calle"
+    ],
+    [
+     "A2–3",
+     "Patrulla otro sector; café en el Diner"
+    ],
+    [
+     "A4",
+     "Se une a la investigación contra Cole"
+    ],
+    [
+     "A5",
+     "Su cierre personal con Brandt"
+    ]
+   ],
+   "q": "No vienen a ser héroes de acción; vienen a volver a casa vivos.",
+   "hook": "Su amistad desbloquea conducción avanzada y las primeras pistas de la red del Año 1."
+  },
+  {
+   "id": "04",
+   "n": "Elena Cruz",
+   "al": "Control",
+   "ed": 29,
+   "rol": "Despachadora de radio",
+   "f": "opd",
+   "b": "A",
+   "mvp": 1,
+   "look": "Moño alto con lápiz, polo azul claro, diadema de radio; notas adhesivas en cada monitor.",
+   "bio": "La voz de cada kilómetro de patrulla. Memoria fotográfica para placas y registros; calma en el caos.",
+   "cv": [
+    "22 — se lesiona la rodilla en la Academia y pierde su plaza de patrulla",
+    "23 — entra al despacho y memoriza el mapa de Oakridge en tres meses",
+    "28 — nota un registro corregido a mano y calla; lo guarda en un cajón",
+    "29 — cubre el turno diurno"
+   ],
+   "mot": "Que ninguna unidad entre a ciegas a un llamado.",
+   "sec": "Tiene copia de registros alterados desde hace un año y no se atrevió a acusar sin prueba.",
+   "rel": [
+    [
+     "14",
+     "Primo; cenan juntos"
+    ],
+    [
+     "01",
+     "Protege a los novatos"
+    ],
+    [
+     "53",
+     "Su canal encriptado es lo único que Liam Mercer no puede escuchar"
+    ],
+    [
+     "05",
+     "Archivos que él revisa"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Contexto extra en llamados"
+    ],
+    [
+     "A2",
+     "Avisa de rumores de eventos Medianos y Grandes"
+    ],
+    [
+     "A3",
+     "Detecta el registro alterado"
+    ],
+    [
+     "A4–5",
+     "Entrega la copia que incrimina a Cole"
+    ]
+   ],
+   "q": "Unidad 04, aquí Control. Tú decides cuál tomas primero.",
+   "hook": "Amistad nivel 3: revisión de registros de radio alterados (hilo Placa Sucia)."
+  },
+  {
+   "id": "05",
+   "n": "Harlan Cole",
+   "al": "El Teniente",
+   "ed": 50,
+   "rol": "Archivo / Asuntos Administrativos",
+   "f": "pla",
+   "b": "A",
+   "mvp": 0,
+   "look": "Uniforme de Teniente siempre impecable, reloj de oro, chaqueta de cuero fuera de turno. Sonrisa de político.",
+   "bio": "Veterano «eficiente y amable» que vende rutas, encubre zonas de fentanilo y fabrica chivos expiatorios para mantener estadísticas perfectas.",
+   "cv": [
+    "28 — promoción de academia con Miller; brilla en papeleo, no en calle",
+    "40 — Lantern Street: avisa a un donante antes del allanamiento y cobra su primer sobre (nuevo)",
+    "41 — asciende a Teniente de Asuntos Administrativos",
+    "46 — controla qué reportes llegan a la fiscalía",
+    "50 — compra y vende horarios, rutas y expedientes"
+   ],
+   "mot": "Llegar a Comisario o a jefe de seguridad privada con estadísticas impecables y los bolsillos llenos.",
+   "sec": "Grabó a Holloway y a Elías para protegerse; la cinta está en una caja de seguridad. Si cae él, caen ellos: por eso lo cuidan.",
+   "rel": [
+    [
+     "02",
+     "Antiguo amigo"
+    ],
+    [
+     "03",
+     "Su deuda de sangre"
+    ],
+    [
+     "27",
+     "Cómplice político"
+    ],
+    [
+     "58",
+     "Mano derecha"
+    ],
+    [
+     "41",
+     "Cobra protección"
+    ],
+    [
+     "48",
+     "Le vende horarios"
+    ]
+   ],
+   "arc": [
+    [
+     "A1–3",
+     "Aliado aparente; te pide tus reportes de droga «para archivarlos»"
+    ],
+    [
+     "A4",
+     "Tus pruebas silenciosas lo acorralan"
+    ],
+    [
+     "A5",
+     "Arresto; intenta huir con apoyo de Mercer"
+    ]
+   ],
+   "q": "¿De verdad vas a manchar la placa de esta comisaría?",
+   "hook": "Antagonista de cierre de la Versión 1. Se enfrenta con registros, no con balas."
+  },
+  {
+   "id": "06",
+   "n": "Mateo Jenkins",
+   "al": "Flash",
+   "ed": 24,
+   "rol": "Oficial novato rival",
+   "f": "opd",
+   "b": "A",
+   "mvp": 0,
+   "look": "Pelo engominado, uniforme planchado, sonrisa pensada para la cámara.",
+   "bio": "Compañero de promoción que busca ascender saltándose el protocolo. Arresta rápido y deja los reportes a medias.",
+   "cv": [
+    "19 — hijo de un concesionario de autos; nunca aprobó nada sin ayuda",
+    "22 — gradúa en el primer tercio de la Academia",
+    "24 — tres arrestos en su primera semana; dos caen por tecnicismo"
+   ],
+   "mot": "Ascender antes que nadie.",
+   "sec": "Su padre pagó favores para que entrara. Teme que se sepa.",
+   "rel": [
+    [
+     "01",
+     "Rival y espejo"
+    ],
+    [
+     "05",
+     "Quien lo recluta"
+    ],
+    [
+     "07",
+     "Lo desprecia"
+    ],
+    [
+     "29",
+     "Thorne le deshace los casos"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Compite por arrestos"
+    ],
+    [
+     "A2",
+     "Una crisis real prueba si el protocolo salva vidas"
+    ],
+    [
+     "A3",
+     "Si no lo frenas, Cole lo suma a la Placa Sucia"
+    ]
+   ],
+   "q": "¿Cuántos llevas esta semana? ¿Dos?",
+   "hook": "Rivalidad de arrestos; su elección es el primer ejemplo de a quién llega Cole."
+  },
+  {
+   "id": "07",
+   "n": "Ray Kowalski",
+   "al": "El archivero",
+   "ed": 59,
+   "rol": "Veterano de escritorio",
+   "f": "opd",
+   "b": "A",
+   "mvp": 0,
+   "look": "Bigote caído, sobrepeso leve, termo con café frío.",
+   "bio": "A seis meses de jubilarse. Solo quiere turnos tranquilos, pero guarda archivos que nadie más tiene.",
+   "cv": [
+    "24 — entra al OPD",
+    "49 — lesión de espalda; lo mandan al archivo",
+    "49 — copia el expediente de Lantern Street antes de que lo borren y lo guarda sin leerlo (nuevo)",
+    "59 — cuenta los días para el retiro"
+   ],
+   "mot": "Llegar a la jubilación sin que nada lo despierte de noche.",
+   "sec": "Sabe que el expediente existe y le da miedo abrirlo: ya vio a quién le quitaron las llaves del archivo antes.",
+   "rel": [
+    [
+     "03",
+     "Le debe una explicación"
+    ],
+    [
+     "05",
+     "Le teme"
+    ],
+    [
+     "06",
+     "Le molesta su prisa"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Cúbrele guardias y llévale café"
+    ],
+    [
+     "A2–3",
+     "Te entrega la llave del archivo antiguo"
+    ],
+    [
+     "A4",
+     "Declara si lo cubres"
+    ]
+   ],
+   "q": "Tráeme el café y no preguntes por el sótano.",
+   "hook": "Cadena de amistad que abre el archivo de hace 10 años."
+  },
+  {
+   "id": "08",
+   "n": "Priya Nair",
+   "al": "K9",
+   "ed": 30,
+   "rol": "Unidad K9 / Patrulla",
+   "f": "opd",
+   "b": "A",
+   "mvp": 0,
+   "look": "Atlética, trenza larga, chaleco táctico; la acompaña Ceniza, un pastor belga.",
+   "bio": "Compañera confiable en allanamientos desde el Año 2. Lee a las personas igual que Ceniza lee un maletero.",
+   "cv": [
+    "22 — voluntaria en rescate canino",
+    "26 — entra al OPD con Ceniza",
+    "30 — cubre allanamientos de zonas calientes"
+   ],
+   "mot": "Que Ceniza llegue a retirarse viva.",
+   "sec": "Dejó el rescate tras un derrumbe donde no llegó a tiempo.",
+   "rel": [
+    [
+     "01",
+     "Compañera de allanamientos"
+    ],
+    [
+     "09",
+     "Su instructora"
+    ],
+    [
+     "23",
+     "Comparte maleteros con él"
+    ]
+   ],
+   "arc": [
+    [
+     "A2",
+     "Primer allanamiento contigo"
+    ],
+    [
+     "A3",
+     "Ceniza detecta droga en el depósito de grúas"
+    ],
+    [
+     "A5",
+     "Se niega a firmar un informe alterado"
+    ]
+   ],
+   "q": "Ceniza no miente. Las firmas sí.",
+   "hook": "Apoyo K9 en allanamientos y prueba de evidencia sembrada."
+  },
+  {
+   "id": "09",
+   "n": "Gloria Castellanos",
+   "al": "Instructora",
+   "ed": 46,
+   "rol": "Instructora de tiro",
+   "f": "opd",
+   "b": "A",
+   "mvp": 0,
+   "look": "Voz firme, gafas protectoras, orejeras colgando del cuello.",
+   "bio": "Entrena pistola y arma larga en la Academia. Su regla: apuntar es una decisión legal antes que física.",
+   "cv": [
+    "25 — campeona estatal de tiro",
+    "34 — instructora de la Academia",
+    "40 — un disparo justificado en servicio; nunca volvió a la calle"
+   ],
+   "mot": "Que nadie dispare por miedo.",
+   "sec": "Aquel disparo fue legal, pero aún sueña con ello.",
+   "rel": [
+    [
+     "03",
+     "Colega de Academia"
+    ],
+    [
+     "12",
+     "Su cadete más prometedora"
+    ],
+    [
+     "08",
+     "Su exalumna"
+    ]
+   ],
+   "arc": [
+    [
+     "Prólogo",
+     "Módulo 3: pistola y arma larga"
+    ],
+    [
+     "A2",
+     "Cursos avanzados"
+    ],
+    [
+     "A3",
+     "Evalúa a Amy Bell contigo"
+    ]
+   ],
+   "q": "Apuntar es una decisión legal primero.",
+   "hook": "Desbloquea puntería y arma larga."
+  },
+  {
+   "id": "10",
+   "n": "Derek Shaw",
+   "al": "El Nocturno",
+   "ed": 34,
+   "rol": "Patrulla nocturna",
+   "f": "opd",
+   "b": "A",
+   "mvp": 0,
+   "look": "Callado, ojeras permanentes, gabardina de turno.",
+   "bio": "Policía de turno noche que acepta sobres pequeños en esquinas de fentanilo. No es malvado: es uno que debe dinero.",
+   "cv": [
+    "27 — primer divorcio",
+    "31 — deuda de juego",
+    "34 — cobra sobres en esquinas de fentanilo"
+   ],
+   "mot": "Pagar la deuda antes de que se sepa.",
+   "sec": "Mercer lo tiene agarrado con la deuda. Si lo ayudas a salir, es testigo.",
+   "rel": [
+    [
+     "58",
+     "Su contacto"
+    ],
+    [
+     "01",
+     "Te evita"
+    ],
+    [
+     "47",
+     "Cobra a su esquina"
+    ]
+   ],
+   "arc": [
+    [
+     "A2",
+     "Indicios en rondas nocturnas"
+    ],
+    [
+     "A4",
+     "Confronta su deuda"
+    ],
+    [
+     "A5",
+     "Testifica o desaparece"
+    ]
+   ],
+   "q": "Yo solo cubro la esquina.",
+   "hook": "Eslabón menor de la Placa Sucia; rescatable."
+  },
+  {
+   "id": "11",
+   "n": "Samuel Cho",
+   "al": "Dr. Cho",
+   "ed": 49,
+   "rol": "Médico forense",
+   "f": "opd",
+   "b": "A",
+   "mvp": 0,
+   "look": "Bata blanca bajo chaqueta oscura, lupa colgada al cuello.",
+   "bio": "Analiza pureza de fentanilo y balística. Solo dice lo que puede probar.",
+   "cv": [
+    "30 — patólogo en otra ciudad",
+    "39 — asistente del forense de Oakridge cuando se archiva el caso Brandt (nuevo)",
+    "49 — jefe de la sala de autopsias"
+   ],
+   "mot": "Que los muertos hablen en un juicio.",
+   "sec": "Guarda el borrador original del informe de Brandt; el que se firmó fue modificado por un superior.",
+   "rel": [
+    [
+     "22",
+     "Hermano de Brenda"
+    ],
+    [
+     "03",
+     "Vance"
+    ],
+    [
+     "19",
+     "Trabaja con Nora"
+    ]
+   ],
+   "arc": [
+    [
+     "A2",
+     "Te enseña a leer lotes contaminados"
+    ],
+    [
+     "A4",
+     "Entrega el borrador original"
+    ]
+   ],
+   "q": "Dime qué pasó; yo te digo qué lo causó.",
+   "hook": "Peritajes y prueba clave contra Cole."
+  },
+  {
+   "id": "12",
+   "n": "Amy Bell",
+   "al": "La cadete",
+   "ed": 22,
+   "rol": "Recluta del Año 3",
+   "f": "opd",
+   "b": "A",
+   "mvp": 0,
+   "look": "Uniforme nuevo, coleta apretada, libreta de apuntes con fechas subrayadas en amarillo.",
+   "bio": "Cadete entusiasta que entrenas cuando asciendes a Oficial Senior. Anota cada consejo tuyo y cada gesto del Teniente Cole con el mismo cuidado.",
+   "cv": [
+    "20 — hija de una enfermera de turno noche; crece oyendo sirenas desde la ventana",
+    "21 — se inscribe en la Academia el día que cierra el plazo",
+    "22 — ingresa a la Academia; Castellanos la nota por su puntería",
+    "22 — su primer turno es contigo, bajo la mirada de Cole"
+   ],
+   "mot": "Ser tan buena policía como tú o como Vance, y que su madre deje de tener miedo por ella.",
+   "sec": "Admira a Cole y le cuenta cosas que no debería. Él las anota.",
+   "rel": [
+    [
+     "01",
+     "Su entrenador"
+    ],
+    [
+     "05",
+     "Su ídolo y su riesgo"
+    ],
+    [
+     "09",
+     "Su instructora"
+    ],
+    [
+     "06",
+     "Lo que podría llegar a ser"
+    ]
+   ],
+   "arc": [
+    [
+     "A3",
+     "La entrenas; su error con un Miranda te recuerda al tuyo"
+    ],
+    [
+     "A4",
+     "Cole la acerca a ti para saber qué sabes"
+    ],
+    [
+     "A5",
+     "Elige: contarte lo que le preguntó Cole o callar"
+    ]
+   ],
+   "q": "Si hago mal el reporte, ¿alguien sale libre por mi culpa?",
+   "hook": "Espejo del Año 1 del jugador y herramienta involuntaria de Cole."
+  },
+  {
+   "id": "13",
+   "n": "Maya Lin",
+   "al": "Maya",
+   "ed": 33,
+   "rol": "Dueña del Oakridge Diner",
+   "f": "civ",
+   "b": "B",
+   "mvp": 1,
+   "look": "Delantal rojo, libreta de pedidos en el bolsillo.",
+   "bio": "Corazón del barrio. Organiza la Cicloruta Nocturna. Sabe quién entra, con quién y cuánto deja de propina.",
+   "cv": [
+    "20 — hereda el Diner de su madre",
+    "27 — lo abre las 24 horas",
+    "33 — organiza la Cicloruta con Brenda Cho"
+   ],
+   "mot": "Que el barrio no tenga miedo de salir de noche.",
+   "sec": "Paga una cuota mensual a Boris Petrov desde hace dos años y nunca lo ha dicho.",
+   "rel": [
+    [
+     "22",
+     "Co-organiza la Cicloruta"
+    ],
+    [
+     "37",
+     "Su cobrador"
+    ],
+    [
+     "01",
+     "Posible vínculo cercano"
+    ],
+    [
+     "03",
+     "Cliente de café"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Fuente de rumores"
+    ],
+    [
+     "A2",
+     "Confiesa la cuota si confía en ti"
+    ],
+    [
+     "A3",
+     "Ayuda a ubicar a un testigo"
+    ]
+   ],
+   "q": "Siéntate. Hoy invita la casa, mañana me cuentas.",
+   "hook": "Ancla de vida personal y fuente de rumores."
+  },
+  {
+   "id": "14",
+   "n": "Sam Morales",
+   "al": "Tuercas",
+   "ed": 35,
+   "rol": "Mecánico",
+   "f": "civ",
+   "b": "B",
+   "mvp": 1,
+   "look": "Overol con grasa, tatuaje de pistón en el antebrazo.",
+   "bio": "Repara las patrullas del OPD y se niega a troquelar chasis robados. Sabe qué pieza viene de dónde.",
+   "cv": [
+    "17 — aprendiz en el taller de Kovacs; se tatúa el pistón (nuevo)",
+    "19 — se va tras ver cómo troquelan un chasis robado",
+    "25 — abre su propio taller en la Zona Industrial",
+    "35 — repara patrullas y resiste a los Pistones"
+   ],
+   "mot": "Mantener limpio su taller y su apellido.",
+   "sec": "Su tatuaje es de Pistones. Viktor aún lo considera suyo.",
+   "rel": [
+    [
+     "04",
+     "Prima"
+    ],
+    [
+     "33",
+     "Su antiguo jefe"
+    ],
+    [
+     "36",
+     "Excompañera de escuela"
+    ],
+    [
+     "01",
+     "Informante"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Informante sobre autopartes"
+    ],
+    [
+     "A1 Otoño",
+     "Taller vandalizado"
+    ],
+    [
+     "A2",
+     "Testifica contra Kovacs"
+    ]
+   ],
+   "q": "Todo motor habla. El problema es quién lo hace callar.",
+   "hook": "Informante clave del Año 1; secreto del tatuaje."
+  },
+  {
+   "id": "15",
+   "n": "Rosa Delgado",
+   "al": "La Barra",
+   "ed": 38,
+   "rol": "Bartender de El Ancla",
+   "f": "civ",
+   "b": "B",
+   "mvp": 0,
+   "look": "Tatuajes en los brazos, pañuelo oscuro en el pelo.",
+   "bio": "Escucha todo de noche. Obreros, camioneros y policías fuera de servicio hablan frente a ella como si fuera un mueble.",
+   "cv": [
+    "20 — llega a Oakridge con su hermano de 6 años",
+    "28 — compra El Ancla con deudas",
+    "38 — Omar cae en deuda con Toby Reyes"
+   ],
+   "mot": "Sacar a Omar de las deudas sin hundir a la familia.",
+   "sec": "Guarda en el bar un cuaderno con nombres, deudas y favores de clientes.",
+   "rel": [
+    [
+     "44",
+     "Hermano"
+    ],
+    [
+     "16",
+     "Su músico de viernes"
+    ],
+    [
+     "42",
+     "Quien le presta a Omar"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Rumores nocturnos"
+    ],
+    [
+     "A2",
+     "Omar como informante o presa"
+    ],
+    [
+     "A3",
+     "Cuaderno como prueba"
+    ]
+   ],
+   "q": "Aquí nadie miente. Solo se les olvida que me lo dijeron.",
+   "hook": "Fuente de rumores y dilema moral con Omar."
+  },
+  {
+   "id": "16",
+   "n": "Lucas Vance",
+   "al": "Cuerdas",
+   "ed": 23,
+   "rol": "Músico y mesero",
+   "f": "civ",
+   "b": "B",
+   "mvp": 0,
+   "look": "Chaqueta denim, estuche de guitarra.",
+   "bio": "Sobrino distanciado de Marcus Vance. Toca los viernes en El Ancla.",
+   "cv": [
+    "17 — se pelea con su tío y deja la casa",
+    "20 — toca en bares",
+    "23 — presencia un intercambio tras el bar"
+   ],
+   "mot": "Vivir de la música sin deberle nada a su tío.",
+   "sec": "Vio a Eddie Vargas cargando una camioneta tras El Ancla y se calló.",
+   "rel": [
+    [
+     "03",
+     "Tío"
+    ],
+    [
+     "15",
+     "Jefa"
+    ],
+    [
+     "34",
+     "A quien vio"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Testigo clave"
+    ],
+    [
+     "A1 Otoño",
+     "Declarar lo reconcilia con Marcus"
+    ]
+   ],
+   "q": "No quiero ser testigo. Quiero ser el que toca.",
+   "hook": "Declaración que conecta con el secuestro."
+  },
+  {
+   "id": "17",
+   "n": "Ernesto Valdivia",
+   "al": "Don Ernesto",
+   "ed": 68,
+   "rol": "Vecino 3B",
+   "f": "civ",
+   "b": "B",
+   "mvp": 0,
+   "look": "Suéter tejido, bastón de nogal que talló él mismo.",
+   "bio": "Carpintero jubilado que vigila la cuadra desde el balcón. Se queja del volumen de tu radio hasta que te adopta.",
+   "cv": [
+    "16 — aprendiz de carpintero",
+    "40 — taller propio",
+    "65 — enviuda y se jubila"
+   ],
+   "mot": "Compañía sin pedirla.",
+   "sec": "Su hijo mayor se fue tras una estafa que Ernesto no quiso denunciar; el estafador vuelve en Otoño.",
+   "rel": [
+    [
+     "18",
+     "Vecina de abajo"
+    ],
+    [
+     "01",
+     "Su «novato»"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Queja del ruido"
+    ],
+    [
+     "A1 Otoño",
+     "Lo salvas de la estafa"
+    ],
+    [
+     "A2+",
+     "Ojos del bloque"
+    ]
+   ],
+   "q": "Esa camioneta lleva tres noches parada.",
+   "hook": "Alertas sobre autos sospechosos."
+  },
+  {
+   "id": "18",
+   "n": "Sofía Mendoza",
+   "al": "Sofi",
+   "ed": 23,
+   "rol": "Vecina y estudiante",
+   "f": "civ",
+   "b": "B",
+   "mvp": 0,
+   "look": "Mochila médica, ojeras de estudio.",
+   "bio": "Trabaja de noche en una farmacia 24h mientras estudia enfermería.",
+   "cv": [
+    "20 — empieza enfermería",
+    "22 — turno nocturno en la farmacia",
+    "23 — la presionan para desviar insumos"
+   ],
+   "mot": "Terminar la carrera sin deber ni favores.",
+   "sec": "Ya desvió una caja pequeña. Se siente culpable.",
+   "rel": [
+    [
+     "19",
+     "Su modelo a seguir"
+    ],
+    [
+     "17",
+     "Vecino"
+    ],
+    [
+     "45",
+     "Quien la presiona"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Ruta de regreso insegura"
+    ],
+    [
+     "A2",
+     "Presión del Sindicato"
+    ],
+    [
+     "A3",
+     "Testifica"
+    ]
+   ],
+   "q": "Si pierdo este turno, pierdo el semestre.",
+   "hook": "Vida personal y trama del Sindicato."
+  },
+  {
+   "id": "19",
+   "n": "Nora Hayes",
+   "al": "Doctora",
+   "ed": 36,
+   "rol": "Paramédica principal",
+   "f": "civ",
+   "b": "B",
+   "mvp": 0,
+   "look": "Uniforme rojo y azul, cabello corto, guantes en el bolsillo.",
+   "bio": "Llega a choques, sobredosis y tiroteos. Distingue sobredosis reales de simuladas.",
+   "cv": [
+    "24 — residente de emergencias",
+    "30 — paramédica en Oakridge",
+    "36 — alerta sobre lotes contaminados"
+   ],
+   "mot": "Que nadie muera por un lote que se pudo evitar.",
+   "sec": "Hija de Arthur Hayes; no habla con él desde que rechazó ser joyera.",
+   "rel": [
+    [
+     "21",
+     "Padre"
+    ],
+    [
+     "11",
+     "Colega"
+    ],
+    [
+     "18",
+     "Mentora"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Primeros auxilios"
+    ],
+    [
+     "A2",
+     "Lotes contaminados"
+    ],
+    [
+     "A3",
+     "Prueba contra el Sindicato"
+    ]
+   ],
+   "q": "No es una sobredosis. Mira sus pupilas.",
+   "hook": "Detección de lotes y primeros auxilios."
+  },
+  {
+   "id": "20",
+   "n": "Leonard Briggs",
+   "al": "Coach",
+   "ed": 58,
+   "rol": "Entrenador del gimnasio municipal",
+   "f": "civ",
+   "b": "B",
+   "mvp": 0,
+   "look": "Sudadera gris, vendajes en las manos, nariz rota que nunca se arregló.",
+   "bio": "Ex-boxeador honesto que dirige el gimnasio donde entrenas Vigor y Táctica. Cree que cualquiera puede aprender a pegar sin odiar, salvo su propio sobrino.",
+   "cv": [
+    "20 — profesional; pierde la pelea que lo habría llevado a título",
+    "40 — abre el gimnasio municipal con un préstamo",
+    "41 — recibe a su sobrino Dante, de 19, y lo entrena un verano",
+    "50 — Dante es condenado; Leonard no vuelve a visitarlo"
+   ],
+   "mot": "Que alguien salga de su gimnasio sin haber hecho daño a nadie.",
+   "sec": "Sabe dónde está la cabaña familiar donde se esconde Dante y le ha dejado comida allí en dos ocasiones.",
+   "rel": [
+    [
+     "54",
+     "Sobrino"
+    ],
+    [
+     "01",
+     "Alumno"
+    ],
+    [
+     "13",
+     "Come en el Diner de Maya"
+    ]
+   ],
+   "arc": [
+    [
+     "A1–3",
+     "Entrenas con él; te enseña a respirar antes de usar la fuerza"
+    ],
+    [
+     "A4",
+     "Dante escapa: se debate entre protegerlo o ayudarte"
+    ],
+    [
+     "A5",
+     "Te lleva a la cabaña o lo avisa"
+    ]
+   ],
+   "q": "Yo le enseñé a pegar. No supe enseñarle a parar.",
+   "hook": "Pista de la cabaña de Dante y arco de decisión familiar."
+  },
+  {
+   "id": "21",
+   "n": "Arthur Hayes",
+   "al": "El joyero",
+   "ed": 61,
+   "rol": "Joyero del Distrito Central",
+   "f": "civ",
+   "b": "B",
+   "mvp": 0,
+   "look": "Lentes de aumento sobre la frente, chaleco de sastre, pañuelo de seda en el bolsillo.",
+   "bio": "Joyero tradicional del centro que niega pagar extorsión. Víctima de amenaza en el Otoño del Año 1 y del atraco del Año 3.",
+   "cv": [
+    "25 — abre la joyería con un préstamo de su padre",
+    "36 — nace su hija Nora; ella se negó a heredar el negocio",
+    "50 — se niega a pagar «protección» a Boris Petrov",
+    "61 — su tienda es el primer golpe del Terciopelo"
+   ],
+   "mot": "Dejar el negocio intacto y reconciliarse con su hija.",
+   "sec": "Sabe que algunas piezas que le llegan para tasar vienen de lavado. Se niega a mirar de dónde.",
+   "rel": [
+    [
+     "19",
+     "Hija"
+    ],
+    [
+     "52",
+     "Tasador que lo conoce"
+    ],
+    [
+     "37",
+     "Quien lo amenaza"
+    ],
+    [
+     "48",
+     "Quien lo roba"
+    ]
+   ],
+   "arc": [
+    [
+     "A1 Otoño",
+     "Amenaza o secuestro"
+    ],
+    [
+     "A3",
+     "Robo a la joyería"
+    ],
+    [
+     "A3+",
+     "Reconciliación con Nora"
+    ]
+   ],
+   "q": "Una pieza falsa se nota en la luz. Una persona falsa, también.",
+   "hook": "Víctima de dos arcos y pista sobre el lavado del Terciopelo."
+  },
+  {
+   "id": "22",
+   "n": "Brenda Cho",
+   "al": "La coordinadora",
+   "ed": 40,
+   "rol": "Organizadora comunitaria",
+   "f": "civ",
+   "b": "B",
+   "mvp": 0,
+   "look": "Chaleco reflectante, tabla de notas, silbato colgando del cuello.",
+   "bio": "Coordina los partidos barriales del estadio y la Cicloruta Nocturna con Maya Lin. Convierte entusiasmo en dinero y voluntarios.",
+   "cv": [
+    "30 — voluntaria en el comité de vecinos",
+    "36 — dirige el comité barrial",
+    "38 — organiza la primera Cicloruta Nocturna",
+    "40 — consigue fondos para cámaras en esquinas calientes"
+   ],
+   "mot": "Que el barrio financie su propia seguridad y deje de depender de promesas.",
+   "sec": "Le entregó nombres de voluntarios al Teniente Cole «para organizar la seguridad» y nunca sospechó para qué.",
+   "rel": [
+    [
+     "13",
+     "Socia de la Cicloruta"
+    ],
+    [
+     "11",
+     "Hermano"
+    ],
+    [
+     "05",
+     "Quien le sacó nombres"
+    ]
+   ],
+   "arc": [
+    [
+     "A1–2",
+     "Eventos Medianos"
+    ],
+    [
+     "A3",
+     "Cámaras en esquinas calientes"
+    ],
+    [
+     "A4",
+     "Descubre lo de Cole y rompe la libreta"
+    ]
+   ],
+   "q": "Cada cámara es un vecino menos solo.",
+   "hook": "Financia cámaras si cubres bien los eventos Medianos."
+  },
+  {
+   "id": "23",
+   "n": "Al Kowalczyk",
+   "al": "Big Al",
+   "ed": 48,
+   "rol": "Conductor de grúa",
+   "f": "civ",
+   "b": "B",
+   "mvp": 0,
+   "look": "Gorra naranja, chaqueta gruesa de trabajo, linterna siempre en la mano.",
+   "bio": "Remolca los autos de persecuciones y convoyes volcados. Revisa maleteros antes de que lleguen al depósito corrupto de la ciudad.",
+   "cv": [
+    "25 — mecánico de grúas",
+    "40 — contratista del depósito municipal",
+    "46 — nota que ciertos autos llegan con más cosas de las que salen",
+    "48 — empieza a fotografiar maleteros por su cuenta"
+   ],
+   "mot": "Hacer su trabajo sin que lo callen y proteger a su familia.",
+   "sec": "Tiene fotos de tres autos cuya evidencia desapareció en el depósito; no sabe en quién confiar.",
+   "rel": [
+    [
+     "58",
+     "Mercer maneja el depósito"
+    ],
+    [
+     "08",
+     "Comparte maleteros con Priya"
+    ],
+    [
+     "01",
+     "Su contacto de confianza"
+    ]
+   ],
+   "arc": [
+    [
+     "A2–3",
+     "Pistas en autos chocados"
+    ],
+    [
+     "A4",
+     "Prueba de evidencia desaparecida"
+    ],
+    [
+     "A5",
+     "Testigo civil contra Mercer"
+    ]
+   ],
+   "q": "Los autos hablan. Hay que llegar antes que el depósito.",
+   "hook": "Pistas ocultas en maleteros y registro de entradas del depósito."
+  },
+  {
+   "id": "24",
+   "n": "Martha Higgins",
+   "al": "Doña Martha",
+   "ed": 72,
+   "rol": "Dueña de la tienda de la esquina",
+   "f": "civ",
+   "b": "B",
+   "mvp": 0,
+   "look": "Gafas con cadena, delantal floral, calculadora de manivela sobre el mostrador.",
+   "bio": "Primera en reportar hurtos pequeños y niños perdidos. Atiende la esquina más vigilada de Oakwood sin haber estudiado nunca a nadie, y aun así sabe quién debe, quién miente y quién está por caer.",
+   "cv": [
+    "30 — compra la tienda con la liquidación de su esposo, obrero del astillero",
+    "60 — deja de cerrar con llave de día porque «el barrio ya se conoce»",
+    "68 — empieza a anotar placas de autos que no son del barrio",
+    "72 — su libreta de fiados es el censo más completo del vecindario"
+   ],
+   "mot": "Que el barrio no cambie más de lo que ya cambió.",
+   "sec": "Su libreta incluye deudas de gente que hoy trabaja para el Sindicato. Si la entrega, la identifican.",
+   "rel": [
+    [
+     "13",
+     "Amiga de décadas"
+    ],
+    [
+     "17",
+     "Vecino; juegan dominó"
+    ],
+    [
+     "01",
+     "Le guarda el cambio exacto"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Reporta hurtos y un niño perdido"
+    ],
+    [
+     "A3",
+     "Testigo de una venta de esquina"
+    ],
+    [
+     "A4",
+     "Entrega la libreta si el barrio está a salvo"
+    ]
+   ],
+   "q": "Mi tienda no es un banco, pero sé quién debe.",
+   "hook": "Alertas de barrio y testimonio protegido."
+  },
+  {
+   "id": "25",
+   "n": "Claire Bennett",
+   "al": "La periodista",
+   "ed": 31,
+   "rol": "Periodista del Oakridge Chronicle",
+   "f": "ins",
+   "b": "C",
+   "mvp": 0,
+   "look": "Gabardina beige, cámara al cuello, libreta con banda elástica.",
+   "bio": "Expone abusos policiales y ayuda a destapar chivos expiatorios. No le cree a nadie que le sonría demasiado: ni a Cole, ni al alcalde, ni a ti hasta que demuestres lo contrario.",
+   "cv": [
+    "24 — pasante en el Chronicle; cubre sucesos y juzgados",
+    "28 — su primera nota sobre una detención dudosa hace que Holloway pida su despido",
+    "30 — recibe un sobre anónimo con la primera página de un informe forense sobre un policía llamado Brandt (nuevo)",
+    "31 — investiga a Cole sin decírselo a nadie"
+   ],
+   "mot": "Publicar algo que cambie una decisión y no solo una opinión.",
+   "sec": "No sabe quién le envió el sobre. Sospecha de alguien dentro del OPD y teme que sea una trampa.",
+   "rel": [
+    [
+     "32",
+     "Su caso más personal"
+    ],
+    [
+     "02",
+     "Desconfía de él"
+    ],
+    [
+     "05",
+     "Su objetivo silencioso"
+    ],
+    [
+     "28",
+     "Fuente en la fiscalía"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Aparece como contacto fuera de turno"
+    ],
+    [
+     "A3",
+     "Caso Kevin Park"
+    ],
+    [
+     "A4–5",
+     "Publica cuando tengas pruebas firmadas"
+    ]
+   ],
+   "q": "Una nota mal verificada mata más que un sospechoso.",
+   "hook": "Aliada en chivos expiatorios y Placa Sucia."
+  },
+  {
+   "id": "26",
+   "n": "Frank Donovan",
+   "al": "El Carcelero",
+   "ed": 47,
+   "rol": "Oficial penitenciario de Blackwood",
+   "f": "ins",
+   "b": "C",
+   "mvp": 0,
+   "look": "Uniforme gris, llavero pesado que suena antes de que aparezca.",
+   "bio": "Dirige los convoyes y autoriza las visitas a la prisión. Metódico y discreto: sabe exactamente cuántos reos hay y cuántos deberían estar.",
+   "cv": [
+    "25 — guardia raso en Blackwood",
+    "35 — jefe de seguridad de traslados",
+    "45 — pierde a un hombre en un accidente de convoy y se promete no perder otro",
+    "47 — alguien cambia una de sus rutas sin que él lo firme"
+   ],
+   "mot": "Que ningún convoy pierda a un hombre, ni dentro ni fuera de la camioneta.",
+   "sec": "Sospecha que la filtración vino de alguien que él mismo entrenó. Aún no sabe si de Tina Navarro.",
+   "rel": [
+    [
+     "31",
+     "Su informante preferido"
+    ],
+    [
+     "54",
+     "Su fuga"
+    ],
+    [
+     "59",
+     "Su aprendiz sospechosa"
+    ],
+    [
+     "01",
+     "Escolta de convoyes"
+    ]
+   ],
+   "arc": [
+    [
+     "A2",
+     "Convoyes limpios; visitas a Blackwood"
+    ],
+    [
+     "A3",
+     "Fuga de Salgado"
+    ],
+    [
+     "A4",
+     "Emboscada y escape de Dante"
+    ],
+    [
+     "A5",
+     "Su culpa se vuelve pista"
+    ]
+   ],
+   "q": "La ruta no la cambié yo. Eso es lo que me preocupa.",
+   "hook": "Autoriza visitas y convoyes; testigo de la filtración."
+  },
+  {
+   "id": "27",
+   "n": "Richard Holloway",
+   "al": "El Alcalde",
+   "ed": 56,
+   "rol": "Alcalde de Oakridge",
+   "f": "ins",
+   "b": "C",
+   "mvp": 0,
+   "look": "Traje caro, sonrisa de campaña, pin del escudo de la ciudad.",
+   "bio": "Vende Oakridge como «ciudad segura» para atraer inversión. Quiere cifras limpias de arrestos y no pregunta de dónde salen.",
+   "cv": [
+    "35 — concejal por Oakwood; recibe su primera donación grande de una constructora (nuevo)",
+    "47 — gana la alcaldía con el lema «Oakridge no se detiene»",
+    "52 — empieza a pedir reportes mensuales de arrestos por distrito",
+    "56 — busca la reelección y el favor de Cole"
+   ],
+   "mot": "Reelegirse sin que nada manche su ciudad ejemplar.",
+   "sec": "Cole tiene una grabación suya con Elías Vance pidiéndole «arreglar una prueba». Se sabe cómplice y no se atreve a soltarlo.",
+   "rel": [
+    [
+     "05",
+     "Cómplice político"
+    ],
+    [
+     "02",
+     "A quien presiona"
+    ],
+    [
+     "60",
+     "Financiador"
+    ],
+    [
+     "25",
+     "Su pesadilla"
+    ]
+   ],
+   "arc": [
+    [
+     "A1–2",
+     "Presiona por cifras"
+    ],
+    [
+     "A3",
+     "Miller cede; sube la cultura de chivos expiatorios"
+    ],
+    [
+     "A4–5",
+     "Pierde el control cuando cae su red"
+    ]
+   ],
+   "q": "Los números son la única verdad que el público lee.",
+   "hook": "Presión política que alimenta los chivos expiatorios."
+  },
+  {
+   "id": "28",
+   "n": "Vanessa Ortiz",
+   "al": "La Fiscal",
+   "ed": 34,
+   "rol": "Fiscal adjunta del Condado",
+   "f": "ins",
+   "b": "C",
+   "mvp": 0,
+   "look": "Traje sastre azul, portafolios con candado, pelo recogido sin un solo mechón fuera.",
+   "bio": "Fiscal joven que quiere limpiar Oakridge y choca con expedientes que llegan alterados desde la comisaría. Preferiría perder un caso a ganarlo con una prueba falsa.",
+   "cv": [
+    "27 — entra a la fiscalía tras graduarse con honores",
+    "31 — pierde un caso contra un traficante por evidencia desaparecida; empieza a documentar",
+    "33 — el juez Vance-Pryce rechaza una de sus órdenes por falta de pruebas y la respeta por ello",
+    "34 — descubre que tres de sus expedientes fueron editados antes de llegar"
+   ],
+   "mot": "Una condena que se sostenga ante cualquier apelación.",
+   "sec": "Alguien le filtra datos con sobres sin remitente. Cree que es Kowalski, pero no se atreve a preguntarle.",
+   "rel": [
+    [
+     "05",
+     "Su objetivo"
+    ],
+    [
+     "30",
+     "Juez que respeta"
+    ],
+    [
+     "01",
+     "Aliada legal"
+    ],
+    [
+     "25",
+     "Fuente de prensa"
+    ]
+   ],
+   "arc": [
+    [
+     "A2–3",
+     "Casos sólidos o nada"
+    ],
+    [
+     "A4",
+     "Órdenes secretas contra Cole"
+    ],
+    [
+     "A5",
+     "Acusación formal"
+    ]
+   ],
+   "q": "Sin una firma real no hay caso. Y sin caso, no hay justicia.",
+   "hook": "Tramita órdenes de allanamiento en secreto."
+  },
+  {
+   "id": "29",
+   "n": "Julian Thorne",
+   "al": "El Abogado",
+   "ed": 43,
+   "rol": "Abogado defensor del Sindicato",
+   "f": "ins",
+   "b": "C",
+   "mvp": 0,
+   "look": "Traje gris impecable, maletín de cuero, reloj fino de hombre que cobra por minuto.",
+   "bio": "Defensor estrella de Salgado. Revisa cada coma de tus reportes: si olvidas un Miranda o llenas mal una casilla, suelta al sospechoso y se burla en el pasillo.",
+   "cv": [
+    "30 — litigante en el condado vecino",
+    "36 — Salgado lo contrata cuando necesita legitimar sus empresas fachada",
+    "40 — su récord es de 31 liberaciones por tecnicismo",
+    "43 — se vuelve socio del bufete que cobra al Sindicato"
+   ],
+   "mot": "Ganar. No le importa el cliente, le importa el récord.",
+   "sec": "Teme a Salgado de verdad. Si el Sindicato cae, él no sabe cómo vivir sin protección.",
+   "rel": [
+    [
+     "41",
+     "Su cliente y su miedo"
+    ],
+    [
+     "06",
+     "Su víctima favorita"
+    ],
+    [
+     "28",
+     "Su única rival de nivel"
+    ],
+    [
+     "30",
+     "Evita al juez Vance-Pryce"
+    ]
+   ],
+   "arc": [
+    [
+     "A2–3",
+     "Duelo de papeleo; cada falla te lo cobra"
+    ],
+    [
+     "A3",
+     "Pierde prestigio si lo vences con pruebas sólidas"
+    ]
+   ],
+   "q": "Una coma. Basta una coma.",
+   "hook": "Mecánica de papeleo con consecuencia en pasillos."
+  },
+  {
+   "id": "30",
+   "n": "Walter Vance-Pryce",
+   "al": "El Juez",
+   "ed": 64,
+   "rol": "Juez del Juzgado Central",
+   "f": "ins",
+   "b": "C",
+   "mvp": 0,
+   "look": "Toga negra, rostro severo, anteojos de montura metálica que se quita para escuchar.",
+   "bio": "Aprueba allanamientos y valida casos complejos solo con evidencia real. No tiene lazos con Marcus Vance a pesar del apellido compuesto.",
+   "cv": [
+    "35 — fiscal",
+    "50 — juez; rechaza una orden por presión política",
+    "58 — sentencia a Salgado en una de sus pocas condenas firmes",
+    "64 — incorruptible y por eso poco querido"
+   ],
+   "mot": "Que cada orden que firma pueda leerse en voz alta sin vergüenza.",
+   "sec": "Una vez cedió a una presión y el acusado salió libre. No se lo perdona.",
+   "rel": [
+    [
+     "28",
+     "Fiscal a la que respeta"
+    ],
+    [
+     "29",
+     "Su némesis procesal"
+    ],
+    [
+     "01",
+     "Exige prueba al jugador"
+    ]
+   ],
+   "arc": [
+    [
+     "A2–5",
+     "Firma o rechaza tus allanamientos"
+    ],
+    [
+     "A5",
+     "Sentencia a Cole"
+    ]
+   ],
+   "q": "Muéstreme la prueba. Después hablamos de la sospecha.",
+   "hook": "Autoriza allanamientos."
+  },
+  {
+   "id": "31",
+   "n": "Héctor Navarro",
+   "al": "Tinta",
+   "ed": 39,
+   "rol": "Reo informante en Blackwood",
+   "f": "ins",
+   "b": "C",
+   "mvp": 0,
+   "look": "Tatuajes geométricos en las manos, lentes con cinta, libreta de dibujo.",
+   "bio": "Ex-falsificador de placas que cumple condena en Blackwood. Cambia información por libros de dibujo o por protección frente a los Cuervos.",
+   "cv": [
+    "22 — estudia diseño gráfico un año y abandona",
+    "25 — falsifica matrículas para los Pistones",
+    "34 — lo arrestan en un allanamiento; Tasha Quinn lo reemplaza (nuevo)",
+    "39 — informante de Donovan"
+   ],
+   "mot": "Proteger a su hermana Tina desde adentro.",
+   "sec": "Sabe que Tina es chantajeada con su nombre. No se lo dice a Donovan para no hundirla.",
+   "rel": [
+    [
+     "59",
+     "Su hermana"
+    ],
+    [
+     "26",
+     "Su contacto en Blackwood"
+    ],
+    [
+     "40",
+     "Colega de oficio"
+    ],
+    [
+     "58",
+     "A quien delata en A4"
+    ]
+   ],
+   "arc": [
+    [
+     "A2",
+     "Primera visita"
+    ],
+    [
+     "A3",
+     "Talleres clandestinos de Los Pistones"
+    ],
+    [
+     "A4",
+     "Delata a Mercer"
+    ]
+   ],
+   "q": "Un dibujo por un nombre. Tú eliges cuál.",
+   "hook": "Visitas a la cárcel."
+  },
+  {
+   "id": "32",
+   "n": "Kevin Park",
+   "al": "El mensajero",
+   "ed": 19,
+   "rol": "Chivo expiatorio",
+   "f": "civ",
+   "b": "C",
+   "mvp": 0,
+   "look": "Casco de bici, mochila rota, chamarra de repartidor.",
+   "bio": "Mensajero en bicicleta arrestado con una mochila que supuestamente tenía fentanilo. Su captura cierra rápido un caso que Cole quiere archivar.",
+   "cv": [
+    "17 — deja la escuela para pagar la renta de su madre",
+    "18 — reparte paquetes por la zona centro",
+    "19 — un policía cambia su mochila en un retén; lo arrestan"
+   ],
+   "mot": "Probar que es inocente antes de que su madre lo crea culpable.",
+   "sec": "Vio la cara del policía que le cambió la mochila y no se atreve a decirlo.",
+   "rel": [
+    [
+     "25",
+     "Aliada"
+    ],
+    [
+     "45",
+     "Quien lo contrató sin saber"
+    ],
+    [
+     "58",
+     "Su captor"
+    ]
+   ],
+   "arc": [
+    [
+     "A3",
+     "Si investigas con Claire, descubres la mochila cambiada"
+    ],
+    [
+     "A4",
+     "Exonerado o perdido"
+    ]
+   ],
+   "q": "Yo solo entregaba pizzas. Se lo juro.",
+   "hook": "Caso modelo de chivo expiatorio."
+  },
+  {
+   "id": "33",
+   "n": "Viktor Kovacs",
+   "al": "El Chasis",
+   "ed": 44,
+   "rol": "Jefe de Los Pistones de Hierro",
+   "f": "pis",
+   "b": "D",
+   "mvp": 0,
+   "look": "Corpulento, chaqueta de cuero sin mangas, cicatriz en la ceja, guantes sin dedos.",
+   "bio": "Ex-corredor clandestino que convirtió el cierre del astillero en peaje. Pragmático; solo es brutal cuando el negocio lo exige.",
+   "cv": [
+    "22 — corredor clandestino en la carretera oeste",
+    "26 — abre el taller clandestino «El Pistón»; su primer aprendiz es Sam Morales (nuevo)",
+    "33 — cierra el astillero; desarma camiones abandonados",
+    "36 — funda los Pistones de Hierro",
+    "44 — controla muelles, contrabando y un secuestro"
+   ],
+   "mot": "Mantener el peaje del puerto mientras la ciudad se olvida de él.",
+   "sec": "Sigue pagando la renta de El Pistón, vacío. Es lo único que no vendería.",
+   "rel": [
+    [
+     "14",
+     "Aprendiz que se fue"
+    ],
+    [
+     "34",
+     "Su piloto"
+    ],
+    [
+     "37",
+     "Su brazo"
+    ],
+    [
+     "41",
+     "Rival"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Oculto tras sus operadores; los hilos llevan a Eddie"
+    ],
+    [
+     "A1 Otoño",
+     "Secuestro del comerciante"
+    ],
+    [
+     "A2",
+     "Operativo final; sus rutas pasan al Sindicato"
+    ]
+   ],
+   "q": "¿Crees que el puerto funciona con buenas palabras, novato?",
+   "hook": "Jefe final del Año 1."
+  },
+  {
+   "id": "34",
+   "n": "Eddie Vargas",
+   "al": "Turbo",
+   "ed": 26,
+   "rol": "Piloto y lugarteniente",
+   "f": "pis",
+   "b": "D",
+   "mvp": 0,
+   "look": "Chaqueta racing oscura, gorra, guantes de conducción con las puntas gastadas.",
+   "bio": "Conduce las camionetas negras sin placas. Su captura entrega las pistas hacia Viktor, y es el primer rostro que el jugador persigue.",
+   "cv": [
+    "18 — carreras clandestinas en la carretera norte",
+    "22 — Viktor lo recluta tras verlo ganar a un auto tres veces más potente",
+    "24 — se encarga de las camionetas negras",
+    "26 — lo ven cargando una camioneta tras El Ancla"
+   ],
+   "mot": "Ser el mejor piloto de Oakridge, aunque sea para la peor gente.",
+   "sec": "Quiere salirse y no sabe cómo sin que Viktor lo mate.",
+   "rel": [
+    [
+     "33",
+     "Su jefe"
+    ],
+    [
+     "16",
+     "Testigo de su carga"
+    ],
+    [
+     "40",
+     "Su falsificadora"
+    ]
+   ],
+   "arc": [
+    [
+     "A1 Verano",
+     "Primera persecución"
+    ],
+    [
+     "A1 Otoño",
+     "Captura: la bodega vieja"
+    ]
+   ],
+   "q": "Si me encuentras, es porque dejé que me encontraras.",
+   "hook": "Persecución paralela y cadena de pistas."
+  },
+  {
+   "id": "35",
+   "n": "Bruno Silva",
+   "al": "Gato",
+   "ed": 32,
+   "rol": "Ladrón de autopartes",
+   "f": "pis",
+   "b": "D",
+   "mvp": 0,
+   "look": "Ropa oscura, palanca metálica en la mochila, zapatos de suela blanda.",
+   "bio": "Roba de noche en estacionamientos de Suburbios y Centro. Es silencioso y rápido; su único fallo es sentimental.",
+   "cv": [
+    "20 — primer arresto por robo de radios",
+    "28 — se une a Los Pistones",
+    "32 — cuarenta robos en un año"
+   ],
+   "mot": "Pagar el tratamiento de su madre.",
+   "sec": "Su madre vive en Oakwood y cree que es repartidor nocturno.",
+   "rel": [
+    [
+     "36",
+     "Entrega a Carla"
+    ],
+    [
+     "33",
+     "Su jefe"
+    ],
+    [
+     "24",
+     "Su madre compra en la tienda de Martha"
+    ]
+   ],
+   "arc": [
+    [
+     "A1 Primavera",
+     "Robos nocturnos"
+    ],
+    [
+     "A1 Verano",
+     "Captura; abre cadena de hilos"
+    ]
+   ],
+   "q": "Una luz encendida y me voy.",
+   "hook": "Robos de Primavera del Año 1."
+  },
+  {
+   "id": "36",
+   "n": "Carla Méndez",
+   "al": "Llave",
+   "ed": 29,
+   "rol": "Desarmadero clandestino",
+   "f": "pis",
+   "b": "D",
+   "mvp": 0,
+   "look": "Overol azul, guantes de cuero, trenza gruesa.",
+   "bio": "Despieza autos robados en una bodega del muelle. Excompañera de escuela de Sam; sabe más de motores que de personas.",
+   "cv": [
+    "17 — compañera de curso de Sam",
+    "25 — monta un taller que quiebra",
+    "27 — Viktor le ofrece trabajo",
+    "29 — dirige el desarmadero"
+   ],
+   "mot": "Pagar las deudas del taller que perdió.",
+   "sec": "Quiere salirse y teme que Sam ya no le crea.",
+   "rel": [
+    [
+     "14",
+     "Excompañero"
+    ],
+    [
+     "35",
+     "Su proveedor"
+    ],
+    [
+     "33",
+     "Su jefe"
+    ]
+   ],
+   "arc": [
+    [
+     "A1 Verano",
+     "Su bodega aparece en el tablero"
+    ],
+    [
+     "A2",
+     "Allanamiento"
+    ]
+   ],
+   "q": "Todo se desarma si sabes por dónde.",
+   "hook": "Allanamiento a bodega del muelle."
+  },
+  {
+   "id": "37",
+   "n": "Boris Petrov",
+   "al": "Yunque",
+   "ed": 40,
+   "rol": "Matón y cobrador",
+   "f": "pis",
+   "b": "D",
+   "mvp": 0,
+   "look": "Barba espesa, nudillos marcados, abrigo largo.",
+   "bio": "Ejecuta las extorsiones a comerciantes y custodió al comerciante secuestrado en Otoño. No levanta la voz; no necesita.",
+   "cv": [
+    "20 — estibador en el astillero",
+    "30 — queda sin empleo; Viktor lo contrata",
+    "36 — cobra a los primeros negocios de Oakwood",
+    "40 — custodia al secuestrado"
+   ],
+   "mot": "Obedecer sin pensar; así no se carga con nada.",
+   "sec": "Tiene una hija de 9 años que cree que trabaja en el puerto.",
+   "rel": [
+    [
+     "13",
+     "Su cuota mensual"
+    ],
+    [
+     "33",
+     "Su jefe"
+    ],
+    [
+     "21",
+     "Su amenaza de Otoño"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Cobros rutinarios"
+    ],
+    [
+     "A1 Otoño",
+     "Custodia"
+    ],
+    [
+     "A2",
+     "Cae o huye"
+    ]
+   ],
+   "q": "Es solo una cuota. Nadie ha salido herido por pagar.",
+   "hook": "Extorsión a Maya Lin y custodia del secuestrado."
+  },
+  {
+   "id": "38",
+   "n": "Leo Gómez",
+   "al": "Chispa",
+   "ed": 21,
+   "rol": "Vigía y mensajero",
+   "f": "pis",
+   "b": "D",
+   "mvp": 0,
+   "look": "Moto ligera, capucha gris, walkie-talkie barato en la mochila.",
+   "bio": "Avisa cuando entran patrullas a la Zona Industrial. Joven y veloz; la calle es su única escuela.",
+   "cv": [
+    "16 — repartidor de comida",
+    "19 — Eddie le da un walkie",
+    "21 — vigía fijo del muelle"
+   ],
+   "mot": "Ganar respeto que nunca tuvo.",
+   "sec": "Quiere dejar la banda; si te lo dice a tiempo, es testigo.",
+   "rel": [
+    [
+     "33",
+     "Su jefe"
+    ],
+    [
+     "34",
+     "Su ídolo"
+    ],
+    [
+     "04",
+     "Su voz en la radio, sin saberlo"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Vigilancia de muelles"
+    ],
+    [
+     "A1 Otoño",
+     "Persecución a pie"
+    ]
+   ],
+   "q": "Vienen. Dos patrullas por el norte.",
+   "hook": "Persecución a pie en la Zona Industrial."
+  },
+  {
+   "id": "39",
+   "n": "Nino Ferraro",
+   "al": "El Portuario",
+   "ed": 37,
+   "rol": "Enlace portuario",
+   "f": "pis",
+   "b": "D",
+   "mvp": 0,
+   "look": "Impermeable amarillo oscuro, botas de agua, gorro de lana.",
+   "bio": "Mete cajas sin etiqueta en barcos de carga nocturnos. Su silencio es su método.",
+   "cv": [
+    "22 — estibador",
+    "30 — jefe de turno del muelle",
+    "35 — empieza a mover cajas para Viktor",
+    "37 — también para el Sindicato"
+   ],
+   "mot": "Pagar deudas de juego.",
+   "sec": "Trabaja para los Pistones y el Sindicato a la vez: cuando uno cae, el otro lo absorbe.",
+   "rel": [
+    [
+     "33",
+     "Su jefe"
+    ],
+    [
+     "41",
+     "Su segundo cliente"
+    ],
+    [
+     "40",
+     "Sus placas"
+    ]
+   ],
+   "arc": [
+    [
+     "A1",
+     "Cajas sin etiqueta"
+    ],
+    [
+     "A2",
+     "Transición al Sindicato"
+    ]
+   ],
+   "q": "Las cajas no preguntan.",
+   "hook": "Carga nocturna y vacío de poder."
+  },
+  {
+   "id": "40",
+   "n": "Tasha Quinn",
+   "al": "Doble",
+   "ed": 28,
+   "rol": "Falsificadora de placas",
+   "f": "pis",
+   "b": "D",
+   "mvp": 0,
+   "look": "Gafas redondas, chaqueta de cuero, dedos manchados de tinta.",
+   "bio": "Imprime matrículas falsas para las camionetas negras hasta que cae en un allanamiento.",
+   "cv": [
+    "20 — estudia diseño gráfico",
+    "25 — conoce a Héctor Navarro; aprende el oficio de él (nuevo)",
+    "26 — su primer encargo para Viktor",
+    "28 — cae en allanamiento"
+   ],
+   "mot": "Dinero rápido para costear a su hermano pequeño.",
+   "sec": "Conserva una plantilla con las placas de patrullas del OPD. Nadie sabe para qué.",
+   "rel": [
+    [
+     "31",
+     "Su maestro"
+    ],
+    [
+     "34",
+     "Su cliente principal"
+    ],
+    [
+     "33",
+     "Su jefe"
+    ]
+   ],
+   "arc": [
+    [
+     "A1 Verano",
+     "Las placas falsas aparecen en el tablero"
+    ],
+    [
+     "A2",
+     "Allanamiento y caída"
+    ]
+   ],
+   "q": "Una placa es solo un papel con un número.",
+   "hook": "Allanamiento y placas de patrulla clonadas."
+  },
+  {
+   "id": "41",
+   "n": "Mateo Salgado",
+   "al": "El Químico",
+   "ed": 38,
+   "rol": "Jefe del Sindicato Pálido",
+   "f": "sin",
+   "b": "E",
+   "mvp": 0,
+   "look": "Saco oscuro, gafas finas, voz baja y ordenada.",
+   "bio": "Cerebro del fentanilo. Calcula pérdidas legales antes que tiros; opera tras empresas fachada, abogados y chivos expiatorios.",
+   "cv": [
+    "24 — técnico de control de calidad en Calder-Meyer Pharma",
+    "31 — la planta cierra y no recibe liquidación",
+    "32 — sintetiza su primer lote artesanal",
+    "38 — controla las zonas calientes del Centro Sur"
+   ],
+   "mot": "Convertir una ciudad aburrida en un mercado.",
+   "sec": "Teme a Dante Briggs: lo conoció en prisión y sabe de lo que es capaz.",
+   "rel": [
+    [
+     "29",
+     "Su abogado"
+    ],
+    [
+     "05",
+     "Su protector"
+    ],
+    [
+     "45",
+     "Su reclutadora"
+    ],
+    [
+     "33",
+     "Su rival"
+    ]
+   ],
+   "arc": [
+    [
+     "A2",
+     "Se revela tras Toby Reyes"
+    ],
+    [
+     "A3",
+     "Intenta huir en convoy y cae"
+    ]
+   ],
+   "q": "Nadie es culpable si nadie puede probarlo.",
+   "hook": "Jefe final Año 2–3; fuga de convoy."
+  },
+  {
+   "id": "42",
+   "n": "Toby Reyes",
+   "al": "Aguja",
+   "ed": 27,
+   "rol": "Lugarteniente de zonas calientes",
+   "f": "sin",
+   "b": "E",
+   "mvp": 0,
+   "look": "Sudadera holgada, ojeras, tiembla al encender cigarrillos.",
+   "bio": "Coordina las esquinas de venta y la droga en conciertos; huye por callejones. Es adicto y por eso no puede ser jefe.",
+   "cv": [
+    "19 — adicto a las pastillas del Sindicato",
+    "23 — empieza a vender para pagar su dosis",
+    "27 — Salgado lo promueve porque nunca ha traicionado a nadie"
+   ],
+   "mot": "Pagar su dosis sin que lo maten.",
+   "sec": "Presta dinero a Omar Delgado con intereses que sabe impagables.",
+   "rel": [
+    [
+     "44",
+     "Su deudor"
+    ],
+    [
+     "15",
+     "La hermana que lo odia"
+    ],
+    [
+     "41",
+     "Su jefe"
+    ]
+   ],
+   "arc": [
+    [
+     "A2",
+     "Zonas calientes de Centro Sur"
+    ],
+    [
+     "A3",
+     "Concierto; huida"
+    ]
+   ],
+   "q": "No corras. Si corres, se nota.",
+   "hook": "Eslabón entre la calle y la cúpula."
+  },
+  {
+   "id": "43",
+   "n": "Iris Solís",
+   "al": "La Química",
+   "ed": 34,
+   "rol": "Química de laboratorio",
+   "f": "sin",
+   "b": "E",
+   "mvp": 0,
+   "look": "Bata sucia, mascarilla al cuello, guantes de nitrilo azules.",
+   "bio": "Opera el laboratorio oculto en un sótano comercial. La mejor química de la ciudad trabajando para el peor cliente.",
+   "cv": [
+    "24 — graduada con honores",
+    "30 — expulsada de un posgrado por una disputa de patentes",
+    "32 — Salgado le ofrece un laboratorio",
+    "34 — produce lotes a ritmo industrial"
+   ],
+   "mot": "Que alguien reconozca que su fórmula es perfecta.",
+   "sec": "Sabe que sus lotes matan por contaminación. Quiere confesarlo, y teme a Félix Cordero.",
+   "rel": [
+    [
+     "41",
+     "Su jefe"
+    ],
+    [
+     "19",
+     "Quien detecta sus lotes"
+    ],
+    [
+     "46",
+     "Su guardián"
+    ]
+   ],
+   "arc": [
+    [
+     "A2",
+     "El laboratorio aparece"
+    ],
+    [
+     "A3",
+     "Allanamiento; posible testigo"
+    ]
+   ],
+   "q": "La pureza es lo único honesto en este negocio.",
+   "hook": "Allanamiento al laboratorio."
+  },
+  {
+   "id": "44",
+   "n": "Omar Delgado",
+   "al": "Mula",
+   "ed": 24,
+   "rol": "Distribuidor, hermano de Rosa",
+   "f": "sin",
+   "b": "E",
+   "mvp": 0,
+   "look": "Chaqueta vieja, mirada perdida, manos nerviosas.",
+   "bio": "Atrapado por deudas; dilema moral entre arrestarlo o usarlo de testigo.",
+   "cv": [
+    "6 — Rosa lo cría tras la muerte de sus padres",
+    "16 — deja la escuela",
+    "22 — pide un préstamo a Toby",
+    "24 — reparte pastillas para pagar intereses"
+   ],
+   "mot": "Pagar sin que su hermana lo sepa.",
+   "sec": "Quiere contárselo a Rosa. Le da más miedo su decepción que la cárcel.",
+   "rel": [
+    [
+     "15",
+     "Su hermana"
+    ],
+    [
+     "42",
+     "Su acreedor"
+    ],
+    [
+     "01",
+     "Quien decide su destino"
+    ]
+   ],
+   "arc": [
+    [
+     "A2",
+     "Primer encuentro"
+    ],
+    [
+     "A3",
+     "Informante o preso"
+    ]
+   ],
+   "q": "Solo debía hacer una entrega. Solo una.",
+   "hook": "Dilema moral con Rosa Delgado."
+  },
+  {
+   "id": "45",
+   "n": "Sonia Krane",
+   "al": "Blanca",
+   "ed": 31,
+   "rol": "Reclutadora de chivos expiatorios",
+   "f": "sin",
+   "b": "E",
+   "mvp": 0,
+   "look": "Abrigo elegante, tablet, perfume caro.",
+   "bio": "Busca jóvenes desesperados para cargar mochilas trampa y distraer a la OPD.",
+   "cv": [
+    "24 — abogada junior",
+    "28 — despedida por manipular un expediente",
+    "29 — Salgado le paga por diseñar el sistema",
+    "31 — Kevin Park es su cuarta víctima"
+   ],
+   "mot": "Que alguien más cargue con la culpa.",
+   "sec": "Conoce a Cole en persona y le entrega los nombres de los chivos antes del arresto.",
+   "rel": [
+    [
+     "32",
+     "Su víctima"
+    ],
+    [
+     "41",
+     "Su jefe"
+    ],
+    [
+     "05",
+     "Su contacto"
+    ]
+   ],
+   "arc": [
+    [
+     "A2",
+     "Recluta"
+    ],
+    [
+     "A3",
+     "Caso Kevin"
+    ]
+   ],
+   "q": "Todo el mundo vale lo que debe.",
+   "hook": "Cadena de chivos expiatorios."
+  },
+  {
+   "id": "46",
+   "n": "Félix Cordero",
+   "al": "Bala",
+   "ed": 33,
+   "rol": "Guardaespaldas de Salgado",
+   "f": "sin",
+   "b": "E",
+   "mvp": 0,
+   "look": "Traje negro, auricular, pistola oculta.",
+   "bio": "Escolta de confianza. Si Salgado cae, intenta interceptar el convoy.",
+   "cv": [
+    "22 — soldado",
+    "28 — seguridad privada",
+    "31 — Salgado lo contrata",
+    "33 — su jefe vale más vivo que muerto"
+   ],
+   "mot": "Lealtad bien pagada.",
+   "sec": "Cobra doble: también vende información a Cole sobre Salgado.",
+   "rel": [
+    [
+     "41",
+     "Su jefe"
+    ],
+    [
+     "43",
+     "A quien vigila"
+    ],
+    [
+     "05",
+     "Su otro pagador"
+    ]
+   ],
+   "arc": [
+    [
+     "A3",
+     "Interceptación del convoy"
+    ]
+   ],
+   "q": "Se paga por callar. Y por llegar a tiempo.",
+   "hook": "Evento mediano: convoy comprometido."
+  },
+  {
+   "id": "47",
+   "n": "Javi Morales",
+   "al": "Cero",
+   "ed": 20,
+   "rol": "Vendedor de esquina",
+   "f": "sin",
+   "b": "E",
+   "mvp": 0,
+   "look": "Gorro tejido, mochila cruzada, zapatillas desatadas.",
+   "bio": "Personaje recurrente en la liberación diaria de zonas calientes. No es pariente de Sam.",
+   "cv": [
+    "16 — abandona la escuela",
+    "18 — empieza a vender",
+    "20 — esquina fija de Centro Sur"
+   ],
+   "mot": "Sobrevivir hasta el próximo mes.",
+   "sec": "Tiene un hermano menor al que quiere mantener lejos de la calle.",
+   "rel": [
+    [
+     "10",
+     "Le paga sobres"
+    ],
+    [
+     "42",
+     "Su jefe de zona"
+    ],
+    [
+     "01",
+     "Lo arrestas más de una vez"
+    ]
+   ],
+   "arc": [
+    [
+     "A2–3",
+     "Esquina fija; cada arresto baja el control de la banda"
+    ]
+   ],
+   "q": "Yo solo estoy parado aquí.",
+   "hook": "Mecánica diaria de zonas calientes."
+  },
+  {
+   "id": "48",
+   "n": "Nadia Sterling",
+   "al": "La Coleccionista",
+   "ed": 36,
+   "rol": "Jefa de La Banda del Terciopelo",
+   "f": "ter",
+   "b": "F",
+   "mvp": 0,
+   "look": "Traje sastre oscuro, cronómetro de bolsillo, guantes de cuero.",
+   "bio": "Ex-auditora de seguridad convertida en ladrona de guante blanco. Estudia los horarios de patrullaje y planea cada golpe a la décima de segundo.",
+   "cv": [
+    "24 — auditora en Aegis Civic Systems, contratista del Ayuntamiento (nuevo)",
+    "30 — documenta fallas graves y la despiden",
+    "31 — pierde la demanda",
+    "33 — recluta su célula",
+    "36 — primer golpe en Oakridge"
+   ],
+   "mot": "Probar que tenía razón y cobrar cada sistema que fue ignorado.",
+   "sec": "Grabó cada llamada con Cole y las guarda como seguro. Si cae ella, cae él.",
+   "rel": [
+    [
+     "05",
+     "Le compra datos"
+    ],
+    [
+     "49",
+     "Su técnico"
+    ],
+    [
+     "52",
+     "Su lavado"
+    ],
+    [
+     "21",
+     "Su víctima en el Año 3"
+    ]
+   ],
+   "arc": [
+    [
+     "A3",
+     "Joyería, Banco y Museo"
+    ],
+    [
+     "A4",
+     "Captura"
+    ],
+    [
+     "A5",
+     "Sus grabaciones destapan a Cole"
+    ]
+   ],
+   "q": "Cada sistema tiene un horario. Solo hay que saber leerlo.",
+   "hook": "Jefa final del Año 3–4."
+  },
+  {
+   "id": "49",
+   "n": "Marcus Kerr",
+   "al": "Reloj",
+   "ed": 33,
+   "rol": "Lugarteniente y alarmas",
+   "f": "ter",
+   "b": "F",
+   "mvp": 0,
+   "look": "Gafas tácticas, mochila técnica, guantes finos.",
+   "bio": "Experto en alarmas y sensores. Se infiltra en la Comic-Con y desactiva sistemas desde adentro.",
+   "cv": [
+    "22 — técnico de seguridad",
+    "28 — instala alarmas para museos",
+    "31 — Nadia le muestra los fallos que él mismo dejó",
+    "33 — jefe técnico"
+   ],
+   "mot": "Probar que ningún sistema es inviolable.",
+   "sec": "Quiere salirse tras el Museo; las manos le tiemblan desde el primer rehén.",
+   "rel": [
+    [
+     "48",
+     "Su jefa"
+    ],
+    [
+     "53",
+     "Su señal"
+    ],
+    [
+     "21",
+     "Su objetivo"
+    ]
+   ],
+   "arc": [
+    [
+     "A3",
+     "Joyería y Comic-Con"
+    ]
+   ],
+   "q": "Seis segundos. Es todo lo que necesito.",
+   "hook": "Desactivación de sensores desde dentro."
+  },
+  {
+   "id": "50",
+   "n": "Sombra Kael",
+   "al": "Viktor-2 / Sombra",
+   "ed": 35,
+   "rol": "Líder táctico de asalto",
+   "f": "ter",
+   "b": "F",
+   "mvp": 0,
+   "look": "Pasamontañas gris, carabina, paso medido.",
+   "bio": "Ex-militar que controla a los rehenes dentro del Museo y el Banco. No mata civiles salvo orden directa de Nadia.",
+   "cv": [
+    "20 — ejército",
+    "26 — contratista privado",
+    "33 — Nadia lo recluta tras auditar su empresa",
+    "35 — líder táctico"
+   ],
+   "mot": "Ser pagado a tiempo y no cargar muertos.",
+   "sec": "Abandona si se cruza una línea con civiles; Nadia lo sabe y por eso lo controla.",
+   "rel": [
+    [
+     "48",
+     "Su jefa"
+    ],
+    [
+     "51",
+     "Su conductora"
+    ],
+    [
+     "01",
+     "Su adversario táctico"
+    ]
+   ],
+   "arc": [
+    [
+     "A3",
+     "Museo"
+    ],
+    [
+     "A4",
+     "Banco"
+    ]
+   ],
+   "q": "Nadie se mueve. Nadie sale herido.",
+   "hook": "Negociación y táctica en paralelo."
+  },
+  {
+   "id": "51",
+   "n": "Chloe Vance-Noel",
+   "al": "Imán",
+   "ed": 28,
+   "rol": "Conductora de huida",
+   "f": "ter",
+   "b": "F",
+   "mvp": 0,
+   "look": "Chaqueta negra corta, guantes de manejo, auriculares puestos.",
+   "bio": "Conduce autos señuelo para obligar a la táctica en paralelo. Una piloto fría.",
+   "cv": [
+    "18 — carreras de resistencia",
+    "24 — chofer privada",
+    "28 — se une al Terciopelo"
+   ],
+   "mot": "La velocidad como lenguaje.",
+   "sec": "Tiene un vínculo familiar con alguien del OPD; no lo dice.",
+   "rel": [
+    [
+     "48",
+     "Su jefa"
+    ],
+    [
+     "50",
+     "Su equipo táctico"
+    ],
+    [
+     "34",
+     "Rival de volante"
+    ]
+   ],
+   "arc": [
+    [
+     "A3",
+     "Persecuciones de huida"
+    ]
+   ],
+   "q": "Conmigo no hay calle cerrada.",
+   "hook": "Persecuciones con autos señuelo."
+  },
+  {
+   "id": "52",
+   "n": "Arthur Moreau",
+   "al": "Lupa",
+   "ed": 52,
+   "rol": "Tasador de arte y joyas",
+   "f": "ter",
+   "b": "F",
+   "mvp": 0,
+   "look": "Monóculo, barba recortada, estuche de pinzas en el bolsillo interior.",
+   "bio": "Lava las piezas robadas del Museo y la Joyería fuera de Oakridge. Habla con la calma de quien nunca ha visto sangre y siempre la ha cobrado.",
+   "cv": [
+    "30 — tasador de una casa de subastas europea",
+    "42 — lava piezas para clientes privados sin preguntas",
+    "50 — Nadia le presenta una lista de piezas de museo «por tasar»",
+    "52 — se une al Terciopelo"
+   ],
+   "mot": "Poseer en secreto lo que nunca podría comprar.",
+   "sec": "Conserva un catálogo personal de cada pieza que ha lavado, con fecha y comprador. Es una mina de pruebas.",
+   "rel": [
+    [
+     "21",
+     "Su víctima del Año 3"
+    ],
+    [
+     "48",
+     "Su jefa"
+    ],
+    [
+     "49",
+     "Conoce a Kerr"
+    ]
+   ],
+   "arc": [
+    [
+     "A3",
+     "Lavado de las piezas de la joyería"
+    ],
+    [
+     "A4",
+     "Si lo atrapas, entrega el catálogo a cambio de un trato"
+    ]
+   ],
+   "q": "Todo se puede tasar. Todo tiene un precio.",
+   "hook": "Rastro de lavado y catálogo de compradores."
+  },
+  {
+   "id": "53",
+   "n": "Liam Mercer",
+   "al": "Eco",
+   "ed": 29,
+   "rol": "Hackeo y radio",
+   "f": "ter",
+   "b": "F",
+   "mvp": 0,
+   "look": "Auriculares grandes, laptop portátil, vaso de café frío sobre una mochila de cables.",
+   "bio": "Intercepta las frecuencias normales del OPD y se obsesiona con el canal encriptado de Elena.",
+   "cv": [
+    "19 — hacker autodidacta; entra al sistema de su escuela",
+    "25 — radioaficionado; escucha las patrullas de Oakridge por diversión",
+    "29 — Nadia lo recluta tras ver cómo descifra un canal municipal"
+   ],
+   "mot": "El reto de escuchar lo que otros no pueden. Cada canal cerrado es una ofensa.",
+   "sec": "Su hermano mayor Brett es sargento del OPD y también filtra información; ninguno sabe del otro (nuevo).",
+   "rel": [
+    [
+     "04",
+     "Su rival invisible"
+    ],
+    [
+     "58",
+     "Su hermano (nuevo)"
+    ],
+    [
+     "48",
+     "Su jefa"
+    ]
+   ],
+   "arc": [
+    [
+     "A3",
+     "Intercepta radios normales durante los golpes"
+    ],
+    [
+     "A4",
+     "Al caer, revela por casualidad que su hermano filtra datos"
+    ]
+   ],
+   "q": "Todo es frecuencia. Solo hay que encontrar la banda.",
+   "hook": "Frecuencias comprometidas y vía de filtración entre Terciopelo y Placa Sucia."
+  },
+  {
+   "id": "54",
+   "n": "Dante Briggs",
+   "al": "Cuervo",
+   "ed": 41,
+   "rol": "Jefe de Los Cuervos del Bosque",
+   "f": "cue",
+   "b": "G",
+   "mvp": 0,
+   "look": "Parka verde, tatuaje de alas en el cuello, mirada vigilante.",
+   "bio": "Reo de alta peligrosidad fugado en la emboscada a un convoy. Conoce tácticas policiales y tiende trampas en persecuciones.",
+   "cv": [
+    "19 — cazador furtivo en el bosque oeste",
+    "32 — condenado por asalto y secuestro; entra a Blackwood",
+    "38 — hereda el cobro a los reos tras la caída de Salgado",
+    "41 — escapa en la emboscada"
+   ],
+   "mot": "Retomar el monte que le arrebataron.",
+   "sec": "Su tío Leonard sabe dónde está la cabaña familiar. Dante no lo ha matado por cariño.",
+   "rel": [
+    [
+     "20",
+     "Su tío"
+    ],
+    [
+     "26",
+     "Su carcelero"
+    ],
+    [
+     "55",
+     "Su lugarteniente"
+    ],
+    [
+     "41",
+     "Su rival muerto"
+    ]
+   ],
+   "arc": [
+    [
+     "A4",
+     "Fuga y emboscadas"
+    ],
+    [
+     "A5",
+     "Cacería final en el bosque"
+    ]
+   ],
+   "q": "El asfalto es de la placa. El monte, mío.",
+   "hook": "Jefe final del Año 4–5."
+  },
+  {
+   "id": "55",
+   "n": "Rory Hale",
+   "al": "Sombra",
+   "ed": 37,
+   "rol": "Lugarteniente y francotirador",
+   "f": "cue",
+   "b": "G",
+   "mvp": 0,
+   "look": "Poncho camuflado, rifle largo, paso silencioso de cazador viejo.",
+   "bio": "Dirige las emboscadas a convoyes en la carretera del bosque. Tiene paciencia, puntería y una lealtad que no ha cuestionado.",
+   "cv": [
+    "20 — cazador furtivo en el bosque oeste",
+    "30 — condenado por tráfico de pieles y armas",
+    "35 — sale libre; Dante lo espera con una camioneta",
+    "37 — dirige la emboscada al convoy de Donovan"
+   ],
+   "mot": "Lealtad a Dante, que lo sacó de la cárcel y le devolvió un lugar.",
+   "sec": "Quiere dejarlo y volver a cazar sin presas humanas, pero no puede mientras Dante viva.",
+   "rel": [
+    [
+     "54",
+     "Su jefe y su deuda"
+    ],
+    [
+     "26",
+     "Su blanco en la emboscada"
+    ],
+    [
+     "56",
+     "Su compañero de bosque"
+    ]
+   ],
+   "arc": [
+    [
+     "A4",
+     "Emboscada al convoy"
+    ],
+    [
+     "A5",
+     "Puede entregarse si no hay salida"
+    ]
+   ],
+   "q": "Un tiro. Siempre es solo uno.",
+   "hook": "Emboscadas de convoy y persecuciones en bosque."
+  },
+  {
+   "id": "56",
+   "n": "Milo Boone",
+   "al": "Zorro",
+   "ed": 30,
+   "rol": "Secuestrador y rastreador",
+   "f": "cue",
+   "b": "G",
+   "mvp": 0,
+   "look": "Botas cubiertas de lodo, machete y pistola, mirada atenta de animal pequeño.",
+   "bio": "Mueve rehenes entre cabañas abandonadas del Oeste y encuentra a cualquiera que se esconda en el bosque.",
+   "cv": [
+    "18 — guía de caza para turistas",
+    "25 — furtivo de ciervos y pieles",
+    "30 — secuestra a su primera persona por rescate"
+   ],
+   "mot": "Reunir dinero para irse al norte y dejar todo atrás.",
+   "sec": "Cuida a sus rehenes como si fueran su familia; alguno podría convertirse en su testigo.",
+   "rel": [
+    [
+     "54",
+     "Su jefe"
+    ],
+    [
+     "55",
+     "Su compañero"
+    ],
+    [
+     "20",
+     "Conoce al Coach por su sobrino"
+    ]
+   ],
+   "arc": [
+    [
+     "A4–5",
+     "Rehenes en cabañas del Oeste"
+    ]
+   ],
+   "q": "El bosque guarda todo. Hasta a los que no quiere.",
+   "hook": "Operativo de rescate en cabaña."
+  },
+  {
+   "id": "57",
+   "n": "Greta Vance",
+   "al": "Humo (alias falso)",
+   "ed": 34,
+   "rol": "Distribuidora rural",
+   "f": "cue",
+   "b": "G",
+   "mvp": 0,
+   "look": "Pickup vieja, perros guardianes, chaqueta de lana gastada.",
+   "bio": "Vende fentanilo móvil entre suburbios y bosque. Su nombre no es Greta Vance; lo sacó de un obituario para olvidarse del suyo.",
+   "cv": [
+    "20 — vive en una granja familiar",
+    "28 — queda viuda cuando su esposo muere en una deuda",
+    "34 — empieza a repartir para los Cuervos"
+   ],
+   "mot": "Sobrevivir sola con sus perros y sin deudas.",
+   "sec": "Su nombre real figura en una orden de arresto de otro condado; si la rescatas, se convierte en testigo.",
+   "rel": [
+    [
+     "54",
+     "Su jefe"
+    ],
+    [
+     "17",
+     "Es cliente de un vecino de Ernesto"
+    ]
+   ],
+   "arc": [
+    [
+     "A4–5",
+     "Repartos en camioneta por Suburbios"
+    ]
+   ],
+   "q": "Yo solo entrego. No pregunto, y nadie me pregunta.",
+   "hook": "Células móviles de distribución."
+  },
+  {
+   "id": "58",
+   "n": "Brett Mercer",
+   "al": "El Sargento",
+   "ed": 45,
+   "rol": "Policía corrupto",
+   "f": "pla",
+   "b": "G",
+   "mvp": 0,
+   "look": "Uniforme pulcro, mirada vacía, anillo de graduación.",
+   "bio": "Mano derecha de Cole en el turno noche; desaparece evidencias del depósito de comisaría.",
+   "cv": [
+    "25 — entra al OPD",
+    "38 — deja la calle por el depósito",
+    "38 — entra a la Placa Sucia",
+    "45 — controla el depósito"
+   ],
+   "mot": "Dinero y estatus sin mancharse las manos.",
+   "sec": "Su hermano Liam trabaja para Nadia (nuevo).",
+   "rel": [
+    [
+     "05",
+     "Su jefe"
+    ],
+    [
+     "10",
+     "Su subordinado"
+    ],
+    [
+     "53",
+     "Su hermano (nuevo)"
+    ],
+    [
+     "23",
+     "Quien desconfía de él"
+    ]
+   ],
+   "arc": [
+    [
+     "A4",
+     "Evidencia desaparecida"
+    ],
+    [
+     "A5",
+     "Delatado por Tinta"
+    ]
+   ],
+   "q": "Esto nunca estuvo aquí.",
+   "hook": "Pruebas sembradas y evidencia robada."
+  },
+  {
+   "id": "59",
+   "n": "Tina Navarro",
+   "al": "La agente",
+   "ed": 28,
+   "rol": "Policía chantajeada",
+   "f": "pla",
+   "b": "G",
+   "mvp": 0,
+   "look": "Uniforme nuevo, ojeras, anillo en el pulgar que gira sin parar.",
+   "bio": "Joven agente que filtra rutas bajo amenaza contra su hermano en Blackwood; rescatable si la ayudas.",
+   "cv": [
+    "22 — Academia",
+    "26 — entra al OPD",
+    "28 — Mercer le muestra una carpeta: «tu hermano no sale vivo»"
+   ],
+   "mot": "Proteger a su hermano.",
+   "sec": "Todo lo que filtró. Va a confesar si alguien le promete protección.",
+   "rel": [
+    [
+     "31",
+     "Su hermano"
+    ],
+    [
+     "26",
+     "Quien sospecha de ella"
+    ],
+    [
+     "58",
+     "Su chantajista"
+    ]
+   ],
+   "arc": [
+    [
+     "A4",
+     "Rescatable"
+    ],
+    [
+     "A5",
+     "Testifica"
+    ]
+   ],
+   "q": "No quería hacerlo. No tuve opción.",
+   "hook": "Rescate emocional."
+  },
+  {
+   "id": "60",
+   "n": "Elías Vance",
+   "al": "Padrino",
+   "ed": 55,
+   "rol": "Empresario y enlace del Ayuntamiento",
+   "f": "pla",
+   "b": "G",
+   "mvp": 0,
+   "look": "Traje caro, anillo de sello, sonrisa amable de quien nunca levanta la voz.",
+   "bio": "Dueño de constructoras que lava dinero de Cole y Holloway. Nadie lo ha acusado de nada y por eso nadie lo vigila.",
+   "cv": [
+    "30 — contratista de obra pública",
+    "40 — su bodega es el blanco de Lantern Street; Cole lo avisa a tiempo (nuevo)",
+    "47 — financia la campaña de Holloway",
+    "55 — su dinero sostiene a la Placa Sucia"
+   ],
+   "mot": "Poder sin rostro. Prefiere ser olvidado a ser temido.",
+   "sec": "Es el único que sabe qué había en la bodega de Lantern Street. Nunca lo ha dicho en voz alta.",
+   "rel": [
+    [
+     "27",
+     "Su aliado político"
+    ],
+    [
+     "05",
+     "Su socio"
+    ],
+    [
+     "03",
+     "Sin saberlo, le debe la muerte de Brandt"
+    ]
+   ],
+   "arc": [
+    [
+     "A3",
+     "Aparece como nombre en una constructora"
+    ],
+    [
+     "A4",
+     "Ortiz sigue el dinero"
+    ],
+    [
+     "A5",
+     "Queda abierto como puente a la Versión 2"
+    ]
+   ],
+   "q": "Todo se construye. Hasta las coartadas.",
+   "hook": "Cabo suelto del final y puente hacia el rol de Detective."
+  }
+ ],
+ "factionMeta": {
+  "opd": {
+   "n": "OPD y Academia",
+   "c": "opd"
+  },
+  "civ": {
+   "n": "Ciudad",
+   "c": "civ"
+  },
+  "ins": {
+   "n": "Instituciones",
+   "c": "ins"
+  },
+  "pis": {
+   "n": "Pistones de Hierro",
+   "c": "pis"
+  },
+  "sin": {
+   "n": "Sindicato Pálido",
+   "c": "sin"
+  },
+  "ter": {
+   "n": "Banda del Terciopelo",
+   "c": "ter"
+  },
+  "cue": {
+   "n": "Cuervos del Bosque",
+   "c": "cue"
+  },
+  "pla": {
+   "n": "Placa Sucia",
+   "c": "pla"
+  }
+ },
+ "blocks": {
+  "A": "Departamento de Policía y Academia",
+  "B": "Vecinos, bar y comercio",
+  "C": "Prensa, ayuntamiento, justicia y prisión",
+  "D": "Los Pistones de Hierro",
+  "E": "El Sindicato Pálido",
+  "F": "La Banda del Terciopelo",
+  "G": "Los Cuervos y la Placa Sucia"
+ },
+ "factions": [
+  {
+   "k": "pis",
+   "n": "Los Pistones de Hierro",
+   "en": "Iron Pistons",
+   "icon": "Piston",
+   "act": [
+    1,
+    2.4
+   ],
+   "lat": null,
+   "lema": "La ciudad nos dejó sin trabajo; ahora cobramos el peaje.",
+   "sintesis": "Obreros desempleados convertidos en mafia de contrabando. Primer jefe del juego.",
+   "origen": [
+    [
+     "Hace 11 años",
+     "Cierran el astillero Harmon & Voss y dos plantas automotrices en un mismo trimestre. Unos 900 empleos del sur desaparecen. (nuevo)"
+    ],
+    [
+     "Hace 9 años",
+     "Viktor Kovacs, corredor clandestino de la carretera oeste, queda sin taller. Desarma camiones abandonados y vende las piezas río abajo."
+    ],
+    [
+     "Hace 8 años",
+     "Primer «peaje»: cobra a transportistas por cruzar la Zona Industrial. Los siete primeros se tatúan el pistón de El Pistón, el viejo taller clandestino de Viktor. De ahí el nombre."
+    ],
+    [
+     "Hace 5 años",
+     "Pasan de las piezas al contrabando: alquilan bodegas del muelle y contratan a un enlace portuario (Nino Ferraro)."
+    ],
+    [
+     "Hace 2 años",
+     "Eddie Vargas aporta las camionetas negras sin placas; Tasha Quinn las matrículas falsas. La cuadrilla se vuelve operación."
+    ],
+    [
+     "Año 1",
+     "Presionan a Sam Morales para troquelar chasis robados. En Otoño secuestran a un comerciante que vio demasiado."
+    ]
+   ],
+   "ideo": "Desprecian a los «trajes» del Distrito Central. Ven a los policías novatos como estorbos ingenuos y a sí mismos como la única autoridad real del puerto: quien trabaja ahí, paga. No se consideran criminales, sino cobradores de una deuda que la ciudad les debe.",
+   "tiers": [
+    [
+     "Cabeza",
+     "Viktor Kovacs. No se deja ver hasta que el tablero de hilos está lleno."
+    ],
+    [
+     "Lugartenientes",
+     "Eddie Vargas en calle y carreras; Boris Petrov en cobro y fuerza."
+    ],
+    [
+     "Operadores",
+     "Bruno Silva (robos), Carla Méndez (desarmadero), Nino Ferraro (puerto), Tasha Quinn (placas)."
+    ],
+    [
+     "Base",
+     "Mecánicos presionados, estibadores por encargo y vigías como Leo Gómez."
+    ]
+   ],
+   "terr": "Zona Industrial, Muelles y Carretera Oeste.",
+   "delitos": "Robo de autopartes, contrabando en bodegas, carreras clandestinas, extorsión a comerciantes y primer secuestro del juego (Otoño, Año 1).",
+   "firma": "Camionetas negras sin placas, tatuaje de pistón en la muñeca, walkie-talkies baratos y cajas sin etiqueta.",
+   "visual": "Naranja óxido, negro grasa, cromo gastado. Símbolo: pistón cruzado con llave inglesa.",
+   "riv": [
+    [
+     "sin",
+     "Su venta callejera atrae patrullas a los muelles y espanta las cargas del contrabando."
+    ],
+    [
+     "14",
+     "Sam Morales se niega a troquelar chasis; Viktor lo considera todavía suyo por el tatuaje."
+    ],
+    [
+     "opd",
+     "Subestiman al novato; su arrogancia es el primer hilo."
+    ]
+   ],
+   "caida": "Al caer Kovacs, los muelles se calman unas semanas. Sus bodegas y rutas quedan sin dueño y el Sindicato Pálido las absorbe: es el primer ejemplo del vacío de poder.",
+   "hilos": [
+    "Camioneta negra repetida en reportes de distintos distritos (Verano)",
+    "Cajas sin etiqueta y robos de medicamentos veterinarios en la Zona Industrial (Primavera)",
+    "Eddie Vargas capturado revela la bodega vieja del puerto",
+    "Testigos del secuestro: Lucas Vance y Rosa Delgado (Otoño)"
+   ],
+   "miembros": [
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+   ]
+  },
+  {
+   "k": "sin",
+   "n": "El Sindicato Pálido",
+   "en": "Pale Syndicate",
+   "icon": "Pill",
+   "act": [
+    2,
+    4
+   ],
+   "lat": [
+    1.4,
+    2
+   ],
+   "lema": "Solo vendemos alivio en una ciudad aburrida.",
+   "sintesis": "Empresa fría del fentanilo. Si cae alguien, que pague el eslabón más débil.",
+   "origen": [
+    [
+     "Hace 7 años",
+     "La planta farmacéutica Calder-Meyer cierra. Mateo Salgado, técnico de control de calidad con 14 años de servicio, queda sin liquidación. (nuevo)"
+    ],
+    [
+     "Hace 6 años",
+     "Sintetiza su primer lote artesanal de pastillas «de diseño» y las pasa a distribuidores callejeros. Contacta al abogado Julian Thorne."
+    ],
+    [
+     "Hace 4 años",
+     "Contrata a la química Iris Solís y monta un laboratorio en el sótano de un local del Centro Sur."
+    ],
+    [
+     "Hace 3 años",
+     "Sonia Krane diseña el sistema de chivos expiatorios: mochilas trampa que cargan jóvenes endeudados."
+    ],
+    [
+     "Hace 2 años",
+     "Primer pacto con el Teniente Harlan Cole: pagan por protección de ciertas esquinas."
+    ],
+    [
+     "Año 2",
+     "Absorben las rutas vacías de los Pistones y abren zonas calientes en Centro Sur y Muelles."
+    ]
+   ],
+   "ideo": "Opera como empresa. Calculan pérdidas legales antes que tiros y asumen que cada vendedor es reemplazable. Salgado solo piensa en rendimiento: si un chivo cae, cae el más débil; si cae un lugarteniente, hay abogado. La ideología no es calle sino contabilidad.",
+   "tiers": [
+    [
+     "Cúpula oculta",
+     "Mateo Salgado y los abogados (Julian Thorne)."
+    ],
+    [
+     "Coordinación",
+     "Toby Reyes (zonas calientes) y Félix Cordero (seguridad)."
+    ],
+    [
+     "Producción",
+     "Iris Solís, en el laboratorio del sótano."
+    ],
+    [
+     "Reclutamiento",
+     "Sonia Krane, que fabrica los chivos expiatorios."
+    ],
+    [
+     "Base",
+     "Vendedores desechables: Javi Morales, Omar Delgado y adictos con deuda."
+    ]
+   ],
+   "terr": "Zonas Calientes del Centro Sur y Muelles (venta diaria de fentanilo); conciertos.",
+   "delitos": "Distribución masiva de fentanilo y pastillas, intimidación a testigos, uso constante de chivos expiatorios y fugas coordinadas en convoyes.",
+   "firma": "Sin tatuajes ni colores. Sudaderas grises, mochilas idénticas, ventas a plena luz del día. Sobredosis agrupadas en un barrio señalan un lote nuevo.",
+   "visual": "Gris plomizo, verde farmacia, blanco hospital sucio. Símbolo: una gota dentro de un círculo.",
+   "riv": [
+    [
+     "pis",
+     "Chocan por las bodegas del puerto; después heredan sus rutas."
+    ],
+    [
+     "cue",
+     "Guerra abierta por quién cobra a los reos de Blackwood y por las rutas huérfanas."
+    ],
+    [
+     "pla",
+     "Pacto con Cole: protección a cambio de pagos. Salgado sabe que Cole puede venderlo."
+    ],
+    [
+     "ter",
+     "El Terciopelo los desprecia por ruidosos y sin clase."
+    ]
+   ],
+   "caida": "Al caer, Salgado intenta fugarse en convoy (evento Mediano de alta tensión). Sus rutas quedan expuestas y los reos de Blackwood sin protector: nacen Los Cuervos del Bosque.",
+   "hilos": [
+    "Esquinas con movimiento constante (lo enseña Vance en el Año 1)",
+    "Mochilas con droga plantada: Kevin Park",
+    "Sobredosis agrupadas: Nora Hayes marca los lotes contaminados",
+    "Thorne como termómetro: cada papeleo fallido lo hace más fuerte",
+    "Visitas a Blackwood con Tinta Navarro"
+   ],
+   "miembros": [
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47"
+   ]
+  },
+  {
+   "k": "ter",
+   "n": "La Banda del Terciopelo",
+   "en": "Velvet Crew",
+   "icon": "Watch",
+   "act": [
+    3,
+    5
+   ],
+   "lat": [
+    2,
+    3
+   ],
+   "lema": "Si los bancos roban con papeles, nosotros lo hacemos con cronómetro.",
+   "sintesis": "Célula profesional de golpes de alto perfil. Eventos Grandes con rehenes y negociación.",
+   "origen": [
+    [
+     "Hace 6 años",
+     "Nadia Sterling, auditora de seguridad en la contratista Aegis Civic Systems, documenta fallas graves en alarmas del Museo y del Banco. La despiden y la silencian con un acuerdo de confidencialidad. (nuevo)"
+    ],
+    [
+     "Hace 5 años",
+     "Pierde la demanda. Conserva una libreta con planos y los tiempos de respuesta de la ciudad."
+    ],
+    [
+     "Hace 4 años",
+     "Prueba de concepto: vulnera un depósito vacío solo para demostrar que podía. Nadie lo investiga."
+    ],
+    [
+     "Hace 3 años",
+     "Recluta a Marcus Kerr (alarmas), Sombra Kael (táctica) y Chloe Vance-Noel (conducción). Nadie conoce el nombre real del otro."
+    ],
+    [
+     "Hace 2 años",
+     "Primeros golpes fuera de Oakridge. Arthur Moreau lava las piezas."
+    ],
+    [
+     "Hace 1 año",
+     "Contacta a Harlan Cole y le compra los horarios de cambio de turno. Graba cada llamada como seguro."
+    ],
+    [
+     "Año 3",
+     "Comienzan los Eventos Grandes en el Distrito Central."
+    ]
+   ],
+   "ideo": "Evitan matar civiles si pueden negociar, pero usan amenazas reales con rehenes para ganar tiempo. Desprecian a las bandas callejeras. Cada golpe es un argumento: la ciudad dejó sus sistemas en manos de quien no los entiende, y ellos solo cobran la lección.",
+   "tiers": [
+    [
+     "Líder",
+     "Nadia Sterling, que decide el reloj de cada golpe."
+    ],
+    [
+     "Técnicos",
+     "Marcus Kerr (alarmas) y Liam Mercer (radio y hackeo)."
+    ],
+    [
+     "Táctico",
+     "Sombra Kael, control de rehenes."
+    ],
+    [
+     "Huida",
+     "Chloe Vance-Noel y autos señuelo."
+    ],
+    [
+     "Lavado",
+     "Arthur Moreau, fuera de Oakridge."
+    ]
+   ],
+   "terr": "Distrito Central (zona financiera) y Suburbios Norte.",
+   "delitos": "Robo a la Joyería, Toma de Rehenes en el Museo y Robo al Banco (Eventos Grandes); infiltración en la Comic-Con.",
+   "firma": "Autos señuelo, trajes oscuros, cronómetros y una tarjeta con la hora exacta del golpe. Comunicaciones limpias.",
+   "visual": "Vino burdeos, negro, dorado envejecido. Símbolo: cronómetro con una carta de póker.",
+   "riv": [
+    [
+     "sin",
+     "Desprecio: consideran al Sindicato ruidoso y sin clase."
+    ],
+    [
+     "cue",
+     "Idem: no comparten rutas ni contactos."
+    ],
+    [
+     "pla",
+     "Compran horarios de turno a Cole, aunque Nadia no confía en él y guarda grabaciones de respaldo."
+    ]
+   ],
+   "caida": "Desmantela los golpes grandes y revela que alguien dentro de la comisaría vendía los tiempos de respuesta. Las grabaciones de Nadia son la mejor prueba contra Cole.",
+   "hilos": [
+    "Tiempos de respuesta anormalmente perfectos en robos",
+    "Frecuencias normales interceptadas, salvo los canales encriptados de Elena",
+    "Sensor de la joyería desactivado desde dentro",
+    "La libreta y las grabaciones de respaldo de Nadia"
+   ],
+   "miembros": [
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53"
+   ]
+  },
+  {
+   "k": "cue",
+   "n": "Los Cuervos del Bosque",
+   "en": "Hollow Crows",
+   "icon": "Feather",
+   "act": [
+    4,
+    6
+   ],
+   "lat": [
+    3,
+    4
+   ],
+   "lema": "El asfalto es de la placa; el bosque y la carretera nocturna son nuestros.",
+   "sintesis": "Guerrilla criminal rural-urbana que nace del vacío del Sindicato. Amenaza armada directa.",
+   "origen": [
+    [
+     "Hace 22 años",
+     "Dante Briggs, de 19, caza furtivamente en el bosque oeste. Su tío Leonard intenta sacarlo del monte con el boxeo."
+    ],
+    [
+     "Hace 9 años",
+     "Condenado por asalto a un transporte y secuestro por rescate. Entra a Blackwood y gana respeto entre reos."
+    ],
+    [
+     "Año 2",
+     "En Blackwood reúne a reos cansados del Sindicato. Rory Hale, ya libre, le hace de afuera."
+    ],
+    [
+     "Año 3",
+     "Cae Salgado y Dante hereda el cobro a los reos y las rutas huérfanas."
+    ],
+    [
+     "Año 4",
+     "Emboscada a un convoy de Frank Donovan: Dante escapa. Reúne ex-reos, cazadores y células sueltas."
+    ],
+    [
+     "Año 4–5",
+     "Pasan de esquinas fijas a camionetas móviles, asaltos a convoyes y secuestros por rescate."
+    ]
+   ],
+   "ideo": "Brutales y paranoicos, operan en movimiento constante. No les interesa la ciudad: les interesa el camino. Dante cree que el territorio no se compra ni se hereda, solo se defiende, y que la placa nunca pasa de la línea de árboles.",
+   "tiers": [
+    [
+     "Cabeza",
+     "Dante Briggs, fugado y con conocimiento táctico policial."
+    ],
+    [
+     "Lugartenientes",
+     "Rory Hale (emboscadas) y Milo Boone (secuestros y rastreo)."
+    ],
+    [
+     "Distribución",
+     "Greta Vance, fentanilo móvil entre suburbios y bosque."
+    ],
+    [
+     "Base",
+     "Vigías de carretera, ex-reos y cazadores."
+    ]
+   ],
+   "terr": "Carretera Rural, Bosque Oeste y Suburbios (reabren zonas ya liberadas).",
+   "delitos": "Células móviles de droga, asaltos armados a convoyes, secuestros por rescate y trampas en persecuciones.",
+   "firma": "Parkas verdes, plumas negras atadas a los retrovisores, camionetas viejas sin luces traseras. Atacan al caer la noche.",
+   "visual": "Verde bosque oscuro, negro pluma, hueso. Símbolo: pluma de cuervo sobre una rama.",
+   "riv": [
+    [
+     "sin",
+     "Guerra con lo que queda del Sindicato en prisión."
+    ],
+    [
+     "opd",
+     "Amenaza directa para el protagonista y para Frank Donovan."
+    ],
+    [
+     "ter",
+     "Desprecio mutuo; no cruzan rutas."
+    ]
+   ],
+   "caida": "Su captura cierra el ciclo de bandas de la Versión 1. El último vacío que deja conecta con el hilo de Elías Vance y el Ayuntamiento, puerta de la Versión 2.",
+   "hilos": [
+    "Camionetas móviles que cambian de ruta cada noche",
+    "Plumas atadas a retrovisores",
+    "Reos de Blackwood que conocen la cabaña familiar (Coach Briggs)",
+    "La filtración de rutas de convoy: ¿quién?"
+   ],
+   "miembros": [
+    "54",
+    "55",
+    "56",
+    "57"
+   ]
+  },
+  {
+   "k": "pla",
+   "n": "La Red de la Placa Sucia",
+   "en": "Dirty Badge Network",
+   "icon": "Badge",
+   "act": [
+    4,
+    6
+   ],
+   "lat": [
+    2,
+    4
+   ],
+   "lema": "Todos miran para otro lado cuando el precio es justo.",
+   "sintesis": "Corrupción interna: filtran rutas, archivan reportes y fabrican chivos expiatorios.",
+   "origen": [
+    [
+     "Hace 10 años",
+     "Operación Lantern Street: Vance y su compañero Daniel Brandt allanan una bodega ligada a Elías Vance, contratista y donante del alcalde. Cole avisó antes y cobra su primer sobre. Brandt muere; el expediente desaparece. (nuevo)"
+    ],
+    [
+     "Hace 9 años",
+     "Holloway llega a concejal con la ayuda de Elías. Cole queda como su enlace en la comisaría."
+    ],
+    [
+     "Hace 7 años",
+     "Brett Mercer, sargento de noche, entra a la red para desaparecer evidencia del depósito."
+    ],
+    [
+     "Hace 5 años",
+     "Nace la cultura de estadísticas perfectas: cada caso incómodo se cierra con un chivo expiatorio."
+    ],
+    [
+     "Año 2",
+     "Pacto con el Sindicato Pálido; Derek Shaw cobra pequeñas coimas."
+    ],
+    [
+     "Año 4",
+     "Tina Navarro es chantajeada para filtrar rutas de convoyes."
+    ]
+   ],
+   "ideo": "Cole no se siente corrupto: se siente administrador. Cree que un sistema con estadísticas perfectas protege a la gente de verdad y que cada sobre es una cuota para sostenerlo. Los demás aceptan por deuda, ambición o miedo.",
+   "tiers": [
+    [
+     "Cabeza",
+     "Harlan Cole, Teniente administrativo."
+    ],
+    [
+     "Brazo operativo",
+     "Brett Mercer, depósito de evidencia y turno noche."
+    ],
+    [
+     "Informantes",
+     "Derek Shaw (menor) y Tina Navarro (chantajeada)."
+    ],
+    [
+     "Enlaces externos",
+     "Alcalde Holloway (favores) y Elías Vance (dinero y constructoras)."
+    ],
+    [
+     "Tentados",
+     "Mateo Jenkins, Amy Bell: potenciales reclutas."
+    ]
+   ],
+   "terr": "Dentro de la Comisaría Central, los juzgados y el Ayuntamiento.",
+   "delitos": "Filtrar rutas de convoyes, desaparecer evidencia de la armería y el depósito, proteger esquinas, sembrar pruebas contra chivos expiatorios.",
+   "firma": "Reportes que llegan corregidos, firmas que no cuadran, evidencia que «nunca estuvo» y estadísticas perfectas.",
+   "visual": "Dorado de reloj, azul uniforme sin una arruga, sombra gris. Símbolo: placa con una grieta.",
+   "riv": [
+    [
+     "03",
+     "Vance: su compañero murió por una filtración de Cole."
+    ],
+    [
+     "02",
+     "Miller: sospecha y no actuó. Si lo hace, la red cae."
+    ],
+    [
+     "25",
+     "Claire Bennett: expone chivos expiatorios y abusos."
+    ],
+    [
+     "28",
+     "Vanessa Ortiz: expedientes alterados llegan a su mesa."
+    ],
+    [
+     "ter",
+     "Cole le vende a Nadia horarios; ella lo graba."
+    ]
+   ],
+   "caida": "Se resuelve con investigación silenciosa, no a tiros. El arresto de Cole cierra los 5 años y abre la Versión 2. Elías Vance queda sin tocar: es el hilo para Detective.",
+   "hilos": [
+    "Registros de radio corregidos a mano (Elena Cruz)",
+    "Informe forense original de Brandt (Dr. Cho)",
+    "El archivo de Lantern Street (Ray Kowalski)",
+    "Rutas de convoy modificadas (Frank Donovan)",
+    "Pruebas plantadas (Kevin Park)"
+   ],
+   "miembros": [
+    "05",
+    "58",
+    "59",
+    "60",
+    "10"
+   ]
+  }
+ ],
+ "graph": {
+  "nodes": {
+   "AYU": {
+    "x": 110,
+    "y": 200,
+    "l": "Ayuntamiento",
+    "c": "ins"
+   },
+   "OPD": {
+    "x": 380,
+    "y": 55,
+    "l": "OPD honesta",
+    "c": "opd"
+   },
+   "pla": {
+    "x": 650,
+    "y": 130,
+    "l": "Placa Sucia",
+    "c": "pla"
+   },
+   "pis": {
+    "x": 90,
+    "y": 365,
+    "l": "Pistones",
+    "c": "pis"
+   },
+   "sin": {
+    "x": 290,
+    "y": 405,
+    "l": "Sindicato",
+    "c": "sin"
+   },
+   "ter": {
+    "x": 540,
+    "y": 325,
+    "l": "Terciopelo",
+    "c": "ter"
+   },
+   "cue": {
+    "x": 690,
+    "y": 390,
+    "l": "Cuervos",
+    "c": "cue"
+   }
+  },
+  "edges": [
+   [
+    "pis",
+    "sin",
+    "war",
+    "Muelles y rutas heredadas"
+   ],
+   [
+    "sin",
+    "cue",
+    "war",
+    "Cobro a reos y rutas"
+   ],
+   [
+    "pla",
+    "sin",
+    "pact",
+    "Protección de esquinas"
+   ],
+   [
+    "pla",
+    "ter",
+    "pact",
+    "Vende horarios"
+   ],
+   [
+    "pla",
+    "AYU",
+    "pact",
+    "Favores políticos"
+   ],
+   [
+    "pla",
+    "OPD",
+    "war",
+    "Vance, Miller, Bennett"
+   ],
+   [
+    "AYU",
+    "OPD",
+    "press",
+    "Exige cifras"
+   ],
+   [
+    "ter",
+    "sin",
+    "scorn",
+    "Desprecio"
+   ],
+   [
+    "ter",
+    "cue",
+    "scorn",
+    "Desprecio"
+   ]
+  ]
+ },
+ "storyTypes": {
+  "pol": "Policía",
+  "bar": "Bar",
+  "vec": "Vecinos",
+  "jus": "Justicia",
+  "com": "Comunidad y comercio",
+  "pri": "Prisión"
+ },
+ "stories": [
+  {
+   "n": 1,
+   "t": "El novato que corre",
+   "who": [
+    "06"
+   ],
+   "tp": "pol",
+   "ini": "Primavera A1",
+   "premisa": "Mateo Jenkins entró contigo a la Academia y mide su valor en arrestos. Detiene rápido, llena mal el papeleo y deja que Thorne le deshaga los casos.",
+   "beats": [
+    "Conocido: compites por arrestos semanales; Vance te recuerda que contar no es lo mismo que cerrar.",
+    "Confianza: en una crisis real Flash olvida el protocolo y alguien sale herido; decides si lo cubres o lo reportas.",
+    "Aliado: aprende y te cubre la espalda, o acepta la oferta de Cole y se vuelve Placa Sucia."
+   ],
+   "dilema": "Reportar a un compañero o cargar con su error.",
+   "premio": "Respaldo en un operativo de Año 3 o un enemigo interno más.",
+   "ignorar": "Cole lo recluta y pasa a ser el rostro joven de la red.",
+   "hilo": "Placa Sucia · Thorne"
+  },
+  {
+   "n": 2,
+   "t": "La llave del archivo",
+   "who": [
+    "07"
+   ],
+   "tp": "pol",
+   "ini": "Verano A1",
+   "premisa": "Ray Kowalski está a seis meses del retiro y guarda el expediente de Lantern Street que todos creen perdido. Nadie sabe que lo copió.",
+   "beats": [
+    "Conocido: le llevas café y cubres sus guardias; te cuenta chistes malos.",
+    "Confianza: te deja ver una caja de objetos viejos con el nombre de Brandt.",
+    "Aliado: te entrega la llave del archivo antiguo si lo cubres frente a Cole."
+   ],
+   "dilema": "Revelar a Vance lo que encontraste antes de tener prueba firme.",
+   "premio": "Acceso al archivo de hace 10 años y la primera pista firme contra Cole.",
+   "ignorar": "Cole manda cerrar el sótano en el Año 3 y el expediente desaparece.",
+   "hilo": "Lantern Street · Vance"
+  },
+  {
+   "n": 3,
+   "t": "La barra de El Ancla",
+   "who": [
+    "15",
+    "44"
+   ],
+   "tp": "bar",
+   "ini": "Primavera A1",
+   "premisa": "Rosa Delgado atiende un bar donde obreros, camioneros y policías fuera de servicio hablan de todo. Su hermano Omar debe dinero a Toby Reyes.",
+   "beats": [
+    "Conocido: rumores nocturnos a cambio de que no hagas escándalo en la barra.",
+    "Confianza: Rosa te confiesa lo de Omar y te pide ayuda sin arrestarlo.",
+    "Aliado: su cuaderno de nombres y deudas se vuelve tu mejor fuente."
+   ],
+   "dilema": "Arrestar a Omar o usarlo como testigo sin hundir a su familia.",
+   "premio": "Rumores de eventos nocturnos y una prueba clave del Sindicato.",
+   "ignorar": "Omar cae en una redada y Rosa deja de hablarte.",
+   "hilo": "Sindicato · Toby Reyes"
+  },
+  {
+   "n": 4,
+   "t": "El músico y el tío",
+   "who": [
+    "16",
+    "03"
+   ],
+   "tp": "bar",
+   "ini": "Verano A1",
+   "premisa": "Lucas Vance toca los viernes en El Ancla y vio a Eddie Vargas cargando una camioneta tras el local. No quiere declarar y menos ante su tío Marcus.",
+   "beats": [
+    "Conocido: una canción pedida a tiempo abre la conversación.",
+    "Confianza: confiesa lo que vio y por qué calla.",
+    "Aliado: declara y se reconcilia con Marcus Vance."
+   ],
+   "dilema": "Proteger al testigo o usarlo ya para cerrar el caso.",
+   "premio": "Declaración clave y un Vance más humano.",
+   "ignorar": "Los Pistones lo amenazan y deja la ciudad.",
+   "hilo": "Pistones · secuestro de Otoño"
+  },
+  {
+   "n": 5,
+   "t": "Los ojos del bloque",
+   "who": [
+    "17"
+   ],
+   "tp": "vec",
+   "ini": "Primavera A1",
+   "premisa": "Don Ernesto Valdivia, carpintero jubilado, se queja del ruido de tu radio. En Otoño un estafador vuelve por sus ahorros.",
+   "beats": [
+    "Conocido: quejas y una puerta que se cierra.",
+    "Confianza: lo salvas de la estafa en Otoño.",
+    "Aliado: se vuelve los ojos del bloque y te avisa de autos sospechosos."
+   ],
+   "dilema": "Ninguno directo; se gana con paciencia y presencia.",
+   "premio": "Alertas de autos sospechosos y un hogar donde volver.",
+   "ignorar": "Pierde los ahorros y su hijo no vuelve.",
+   "hilo": "Vida personal"
+  },
+  {
+   "n": 6,
+   "t": "El turno de Sofía",
+   "who": [
+    "18"
+   ],
+   "tp": "vec",
+   "ini": "Verano A1",
+   "premisa": "Sofía Mendoza trabaja de noche en una farmacia 24h y estudia enfermería. El Sindicato la presiona para desviar insumos.",
+   "beats": [
+    "Conocido: la acompañas a casa tras un turno largo.",
+    "Confianza: confiesa que ya desvió una caja pequeña.",
+    "Aliado: testifica y la farmacia cambia su sistema de inventarios."
+   ],
+   "dilema": "Perdonarle un delito menor para conseguir al proveedor real.",
+   "premio": "Vínculo cercano y prueba del desvío.",
+   "ignorar": "Abandona la carrera o termina como distribuidora.",
+   "hilo": "Sindicato · farmacia"
+  },
+  {
+   "n": 7,
+   "t": "La que llega primero",
+   "who": [
+    "19"
+   ],
+   "tp": "vec",
+   "ini": "Otoño A1",
+   "premisa": "La paramédica Nora Hayes llega a choques y sobredosis. Sabe distinguir una sobredosis real de una simulada.",
+   "beats": [
+    "Conocido: la ayudas en un accidente bajo la lluvia.",
+    "Confianza: te enseña a leer pupilas, labios y temperatura.",
+    "Aliado: te avisa cuando aumentan los lotes contaminados."
+   ],
+   "dilema": "Decidir si reportar un lote o esperar para rastrear al proveedor.",
+   "premio": "Primeros auxilios y alertas del Sindicato.",
+   "ignorar": "Más muertes por lotes contaminados.",
+   "hilo": "Sindicato · Iris Solís"
+  },
+  {
+   "n": 8,
+   "t": "Una coma",
+   "who": [
+    "29"
+   ],
+   "tp": "jus",
+   "ini": "Invierno A1",
+   "premisa": "Julian Thorne revisa cada coma de tus reportes. Si olvidas un Miranda, lo suelta y se burla en el pasillo.",
+   "beats": [
+    "Conocido: libera a un sospechoso por un cargo mal marcado.",
+    "Confianza: te advierte con ironía qué casilla vigilar.",
+    "Aliado: lo vences con pruebas sólidas y pierde prestigio ante el Sindicato."
+   ],
+   "dilema": "Cerrar rápido un caso o completarlo bien.",
+   "premio": "Prestigio y daño al Sindicato.",
+   "ignorar": "Los sospechosos salen y el control de la banda sube.",
+   "hilo": "Sindicato · papeleo"
+  },
+  {
+   "n": 9,
+   "t": "La joyería",
+   "who": [
+    "21"
+   ],
+   "tp": "com",
+   "ini": "Otoño A1",
+   "premisa": "Arthur Hayes lleva cuarenta años en la misma esquina y se niega a pagar «protección». En Otoño del Año 1 recibe una amenaza con una foto de su hija Nora saliendo del hospital; en el Año 3 su joyería es el primer golpe del Terciopelo.",
+   "beats": [
+    "Conocido: patrullas su cuadra y él te ofrece café que nunca aceptas. Reporta una cartera robada que en realidad es una advertencia.",
+    "Confianza: te enseña la bóveda vieja y admite que su alarma lleva años sin actualizarse porque no quiere gastar. Te pide que no se lo cuentes a su hija.",
+    "Aliado: tras la amenaza de Otoño acepta cámaras y cambia horarios. En el Año 3 te avisa de un tasador (Moreau) que preguntó demasiado por sus piezas."
+   ],
+   "dilema": "Convencerlo de pagar la cuota para que su hija esté a salvo, o dejarlo resistir y vigilar la tienda a costa de tu turno.",
+   "premio": "Alarma mejorada, el aviso previo del Año 3 y la reconciliación Hayes padre e hija.",
+   "ignorar": "El atraco del Año 3 llega sin preaviso y hay un rehén.",
+   "hilo": "Pistones (amenaza A1) · Terciopelo (golpe A3)"
+  },
+  {
+   "n": 10,
+   "t": "Cámaras en las esquinas",
+   "who": [
+    "22"
+   ],
+   "tp": "com",
+   "ini": "Primavera A2",
+   "premisa": "Brenda Cho convierte partidos y la Cicloruta Nocturna en dinero y voluntarios. Quiere cámaras en las esquinas calientes, pero cada nombre que anota en su libreta acaba, sin que ella lo sepa, en manos de Cole.",
+   "beats": [
+    "Conocido: cubres el primer partido del estadio; te pide patrullar el tramo de la Cicloruta antes de la salida.",
+    "Confianza: te muestra la libreta de voluntarios con teléfonos y confiesa que Cole la visitó para «ayudar con seguridad».",
+    "Aliado: con tu cobertura reúne fondos para dos cámaras; si le pides cambiar la libreta de manos, protege a los voluntarios de Sonia Krane."
+   ],
+   "dilema": "Dejar que Brenda siga confiando en Cole o romperle esa confianza sin pruebas.",
+   "premio": "Cámaras que bajan el control de la banda en una zona caliente y una red de voluntarios que da testigos.",
+   "ignorar": "Dos voluntarios son abordados por el Sindicato y el comité se disuelve.",
+   "hilo": "Comunidad · Placa Sucia · Sindicato"
+  },
+  {
+   "n": 11,
+   "t": "Un dibujo por un nombre",
+   "who": [
+    "31"
+   ],
+   "tp": "pri",
+   "ini": "Invierno A2",
+   "premisa": "Héctor «Tinta» Navarro dibuja para sobrevivir en Blackwood. Sabe qué talleres falsifican placas y a quién le debe favores su hermana Tina.",
+   "beats": [
+    "Conocido: primera visita con Donovan; solo habla de dibujo y pide un libro de perspectiva.",
+    "Confianza: a cambio del libro te señala dos talleres de Los Pistones y te avisa de un cambio de ruta en un convoy.",
+    "Aliado: cuando Mercer lo presiona, delata el chantaje contra Tina y te da el nombre de quien le da órdenes a ella."
+   ],
+   "dilema": "Proteger a un reo que te ayuda aunque eso retrase un arresto, o usarlo ya y dejarlo expuesto a los Cuervos.",
+   "premio": "Los talleres, la ruta que te salva en el convoy del Año 3 y el testimonio de Tina.",
+   "ignorar": "Los Cuervos lo atacan en el patio y se pierde la única prueba sobre Mercer.",
+   "hilo": "Pistones · Placa Sucia · Tina Navarro"
+  },
+  {
+   "n": 12,
+   "t": "La mochila rota",
+   "who": [
+    "32",
+    "25"
+   ],
+   "tp": "jus",
+   "ini": "Verano A3",
+   "premisa": "Kevin Park, 19, reparte paquetes en bicicleta. En un retén, un policía le cambia la mochila por una con fentanilo. Cole presiona para cerrar el caso rápido y Holloway lo cita como prueba de que la ciudad es segura.",
+   "beats": [
+    "Conocido: el caso parece obvio: mochila, droga, repartidor. El papeleo ya viene firmado.",
+    "Confianza: Claire Bennett muestra que el peso de la mochila no coincide con el acta y que el sello de custodia se rompió antes del retén.",
+    "Aliado: Kevin recuerda la cara del policía; con Elena confirmas que ese retén no estaba registrado."
+   ],
+   "dilema": "Cerrar el caso como piden o reabrirlo y arriesgar tu reputación con la Comisaría.",
+   "premio": "Exoneración, la confianza de Claire y el primer vínculo firme con Mercer.",
+   "ignorar": "Kevin cumple condena, el culpable sigue operando y la reputación ciudadana cae cuando salga la verdad.",
+   "hilo": "Chivos expiatorios · Sonia Krane · Brett Mercer"
+  },
+  {
+   "n": 13,
+   "t": "El tío del Cuervo",
+   "who": [
+    "20",
+    "54"
+   ],
+   "tp": "vec",
+   "ini": "Otoño A4",
+   "premisa": "Coach Briggs dirige el gimnasio donde entrenas Vigor y Táctica. Hace años sacó a su sobrino Dante del bosque a golpes de guantes y no pudo con él. Ahora lo sabe fugado y buscado.",
+   "beats": [
+    "Conocido: entrenas con él después del turno; solo habla de técnica y respiración.",
+    "Confianza: te muestra una foto de Dante a los 17 y te cuenta por qué lo dejó ir.",
+    "Aliado: tras la fuga decide entre llevarte a la cabaña familiar o avisarle a Dante que lo buscas."
+   ],
+   "dilema": "Traicionar a su familia o dejar a un asesino suelto.",
+   "premio": "Ubicación de la cabaña y una conversación con Dante donde el Coach pone la cara.",
+   "ignorar": "Dante recibe el aviso y la cabaña aparece quemada.",
+   "hilo": "Cuervos · Dante Briggs"
+  },
+  {
+   "n": 14,
+   "t": "Una orden de verdad",
+   "who": [
+    "28"
+   ],
+   "tp": "jus",
+   "ini": "Invierno A4",
+   "premisa": "Vanessa Ortiz tiene tres expedientes que llegaron a su mesa con la tinta cambiada y recibe sobres sin remitente. No sabe a quién confiarse en el OPD.",
+   "beats": [
+    "Conocido: te pide verificar la cadena de custodia de un caso del Año 3.",
+    "Confianza: te muestra los tres expedientes alterados y pregunta quién tiene acceso al archivo; solo tres nombres coinciden.",
+    "Aliado: arma contigo una orden de allanamiento secreta al depósito y a la oficina de Cole, firmada por el juez Vance-Pryce."
+   ],
+   "dilema": "Esperar a tener la cadena completa o actuar antes de que Cole borre pruebas.",
+   "premio": "Órdenes de allanamiento válidas y una acusación formal sólida en el Año 5.",
+   "ignorar": "Cole se entera y se adelanta; los expedientes desaparecen.",
+   "hilo": "Placa Sucia · Lantern Street"
+  },
+  {
+   "n": 15,
+   "t": "Antes del depósito",
+   "who": [
+    "23"
+   ],
+   "tp": "com",
+   "ini": "Primavera A2",
+   "premisa": "Big Al remolca autos de persecuciones y convoyes volcados. Lleva años viendo que lo que hay en un maletero a las 3 de la mañana no es lo que figura en el acta a las 9.",
+   "beats": [
+    "Conocido: te llama tras cada choque para que revises el maletero antes de llevarlo al depósito.",
+    "Confianza: te muestra fotos de tres autos que luego «perdieron» sus pruebas.",
+    "Aliado: te entrega un casquillo y el registro de entradas del depósito, firmado por Brett Mercer."
+   ],
+   "dilema": "Arriesgar su trabajo y su familia por entregarte pruebas.",
+   "premio": "Evidencia que no pasa por Mercer y un testigo civil para la investigación del Año 4.",
+   "ignorar": "El depósito hace desaparecer las pruebas y Big Al es despedido.",
+   "hilo": "Placa Sucia · Brett Mercer"
+  },
+  {
+   "n": 16,
+   "t": "Números limpios",
+   "who": [
+    "27",
+    "02"
+   ],
+   "tp": "jus",
+   "ini": "Verano A3",
+   "premisa": "Richard Holloway presenta cada mes un cuadro de arrestos como prueba de que la ciudad es segura y exige a Miller cifras mejores que las del mes anterior. Esa presión es el combustible de los chivos expiatorios.",
+   "beats": [
+    "Conocido: ves a Miller recibir la llamada y salir del despacho con las cifras en la mano.",
+    "Confianza: Miller te confiesa que cedió una vez y firmó un reporte que no debía; te pide cuidado con lo que archivas.",
+    "Aliado: con las pruebas de Kevin, Ortiz y Bennett, Miller se enfrenta a Holloway en una reunión pública y el alcalde pierde el control del relato."
+   ],
+   "dilema": "Ayudar a Miller a enfrentarse al alcalde o cuidar la reputación del OPD.",
+   "premio": "Un Capitán de tu lado y el cierre político de la red.",
+   "ignorar": "Los chivos expiatorios se multiplican y Holloway es reelegido.",
+   "hilo": "Chivos expiatorios · Cole · Holloway"
+  }
+ ],
+ "years": [
+  {
+   "y": 1,
+   "t": "El año del novato",
+   "rango": "Novato (Rookie)",
+   "bandas": "Pistones de Hierro",
+   "resumen": "Patrullas con Vance. Aprendes criterio, persecuciones y papeleo. Los hilos de camionetas negras y cajas sin etiqueta llevan a Viktor Kovacs.",
+   "hitos": [
+    "Primavera: robos de autopartes, medicamentos veterinarios y primeras cajas sin etiqueta.",
+    "Verano: la camioneta negra se repite; Eddie Vargas aparece en persecución.",
+    "Otoño: secuestro del comerciante; Lucas y Rosa son testigos.",
+    "Invierno: operativo final contra Kovacs y evaluación de ascenso."
+   ],
+   "pistas": [
+    "Vance menciona a su compañero Brandt sin dar apellido.",
+    "Kowalski deja una caja de archivo sin etiquetar en el escritorio."
+   ]
+  },
+  {
+   "y": 2,
+   "t": "Autonomía y convoyes",
+   "rango": "Oficial de Patrulla I",
+   "bandas": "Sindicato Pálido (absorbe rutas)",
+   "resumen": "Cae Kovacs; el Sindicato ocupa los muelles. Aparecen las primeras zonas calientes y los convoyes a Blackwood.",
+   "hitos": [
+    "Zonas calientes del Centro Sur con venta diaria.",
+    "Convoyes limpios ~2/semana y visitas a la cárcel.",
+    "Pacto Cole–Sindicato empieza a percibirse.",
+    "Thorne libera sospechosos por tecnicismos."
+   ],
+   "pistas": [
+    "Elena nota un registro de radio corregido.",
+    "Tinta Navarro vende información de talleres clandestinos."
+   ]
+  },
+  {
+   "y": 3,
+   "t": "El primer capo y los chivos",
+   "rango": "Oficial de Patrulla II",
+   "bandas": "Sindicato Pálido → Terciopelo",
+   "resumen": "Cae Salgado (fuga de convoy) y la ciudad enfrenta los primeros golpes grandes del Terciopelo. Nace la cultura de chivos expiatorios.",
+   "hitos": [
+    "Salgado intenta fugarse en convoy.",
+    "Golpes del Terciopelo: Joyería y Comic-Con.",
+    "Caso Kevin Park y cultura de chivos expiatorios.",
+    "Holloway presiona a Miller por cifras."
+   ],
+   "pistas": [
+    "Tiempos de respuesta demasiado perfectos en los robos.",
+    "El depósito de grúas pierde evidencia."
+   ]
+  },
+  {
+   "y": 4,
+   "t": "Corrupción interna",
+   "rango": "Oficial Senior",
+   "bandas": "Terciopelo → Cuervos",
+   "resumen": "Caen Nadia y su célula; sus grabaciones señalan a Cole. Emboscada al convoy: Dante Briggs escapa y nacen los Cuervos.",
+   "hitos": [
+    "Museo y Banco con rehenes.",
+    "Captura de Nadia; grabaciones apuntan a un policía.",
+    "Emboscada de convoy; Dante escapa.",
+    "Tina Navarro, chantajeada, filtra rutas."
+   ],
+   "pistas": [
+    "Doc. original del forense sobre Brandt.",
+    "Ortiz tramita órdenes en secreto."
+   ]
+  },
+  {
+   "y": 5,
+   "t": "El cierre del ciclo",
+   "rango": "Oficial Senior Veterano",
+   "bandas": "Cuervos del Bosque",
+   "resumen": "Cacería de Dante, caída de Cole y puerta a Detective.",
+   "hitos": [
+    "Cacería de Dante en el bosque.",
+    "Pruebas contra Cole.",
+    "Arresto de Cole.",
+    "Examen de Detective y Elías Vance, el cabo suelto."
+   ],
+   "pistas": [
+    "Elías Vance: constructoras y el alcalde.",
+    "Vance cierra su historia con Brandt."
+   ]
+  }
+ ],
+ "threads": [
+  {
+   "n": "Lantern Street",
+   "c": "pla",
+   "p": {
+    "1": "Vance menciona a Brandt.",
+    "2": "Kowalski te da la llave del archivo.",
+    "3": "Elena entrega el registro alterado.",
+    "4": "Dr. Cho entrega el informe original.",
+    "5": "Cole cae."
+   }
+  },
+  {
+   "n": "Chivos expiatorios",
+   "c": "sin",
+   "p": {
+    "2": "Sonia Krane recluta.",
+    "3": "Caso Kevin Park.",
+    "4": "Bennett publica.",
+    "5": "Exoneración."
+   }
+  },
+  {
+   "n": "Convoyes y vacío de poder",
+   "c": "cue",
+   "p": {
+    "2": "Convoyes limpios.",
+    "3": "Fuga de Salgado.",
+    "4": "Emboscada; Dante escapa.",
+    "5": "Cacería."
+   }
+  },
+  {
+   "n": "Sam y el pistón",
+   "c": "pis",
+   "p": {
+    "1": "Presionado por Viktor.",
+    "2": "Testifica; revela el tatuaje.",
+    "3": "Su taller es refugio."
+   }
+  },
+  {
+   "n": "Dinero del Ayuntamiento",
+   "c": "ins",
+   "p": {
+    "1": "Holloway pide cifras.",
+    "3": "Elías aparece en una constructora.",
+    "4": "Ortiz sigue el dinero.",
+    "5": "Elías queda abierto para la V2."
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "t": "Primer café",
+   "ctx": "Año 1, Primavera. Oakridge Diner, tras el primer turno.",
+   "lines": [
+    [
+     "VANCE",
+     "Siéntate. Nadie aprende a ser policía con el estómago vacío."
+    ],
+    [
+     "MAYA",
+     "¿Lo de siempre, Marcus? ¿Y para el novato?"
+    ],
+    [
+     "VANCE",
+     "Café negro. Él aprende rápido."
+    ],
+    [
+     "PROTA",
+     "¿Por qué tanta insistencia con el reporte?"
+    ],
+    [
+     "VANCE",
+     "Porque una coma mal puesta saca a un criminal de la celda antes que tú del turno."
+    ],
+    [
+     "MAYA",
+     "Y porque tuvo un compañero que no volvió. Eso no lo dice él."
+    ],
+    [
+     "VANCE",
+     "(sin mirarla) Maya."
+    ]
+   ],
+   "nota": "Presenta el tono del juego y siembra a Brandt."
+  },
+  {
+   "t": "Déjame esos reportes",
+   "ctx": "Año 2, Invierno. Pasillo de la comisaría.",
+   "lines": [
+    [
+     "COLE",
+     "Buen trabajo hoy, novato. Déjame esos reportes sobre mi mesa; yo me encargo de archivarlos."
+    ],
+    [
+     "PROTA",
+     "Teniente, todavía falta anexar la evidencia."
+    ],
+    [
+     "COLE",
+     "Los reportes de droga siempre sobran. Mientras menos papel, menos abogados."
+    ],
+    [
+     "ELENA",
+     "(por radio, en voz baja) Unidad 04, ¿todo bien?"
+    ],
+    [
+     "COLE",
+     "Control cuida a sus novatos. Me gusta eso."
+    ]
+   ],
+   "nota": "La cara amable de Cole; Elena es la contrapartida."
+  },
+  {
+   "t": "El sótano",
+   "ctx": "Año 2, Verano. Archivo de la comisaría.",
+   "lines": [
+    [
+     "KOWALSKI",
+     "Si Cole pregunta, nunca estuviste aquí."
+    ],
+    [
+     "PROTA",
+     "¿Qué es esto?"
+    ],
+    [
+     "KOWALSKI",
+     "Lo que debí entregar hace diez años. Si Vance lo lee, lo mata. Si lo lee otro, nos mata a todos."
+    ],
+    [
+     "KOWALSKI",
+     "Léelo tú."
+    ]
+   ],
+   "nota": "Desbloquea Lantern Street."
+  },
+  {
+   "t": "Frecuencias",
+   "ctx": "Año 3, Verano. Joyería, antes del golpe.",
+   "lines": [
+    [
+     "KERR",
+     "Seis segundos y el sensor está dormido."
+    ],
+    [
+     "NADIA",
+     "Lo estará mientras el turno cambie. ¿Quién nos dio la hora?"
+    ],
+    [
+     "KERR",
+     "El Teniente."
+    ],
+    [
+     "NADIA",
+     "Que lo grabe Liam. Por si algún día nos hace falta."
+    ]
+   ],
+   "nota": "Muestra la compra de horarios."
+  },
+  {
+   "t": "La última coma",
+   "ctx": "Año 5, Invierno. Sala de reuniones del OPD.",
+   "lines": [
+    [
+     "COLE",
+     "¿De verdad vas a manchar la placa de esta comisaría?"
+    ],
+    [
+     "MILLER",
+     "Ya la manchaste tú, Harlan."
+    ],
+    [
+     "VANCE",
+     "Brandt tenía 29 años."
+    ],
+    [
+     "COLE",
+     "Todos miran para otro lado cuando el precio es justo."
+    ],
+    [
+     "PROTA",
+     "Entonces mírame a mí."
+    ]
+   ],
+   "nota": "Cierre del hilo Lantern Street."
+  }
+ ],
+ "continuity": {
+  "colisiones": [
+   [
+    "Vance",
+    "Marcus Vance (03), Lucas Vance (16), Walter Vance-Pryce (30), Chloe Vance-Noel (51), Greta Vance (57, alias falso), Elías Vance (60). Seis personajes con el mismo apellido, solo dos emparentados.",
+    "Renombrar al menos Walter (Pryce), Chloe (Noel) y Elías para evitar ruido."
+   ],
+   [
+    "Mercer",
+    "Brett Mercer (58) y Liam Mercer (53).",
+    "Propuesta: hermanos. Une Terciopelo con Placa Sucia. Si no, renombrar uno."
+   ],
+   [
+    "Marcus",
+    "Marcus Vance (03) y Marcus Kerr (49).",
+    "Renombrar a Kerr (Mario o Matías)."
+   ],
+   [
+    "Mateo",
+    "Mateo Salgado (41) y Mateo Jenkins (06).",
+    "Renombrar a Jenkins (alias Flash basta)."
+   ],
+   [
+    "Morales",
+    "Sam Morales (14) y Javi Morales (47), sin parentesco.",
+    "Mantener o renombrar a Javi."
+   ],
+   [
+    "Cho",
+    "Samuel Cho (11) y Brenda Cho (22).",
+    "Propuesta: hermanos."
+   ],
+   [
+    "Hayes",
+    "Arthur Hayes (21) y Nora Hayes (19).",
+    "Propuesta: padre e hija. Unifica la lista de 16 historias, que lo llama Sterling-Hayes."
+   ],
+   [
+    "Sombra",
+    "Rory «Sombra» Hale (55) y «Sombra» Kael (50).",
+    "Cambiar alias de Kael."
+   ],
+   [
+    "Kowalski",
+    "Ray Kowalski (07) y Al Kowalczyk (23).",
+    "Mantener; solo cambia una letra."
+   ]
+  ],
+  "propuestas": [
+   [
+    "Operación Lantern Street",
+    "Origen de la Placa Sucia hace 10 años; Cole filtra, muere Daniel Brandt."
+   ],
+   [
+    "Daniel Brandt",
+    "Compañero muerto de Vance."
+   ],
+   [
+    "Elías Vance como donante",
+    "Vincula a Cole, Holloway y la Versión 2."
+   ],
+   [
+    "Harmon & Voss, Calder-Meyer, Aegis Civic Systems",
+    "Empresas que explican el origen de Pistones, Sindicato y Terciopelo."
+   ],
+   [
+    "Taller El Pistón y el tatuaje de Sam",
+    "Sam fue aprendiz de Viktor."
+   ],
+   [
+    "Lazos familiares",
+    "Hayes (padre/hija), Cho (hermanos), Mercer (hermanos), Quinn–Navarro (maestro/alumna)."
+   ],
+   [
+    "Cuaderno de Rosa, cuota de Maya, libreta de Martha",
+    "Pequeños secretos que alimentan misiones."
+   ]
+  ],
+  "incoherencias": [
+   [
+    "Cole como «compañero de promoción» de Miller",
+    "Edades 50 y 54: una promoción entre ambos es posible pero conviene fijar el año."
+   ],
+   [
+    "Año de caída de Salgado",
+    "El roadmap dice «primer gran capo» en el Año 3 y las bandas, Año 2–3."
+   ],
+   [
+    "Dante escapa vs. nace en el Año 4",
+    "Falta aclarar si el Sindicato cae antes o después de la emboscada."
+   ],
+   [
+    "Sterling-Hayes",
+    "La lista de 16 historias lo llama así; el directorio, Arthur Hayes."
+   ]
+  ]
+ }
+}
