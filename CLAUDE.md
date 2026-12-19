@@ -4,9 +4,13 @@ Guía para agentes que trabajen en este repo. Idioma de comunicación y de conte
 
 ## Qué es
 
-Wiki estática (Next.js `output: 'export'`) que consulta el contenido de narrativa y personajes del juego **Proyecto A — Oakridge PD**. **No es la fuente de verdad del contenido**: la fuente es el repo `proyectA` (`docs/`, `docs/01_Historia_y_Guion/lore_visual/`, `assets/personajes/`). Este repo solo lo sincroniza y lo presenta.
+Sitio estático con dos partes: **landing promocional pública** (`/`) y **wiki interna** (`/wiki`). La wiki estática (Next.js `output: 'export'`) que consulta el contenido de narrativa y personajes del juego **Proyecto A — Oakridge PD**. **No es la fuente de verdad del contenido**: la fuente es el repo `proyectA` (`docs/`, `docs/01_Historia_y_Guion/lore_visual/`, `assets/personajes/`). Este repo solo lo sincroniza y lo presenta.
 
 ## Reglas
+
+- **Landing pública = sin spoilers.** Solo se muestra lo permitido en `src/config/site.ts` (`featuredCharacters`, `publicFactions`). No mostrar secretos, arcos finales, la facción oculta ni contenido «propuesta» en `/`. Ante la duda, no publicar.
+- **Las rutas de la wiki usan la extensión `.wiki.tsx`** (`page.wiki.tsx`, `layout.wiki.tsx`) para que `NEXT_PUBLIC_WIKI=off` las excluya del build (`pageExtensions` en `next.config.ts`). Una ruta nueva de la wiki debe usar esa extensión.
+- Todo enlace interno de la wiki empieza por `/wiki/`.
 
 - **No editar a mano** `content/` ni `public/personajes/`: son salida de `pnpm sync`. Cambiar contenido = cambiarlo en `proyectA` y volver a sincronizar.
 - TypeScript `strict`; sin `any` (regla ESLint activa). Respetar `noUncheckedIndexedAccess`.
@@ -23,6 +27,7 @@ Wiki estática (Next.js `output: 'export'`) que consulta el contenido de narrati
 ```bash
 pnpm check          # lint + typecheck + test + build
 pnpm check:links    # enlaces internos de out/
+NEXT_PUBLIC_WIKI=off pnpm build && NEXT_PUBLIC_WIKI=off pnpm check:links   # build público
 ```
 
 ## Mapa del código

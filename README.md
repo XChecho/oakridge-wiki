@@ -1,6 +1,9 @@
-# Oakridge PD — Wiki
+# Oakridge PD — Landing y Wiki
 
-Sitio estático de consulta para **Proyecto A — Oakridge PD** (RPG policial 2D pixel art, Godot 4). Presenta los 60 personajes con ficha y arte, las pandillas, las 16 historias de NPC y todos los documentos de diseño del repo del juego.
+Sitio estático de **Proyecto A — Oakridge PD** (RPG policial 2D pixel art, Godot 4) con dos partes:
+
+- **`/` — Landing promocional pública:** premisa, bucle diario, carrera, ciudad, facciones (sin spoilers), reparto con arte y paleta.
+- **`/wiki` — Wiki interna:** 60 personajes con ficha y arte, pandillas, 16 historias de NPC y todos los documentos de diseño. Contiene spoilers, está marcada `noindex` y se puede excluir del build público.
 
 - **Stack:** Next.js (App Router, `output: 'export'`), React, TypeScript `strict`, Tailwind CSS v4, Zustand, `react-markdown` + `remark-gfm`.
 - **Contenido:** no se escribe aquí. Se sincroniza desde el repo del juego (`proyectA`) con `pnpm sync` y se versiona en `content/` y `public/personajes/`.
@@ -18,6 +21,25 @@ pnpm dev            # http://localhost:3000
 ```
 
 El repo ya incluye el contenido sincronizado, por lo que `pnpm dev` y `pnpm build` funcionan sin el repo del juego.
+
+## Landing pública vs. wiki completa
+
+| Build              | Comando                           | Resultado                                                                         |
+| :----------------- | :-------------------------------- | :-------------------------------------------------------------------------------- |
+| Completo (interno) | `pnpm build`                      | Landing en `/` + wiki en `/wiki`.                                                 |
+| Público            | `NEXT_PUBLIC_WIKI=off pnpm build` | Solo la landing. Las rutas de la wiki (`*.wiki.tsx`) no se compilan ni se emiten. |
+
+**Publicar siempre el build público** salvo que se decida exponer la wiki: contiene secretos, finales de arco y contenido marcado «propuesta».
+
+### Configurar la landing
+
+Todo en [`src/config/site.ts`](src/config/site.ts):
+
+- `links`: canales externos (itch.io, Steam, Discord, X, YouTube). Vacío = los botones y la sección no se muestran. No se recolectan datos.
+- `featuredCharacters`: N.º de directorio maestro de los personajes visibles (solo con arte y sin spoilers).
+- `publicFactions`: facciones visibles; el resto aparece como «expediente restringido».
+- `NEXT_PUBLIC_SITE_URL` (variable de entorno): URL pública para Open Graph.
+- `public/og.png` se genera con `python3 scripts/make-og.py` (retrato ampliado 8×, solo stdlib).
 
 ## Comandos
 
@@ -59,7 +81,10 @@ El sitio detecta arte por convención, sin cambios de código:
 ## Estructura
 
 ```
-src/app/            rutas: /, /personajes, /pandillas, /historias, /docs
+src/app/            landing (/) y layout raíz
+src/app/wiki/       wiki (*.wiki.tsx): /wiki, /wiki/personajes, /wiki/pandillas, /wiki/historias, /wiki/docs
+src/components/landing/  cabecera y secciones de la landing
+src/config/         site.ts (configuración pública de la landing)
 src/components/     Markdown, Portrait, CharacterExplorer (client), FactionBadge, Header
 src/lib/            paths (slugs y enlaces), content (lectura en build), faction, types
 src/stores/         filtros del explorador (Zustand)
@@ -79,7 +104,7 @@ NEXT_PUBLIC_BASE_PATH=/oakridge-wiki pnpm build
 ## Convenciones del contenido
 
 - Lo marcado como _(propuesta)_ o _(nuevo)_ no es canon: requiere aprobación.
-- Los enlaces entre `.md` se reescriben en build: ficha de personaje → `/personajes/<slug>/`, otro `.md` → `/docs/...`.
+- Los enlaces entre `.md` se reescriben en build: ficha de personaje → `/wiki/personajes/<slug>/`, otro `.md` → `/wiki/docs/...`.
 - Recursos fuera de la wiki (PDF, imágenes del repo del juego) se muestran como texto.
 
 ## Roadmap

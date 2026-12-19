@@ -55,6 +55,14 @@ Base: paleta oficial de la Biblia de Arte 32×32 (`docs/06_Produccion_y_MVP/Bibl
 - **`CharacterExplorer`:** búsqueda (sin tildes), bloque, facción (chips con `aria-pressed`), MVP; contador `aria-live`.
 - **`Markdown` (`.md`):** `h2` con subrayado de 2 px, `blockquote` con barra ámbar, tablas con encabezados mono.
 
+## Landing
+
+- Secciones con ancla: `#inicio` (hero con retrato del protagonista), `#juego`, `#ciudad`, `#facciones`, `#personajes`, `#arte`, `#seguir`. Componente `Section` (etiqueta ámbar mono + título).
+- Tono: promocional pero sobrio; sin superlativos ni capturas inventadas. El arte real es el protagonista.
+- Facciones: tarjeta con barra lateral de color; las no públicas se muestran como «expediente restringido» (borde discontinuo, texto tachado).
+- CTA: solo enlaces externos configurados en `src/config/site.ts`; sin formularios.
+- Open Graph: `public/og.png` (512×512, retrato del protagonista ampliado sin suavizado).
+
 ## Layout
 
 - Contenedor `max-w-6xl`, padding horizontal 16 px.
