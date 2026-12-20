@@ -239,21 +239,24 @@ export default function Landing() {
                     />
                   </div>
                 </div>
-                {sprites.slice(0, 3).map(({ lore: c, entry }, i) => (
-                  <div
-                    key={c.id}
-                    className="px stage-chip"
-                    style={{ ...css({ '--k': 26 + i * 8 }), ...SPRITE_POS[i] }}
-                  >
-                    {/* eslint-disable-next-line @next/next/no-img-element -- sprite pixel art estático */}
-                    <img
-                      src={asset(`/personajes/${entry.folder}/${entry.sprite}`)}
-                      alt=""
-                      className="pixel float-sprite relative"
-                      style={{ height: '5.2rem', animationDelay: `${-i * 1.1}s` }}
-                    />
-                  </div>
-                ))}
+                {sprites
+                  .filter(({ entry }) => entry.id !== lead.entry.id)
+                  .slice(0, 3)
+                  .map(({ lore: c, entry }, i) => (
+                    <div
+                      key={c.id}
+                      className="px stage-chip"
+                      style={{ ...css({ '--k': 26 + i * 8 }), ...SPRITE_POS[i] }}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element -- sprite pixel art estático */}
+                      <img
+                        src={asset(`/personajes/${entry.folder}/${entry.sprite}`)}
+                        alt=""
+                        className="pixel float-sprite relative"
+                        style={{ height: '5.2rem', animationDelay: `${-i * 1.1}s` }}
+                      />
+                    </div>
+                  ))}
                 <span
                   className="px stage-chip chip"
                   style={{ ...css({ '--k': 20 }), left: '-6%', top: '4%' }}

@@ -94,7 +94,8 @@ function collectPortraits(folder: string): { portraits: Portrait[]; sprite: stri
   let sprite: string | null = null;
   for (const f of [...files.keys()].sort()) {
     const isPortrait = /retrato/i.test(f);
-    const isSprite = /idle_down\.png$/i.test(f);
+    // Sprite de pie y de frente: `*_idle_down.png`, o `*_uniforme.png` (protagonista v2).
+    const isSprite = /(idle_down|_uniforme)\.png$/i.test(f);
     if (!isPortrait && !isSprite) continue;
     fs.mkdirSync(outDir, { recursive: true });
     fs.copyFileSync(files.get(f) as string, path.join(outDir, f));
