@@ -66,6 +66,21 @@ export interface LoreYear {
   pistas?: string[];
 }
 
+export type EdgeKind = 'war' | 'pact' | 'press' | 'scorn';
+
+/** Grafo macro de facciones (coordenadas en un lienzo de ~780×470). */
+export interface LoreGraph {
+  nodes: Record<string, { x: number; y: number; l: string; c: FactionKey }>;
+  edges: [string, string, EdgeKind, string][];
+}
+
+/** Hilo narrativo: avance por año (clave = número de año). */
+export interface LoreThread {
+  n: string;
+  c: FactionKey;
+  p: Record<string, string>;
+}
+
 export interface Lore {
   chars: LoreChar[];
   factionMeta: Record<FactionKey, { n: string; c: FactionKey }>;
@@ -74,6 +89,8 @@ export interface Lore {
   stories: LoreStory[];
   storyTypes: Record<string, string>;
   years: LoreYear[];
+  graph: LoreGraph;
+  threads: LoreThread[];
 }
 
 export interface Portrait {

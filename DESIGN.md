@@ -76,7 +76,6 @@ Base: paleta oficial de la Biblia de Arte 32×32 (`docs/06_Produccion_y_MVP/Bibl
 
 ## Pendiente
 
-- Grafo de relaciones y línea de tiempo (colores por facción ya definidos).
 - Selector manual de tema (hoy sigue al sistema).
 
 ## Landing (`/`): excepción de estilo
@@ -89,3 +88,8 @@ La landing es el cartel del juego y **rompe a propósito** las reglas «sin grad
 - **Movimiento:** aparición al hacer scroll (`Reveal`), inclinación 3D (`Tilt`), contadores (`Counter`), paralaje del hero (`HeroStage`), barra de progreso y enlace activo en la cabecera. Botones (`.btn`) con barrido de brillo, escala y flecha en hover.
 - **Accesibilidad:** con `prefers-reduced-motion` todo queda estático y visible; sin JS el contenido sigue visible (`@media (scripting: none)`); las formas decorativas son `aria-hidden`.
 - **Sin spoilers:** las reglas de contenido de `src/config/site.ts` siguen vigentes.
+
+## Wiki: grafo y cronología
+
+- **Relaciones** (`/wiki/relaciones`): SVG propio, sin librerías. Nodo = círculo con iniciales y borde del color de facción; tamaño ∝ conexiones. Hover resalta vecinos y atenúa el resto; clic abre el detalle. Vista «Facciones» con 4 tipos de arista que no dependen solo del color (trazo distinto + rótulo).
+- **Cronología** (`/wiki/cronologia`): eje de 5 años × 4 estaciones; barra llena = banda activa, rayada = latente; matriz de hilos y tarjetas por año con selector de arco de personaje.

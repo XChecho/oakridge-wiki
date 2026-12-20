@@ -10,6 +10,18 @@ export default function Home() {
     { label: 'Historias NPC', value: lore.stories.length, href: '/wiki/historias/' },
     { label: 'Documentos', value: getDocs().length, href: '/wiki/docs/' },
   ];
+  const tools = [
+    {
+      href: '/wiki/relaciones/',
+      title: 'Grafo de relaciones',
+      text: 'Quién se conecta con quién: personajes y facciones, con búsqueda y filtros.',
+    },
+    {
+      href: '/wiki/cronologia/',
+      title: 'Cronología',
+      text: 'Los cinco años de carrera: dominio de bandas, hilos narrativos y arcos.',
+    },
+  ];
 
   return (
     <div className="grid gap-10">
@@ -29,6 +41,17 @@ export default function Home() {
             <Link href={s.href} className="panel lift block p-4">
               <p className="font-mono text-3xl font-bold">{s.value}</p>
               <p className="text-muted font-mono text-xs tracking-wide uppercase">{s.label}</p>
+            </Link>
+          </li>
+        ))}
+      </ul>
+
+      <ul className="grid gap-4 md:grid-cols-2">
+        {tools.map((t) => (
+          <li key={t.href}>
+            <Link href={t.href} className="panel lift block h-full p-5">
+              <h2 className="text-lg font-bold">{t.title} →</h2>
+              <p className="text-muted mt-1 text-sm">{t.text}</p>
             </Link>
           </li>
         ))}

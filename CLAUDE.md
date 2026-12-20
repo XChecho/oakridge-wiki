@@ -33,6 +33,7 @@ NEXT_PUBLIC_WIKI=off pnpm build && NEXT_PUBLIC_WIKI=off pnpm check:links   # bui
 ## Mapa del código
 
 - `scripts/sync-content.ts` — importa docs, `LORE` (evalúa los JS de `lore_visual` en un `vm`), índice de personajes y retratos. Mapa `LEGACY_IDS` para las 13 fichas históricas cuyo archivo no declara el N.º del directorio maestro.
+- `src/lib/graph.ts` — grafo de personajes (aristas fusionadas de `rel`, diseño determinista por facción); `src/lib/timeline.ts` — años de arcos/historias y eje de la cronología. Ambos son puros y tienen tests.
 - `src/lib/content.ts` — lectura en build (`server-only`): personajes, facciones, historias, docs.
 - `src/lib/paths.ts` — slugs, carpetas de assets, resolución de enlaces.
 - `src/app/**` — rutas estáticas con `generateStaticParams`.

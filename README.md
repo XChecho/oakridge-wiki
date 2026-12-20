@@ -3,7 +3,7 @@
 Sitio estático de **Proyecto A — Oakridge PD** (RPG policial 2D pixel art, Godot 4) con dos partes:
 
 - **`/` — Landing promocional pública:** premisa, bucle diario, carrera, ciudad, facciones (sin spoilers), reparto con arte y paleta.
-- **`/wiki` — Wiki interna:** 60 personajes con ficha y arte, pandillas, 16 historias de NPC y todos los documentos de diseño. Contiene spoilers, está marcada `noindex` y se puede excluir del build público.
+- **`/wiki` — Wiki interna:** 60 personajes con ficha y arte, pandillas, 16 historias de NPC, grafo de relaciones, cronología y todos los documentos de diseño. Contiene spoilers, está marcada `noindex` y se puede excluir del build público.
 
 - **Stack:** Next.js (App Router, `output: 'export'`), React, TypeScript `strict`, Tailwind CSS v4, Zustand, `react-markdown` + `remark-gfm`.
 - **Contenido:** no se escribe aquí. Se sincroniza desde el repo del juego (`proyectA`) con `pnpm sync` y se versiona en `content/` y `public/personajes/`.
@@ -82,7 +82,7 @@ El sitio detecta arte por convención, sin cambios de código:
 
 ```
 src/app/            landing (/) y layout raíz
-src/app/wiki/       wiki (*.wiki.tsx): /wiki, /wiki/personajes, /wiki/pandillas, /wiki/historias, /wiki/docs
+src/app/wiki/       wiki (*.wiki.tsx): /wiki, /wiki/personajes, /wiki/pandillas, /wiki/relaciones, /wiki/cronologia, /wiki/historias, /wiki/docs
 src/components/landing/  cabecera y secciones de la landing
 src/config/         site.ts (configuración pública de la landing)
 src/components/     Markdown, Portrait, CharacterExplorer (client), FactionBadge, Header
@@ -109,6 +109,5 @@ NEXT_PUBLIC_BASE_PATH=/oakridge-wiki pnpm build
 
 ## Roadmap
 
-- Grafo de relaciones y línea de tiempo (existen en `lore_visual` del repo del juego).
 - Búsqueda global.
 - Cuadro de continuidad (colisiones de nombres e inconsistencias).

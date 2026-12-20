@@ -3,6 +3,8 @@ import Link from 'next/link';
 const NAV = [
   { href: '/wiki/personajes/', label: 'Personajes' },
   { href: '/wiki/pandillas/', label: 'Pandillas' },
+  { href: '/wiki/relaciones/', label: 'Relaciones' },
+  { href: '/wiki/cronologia/', label: 'Cronología' },
   { href: '/wiki/historias/', label: 'Historias' },
   { href: '/wiki/docs/', label: 'Documentos' },
 ];
