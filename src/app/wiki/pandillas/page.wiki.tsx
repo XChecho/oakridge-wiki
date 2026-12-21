@@ -11,7 +11,9 @@ export default function GangsPage() {
     <>
       <h1 className="mb-1 text-3xl font-bold">Pandillas y facciones</h1>
       <p className="text-muted mb-6 max-w-2xl">
-        Cinco organizaciones. En la campaña base se suceden por vacío de poder a lo largo de cinco años; en el juego continuo cada una gana presión si se la descuida, así que hay que rotar la atención.
+        Cinco organizaciones. En la campaña base se suceden por vacío de poder a lo largo de cinco
+        años; en el juego continuo cada una gana presión si se la descuida, así que hay que rotar la
+        atención.
       </p>
       <ul className="grid gap-4 md:grid-cols-2">
         {lore.factions.map((f) => (

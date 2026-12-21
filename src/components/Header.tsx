@@ -5,6 +5,7 @@ const NAV = [
   { href: '/wiki/pandillas/', label: 'Pandillas' },
   { href: '/wiki/relaciones/', label: 'Relaciones' },
   { href: '/wiki/cronologia/', label: 'Cronología' },
+  { href: '/wiki/presion/', label: 'Presión' },
   { href: '/wiki/historias/', label: 'Historias' },
   { href: '/wiki/docs/', label: 'Documentos' },
 ];

@@ -68,7 +68,11 @@ const CAREER = [
   ['Año 1', 'Novato', 'Patrullas con un oficial instructor.'],
   ['Años 2–3', 'Oficial de patrulla', 'Autonomía, convoyes, zonas calientes.'],
   ['Años 4–5', 'Oficial senior', 'Casos complejos y examen de detective.'],
-  ['Después', 'La ciudad continúa', 'Sin final: las bandas que descuidas se fortalecen. Rota tu atención.'],
+  [
+    'Después',
+    'La ciudad continúa',
+    'Sin final: las bandas que descuidas se fortalecen. Rota tu atención.',
+  ],
 ];
 
 const DISTRICTS = [

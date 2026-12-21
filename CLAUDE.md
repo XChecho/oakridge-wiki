@@ -40,7 +40,7 @@ NEXT_PUBLIC_WIKI=off pnpm build && NEXT_PUBLIC_WIKI=off pnpm check:links   # bui
 
 ## Contexto de dominio
 
-- Juego: RPG policial 2D top-down, Godot 4, estaciones de 28 días. **El juego es continuo y no termina en el Año 5**: los 5 años son la *campaña base* (contenido original). Nunca presentarlos como duración ni como final, ni en la landing ni en la wiki.
+- Juego: RPG policial 2D top-down, Godot 4, estaciones de 28 días. **El juego es continuo y no termina en el Año 5**: los 5 años son la _campaña base_ (contenido original). Nunca presentarlos como duración ni como final, ni en la landing ni en la wiki.
 - Facciones (orden recomendado de la campaña base, no calendario fijo; cada una tiene presión 0–100 que sube si se la descuida): Pistones de Hierro (A1–2), Sindicato Pálido (A2–3), Banda del Terciopelo (A3–4), Cuervos del Bosque (A4–5), Red de la Placa Sucia (transversal, Cole). Principio de **vacío de poder**: al caer una banda emerge otra.
 - Marcas _(propuesta)_ / _(nuevo)_ = contenido no aprobado; mostrarlo sin presentarlo como canon.
 - Arte pixel art 32×32 por tile; retratos y sprites se renderizan con `image-rendering: pixelated`.

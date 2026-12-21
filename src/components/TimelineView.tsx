@@ -43,10 +43,10 @@ export function TimelineView({ years, factions, threads, stories, chars }: Timel
           Quién manda en cada momento
         </h2>
         <p className="text-muted mb-4 max-w-3xl text-sm">
-          Orden recomendado de la campaña base, no un calendario fijo: el juego continúa después. Barra
-          llena: la banda está activa. Barra rayada: presencia latente, antes de que dé el salto.
-          Cuando cae una, la siguiente ocupa el vacío de poder; si descuidas una, gana presión y
-          vuelve.
+          Orden recomendado de la campaña base, no un calendario fijo: el juego continúa después.
+          Barra llena: la banda está activa. Barra rayada: presencia latente, antes de que dé el
+          salto. Cuando cae una, la siguiente ocupa el vacío de poder; si descuidas una, gana
+          presión y vuelve.
         </p>
         <div className="panel overflow-x-auto p-4">
           <div className="min-w-[44rem]">

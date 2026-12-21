@@ -22,8 +22,9 @@ export default function CronologiaPage() {
     <>
       <h1 className="mb-1 text-3xl font-bold">Cronología</h1>
       <p className="text-muted mb-8 max-w-2xl">
-        Campaña base de cinco años (el juego continúa después): qué banda domina cada etapa en el orden recomendado, cómo avanzan los hilos narrativos y qué
-        ocurre año por año. Elige un personaje para seguir su arco sobre la misma línea.
+        Campaña base de cinco años (el juego continúa después): qué banda domina cada etapa en el
+        orden recomendado, cómo avanzan los hilos narrativos y qué ocurre año por año. Elige un
+        personaje para seguir su arco sobre la misma línea.
       </p>
       <TimelineView
         years={lore.years}

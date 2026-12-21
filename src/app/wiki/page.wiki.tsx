@@ -21,6 +21,11 @@ export default function Home() {
       title: 'Cronología',
       text: 'La campaña base de cinco años: orden recomendado de bandas, hilos narrativos y arcos.',
     },
+    {
+      href: '/wiki/presion/',
+      title: 'Presión por banda',
+      text: 'Simulador: qué pasa con las bandas si las ignoras, las atiendes o desarticulas una.',
+    },
   ];
 
   return (
@@ -47,7 +52,7 @@ export default function Home() {
         ))}
       </ul>
 
-      <ul className="grid gap-4 md:grid-cols-2">
+      <ul className="grid gap-4 md:grid-cols-3">
         {tools.map((t) => (
           <li key={t.href}>
             <Link href={t.href} className="panel lift block h-full p-5">
