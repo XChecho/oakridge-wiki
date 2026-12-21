@@ -712,6 +712,11 @@ export default function Landing() {
                   Volver arriba <span aria-hidden="true">↑</span>
                 </a>
               </div>
+              {site.links.length === 0 && (
+                <p className="text-muted mt-6 font-mono text-xs tracking-wide uppercase">
+                  Canales de seguimiento (página del juego, comunidad y novedades): próximamente
+                </p>
+              )}
             </Reveal>
           </div>
         </section>
