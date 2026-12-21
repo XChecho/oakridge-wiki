@@ -32,6 +32,7 @@ describe('resolveWikiHref', () => {
   });
   it('no resuelve recursos que no son markdown', () => {
     expect(resolveWikiHref('../../assets/README.png', ctx)).toBeNull();
+    expect(resolveWikiHref('../../assets/escenarios/LEEME.md', ctx)).toBeNull();
   });
 });
 

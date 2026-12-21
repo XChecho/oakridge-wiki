@@ -43,6 +43,8 @@ export function resolveWikiHref(href: string, ctx: LinkContext): string | null {
   if (!rawPath) return null;
   const target = path.normalize(path.join(path.dirname(ctx.from), decodeURI(rawPath)));
   const suffix = hash ? `#${hash}` : '';
+  // Fuera de `content/docs` (p. ej. `../../assets/...`): no es una página de la wiki.
+  if (target.startsWith('..')) return null;
   const character = ctx.characterByPath.get(target);
   if (character) return `/wiki/personajes/${character}/${suffix}`;
   if (target.endsWith('.md')) {
