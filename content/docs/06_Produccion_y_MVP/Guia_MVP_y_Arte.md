@@ -1,6 +1,6 @@
 # Guía de Pre-Producción: MVP, Mundo Abierto y Especificaciones de Arte
 
-> Antes de dibujar sprites finales o escribir todos los eventos de los 5 años, necesitamos fijar **cuál es el MVP jugable** y **las reglas técnicas del Pixel Art** para que todo encaje perfectamente en Godot 4 sin rehacer trabajo.
+> Antes de dibujar sprites finales o escribir todos los eventos de la campaña base de 5 años, necesitamos fijar **cuál es el MVP jugable** y **las reglas técnicas del Pixel Art** para que todo encaje perfectamente en Godot 4 sin rehacer trabajo.
 
 ---
 
@@ -32,7 +32,8 @@ En lugar de construir los 5 años y 5 distritos de golpe, el **MVP** demuestra e
 - **Paleta de color:** Fijar 1 paleta unificada (ej. 32–64 colores con tonos urbanos ligeramente desaturados + acentos vibrantes en luces de sirena y señales).
 
 ### B. Reglas de Personajes y Animaciones
-- **Direcciones:** **4 direcciones** (`Abajo / Frente`, `Arriba / Espalda`, `Derecha` — y `Izquierda` espejada por código para ahorrar 25% de trabajo).
+- **Personajes.** Usamos las cuatro vistas originales de frente, espalda, derecha e izquierda. Conservamos las animaciones aprobadas de cada personaje. Las pruebas de 8 y 16 direcciones quedan archivadas fuera del MVP.
+- **Patrulla.** La cantidad de vistas se decidirá al probar los giros dentro del juego con la cámara y la escala del mapa.
 - **Animaciones mínimas para MVP:**
   1. `idle` (2–4 frames).
   2. `walk` (4 frames por dirección).

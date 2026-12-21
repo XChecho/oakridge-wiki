@@ -16,7 +16,7 @@
   3. **Suburbios Oakwood (Norte):** Residencias, escuela primaria, gimnasio comunitario.
   4. **Zona Industrial y Muelles (Sur):** Bodegas viejas, puerto, Taller Mecánico de Sam Morales.
   5. **Carretera Rural, Bosque y Prisión Estatal de Blackwood (Oeste):** Convoyes penitenciarios, fugas y cabañas aisladas.
-- **Estructura Temporal (Versión 1 = 5 Años / Temporadas):**
+- **Estructura Temporal (Versión 1 = campaña base de 5 años; el juego es continuo y no termina en el Año 5):**
   - Cada año tiene **4 estaciones de 28 días** (112 días/año; 560 días en total).
   - **Año 1 (El Novato / Rookie):** Patrullas siempre con tu FTO (**Sargento Marcus Vance**), aprendes a priorizar llamados, persecuciones (a pie vs. vehículo, detrás vs. paralelo) y uso progresivo de la fuerza (gas pimienta, pistola, arma larga en patrulla, Derechos Miranda y papeleo).
   - **Años 2 y 3 (Oficial de Patrulla — mínimo 2 años):** Autonomía total, escoltas de convoyes penitenciarios (~2/semana), liberación diaria de zonas calientes de fentanilo, visitas a la cárcel por información.
@@ -31,7 +31,7 @@
 Cuando trabajes estas historias en otro worktree:
 1. Para fichas completas individuales usa la plantilla `_Plantilla_Personaje.md` en `docs/02_Personajes/`.
 2. Para convertir una historia en misión o evento usa `_Plantilla_Caso.md` en `docs/05_Enemigos_y_Casos/`.
-3. Respeta el **Principio del Ecosistema Vivo:** ningún jefe cae sin atar hilos previos, y al desintegrar una banda surge un vacío de poder que aprovecha la siguiente.
+3. Respeta el **Principio del Ecosistema Vivo:** ningún jefe cae sin atar hilos previos, y al desintegrar una banda surge un vacío de poder que aprovecha la siguiente. Cada banda tiene una presión que sube si se ignora (ver `Presion_y_Rotacion_de_Bandas.md`).
 
 ---
 

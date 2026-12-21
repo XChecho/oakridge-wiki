@@ -1,6 +1,6 @@
 # Escala de Amenazas, Bandas Dinámicas y Casos Especiales
 
-> La criminalidad de Oakridge es un **sistema vivo** distribuido a lo largo de **5 temporadas (años)**. Capturar a un jefe no vacía el mapa: altera el equilibrio entre bandas.
+> La criminalidad de Oakridge es un **sistema vivo** que se mantiene **indefinidamente** (la campaña base original cubre 5 años). Capturar a un jefe no vacía el mapa: altera el equilibrio entre bandas, y las bandas desatendidas ganan presión (ver `04_Mecanicas_y_Sistemas/Presion_y_Rotacion_de_Bandas.md`).
 
 ---
 

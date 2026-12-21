@@ -19,14 +19,14 @@ const MARQUEE = [
   'Papeleo real',
   'Derechos Miranda',
   'Persecuciones',
-  'Cinco años',
+  'Historia sin final',
   'Pixel art 32×32',
   'Doble reputación',
   'Oakridge nunca duerme',
 ];
 
 const STATS = [
-  { to: 5, label: 'Años de carrera' },
+  { to: 5, label: 'Años de campaña base' },
   { to: 4, label: 'Estaciones por año' },
   { to: 5, label: 'Distritos que patrullar' },
   { to: 60, label: 'Personajes en el elenco' },
@@ -45,7 +45,7 @@ const PILLARS = [
   },
   {
     title: 'Una ciudad que respira',
-    text: 'Cuatro estaciones por año, cinco años de carrera. Cambian el clima, los crímenes y quién manda en las calles.',
+    text: 'Cuatro estaciones que se repiten sin final. Cambian el clima, los crímenes y quién manda en las calles; lo que no atiendes vuelve, y más fuerte.',
     shape: 'shape-ring',
   },
   {
@@ -68,6 +68,7 @@ const CAREER = [
   ['Año 1', 'Novato', 'Patrullas con un oficial instructor.'],
   ['Años 2–3', 'Oficial de patrulla', 'Autonomía, convoyes, zonas calientes.'],
   ['Años 4–5', 'Oficial senior', 'Casos complejos y examen de detective.'],
+  ['Después', 'La ciudad continúa', 'Sin final: las bandas que descuidas se fortalecen. Rota tu atención.'],
 ];
 
 const DISTRICTS = [
@@ -391,7 +392,7 @@ export default function Landing() {
               </ol>
             </Reveal>
             <Reveal variant="right">
-              <h3 className="display mb-6 text-3xl">Cinco años de carrera</h3>
+              <h3 className="display mb-6 text-3xl">Campaña base: cinco años</h3>
               <ol className="stairs">
                 {CAREER.map(([when, name, text], i) => (
                   <li key={when} className="stair" style={css({ '--h': i })}>

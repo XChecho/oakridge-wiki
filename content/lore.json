@@ -284,7 +284,7 @@
     ]
    ],
    "q": "¿De verdad vas a manchar la placa de esta comisaría?",
-   "hook": "Antagonista de cierre de la Versión 1. Se enfrenta con registros, no con balas."
+   "hook": "Antagonista de cierre de la campaña base (Versión 1). Se enfrenta con registros, no con balas."
   },
   {
    "id": "06",
@@ -3463,7 +3463,7 @@
      "Cole le vende a Nadia horarios; ella lo graba."
     ]
    ],
-   "caida": "Se resuelve con investigación silenciosa, no a tiros. El arresto de Cole cierra los 5 años y abre la Versión 2. Elías Vance queda sin tocar: es el hilo para Detective.",
+   "caida": "Se resuelve con investigación silenciosa, no a tiros. El arresto de Cole cierra la campaña base de 5 años (el mundo continúa) y abre la Versión 2. Elías Vance queda sin tocar: es el hilo para Detective.",
    "hilos": [
     "Registros de radio corregidos a mano (Elena Cruz)",
     "Informe forense original de Brandt (Dr. Cho)",

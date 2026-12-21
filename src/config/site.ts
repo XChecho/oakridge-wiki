@@ -12,7 +12,7 @@ export interface ExternalLink {
 export const site = {
   name: 'Oakridge PD',
   /** Título provisional del juego (ver GDD). */
-  tagline: 'Patrulla de día. Vive de noche. Cinco años en una ciudad que respira.',
+  tagline: 'Patrulla de día. Vive de noche. Una ciudad que respira y no se detiene.',
   description:
     'RPG policial 2D en pixel art con el ritmo de un simulador de vida: patrullas, radio, papeleo real y una vida fuera de servicio en la ciudad de Oakridge. En desarrollo con Godot 4.',
   status: 'En desarrollo',

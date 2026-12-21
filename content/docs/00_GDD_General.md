@@ -43,9 +43,11 @@ Eres un nuevo recluta que ingresa a la policía de una ciudad estadounidense de 
 
 ---
 
-## 4. Escala de Carrera (5 Temporadas / Años — Versión 1)
+## 4. Escala de Carrera (Campaña base de 5 años — Versión 1)
 
-> **Alcance de la Versión 1:** Toda la carrera de **Patrullero hasta Oficial Senior (5 años/temporadas)** y el **Examen de Detective**. Las misiones completas del rol **Detective** se construirán en la **Versión 2** (aunque si el jugador aprueba antes el examen tras cumplir el mínimo de años, los casos se adaptarán desde otra perspectiva).
+> **Juego continuo:** el juego **no termina en el Año 5**. Funciona como *Stardew Valley*: eventos cada estación, y lo que no se hizo en un año puede hacerse en el siguiente. Los **5 años** son el **contenido original** (campaña base) si el jugador lo hace todo desde el Año 1; después la historia sigue de forma cíclica. Si el jugador se centra en una sola banda, las otras se fortalecen y las desatendidas generan problemas más graves: hay que rotar la atención (ver [Presión y Rotación de Bandas](04_Mecanicas_y_Sistemas/Presion_y_Rotacion_de_Bandas.md)).
+>
+> **Alcance de la Versión 1:** Toda la carrera de **Patrullero hasta Oficial Senior (campaña base de 5 años)** y el **Examen de Detective**. Las misiones completas del rol **Detective** se construirán en la **Versión 2** (aunque si el jugador aprueba antes el examen tras cumplir el mínimo de años, los casos se adaptarán desde otra perspectiva).
 
 - **Prólogo (Semana 0):** **Cadete en la Academia** (Tutorial jugable completo).
 - **Año 1 — El Novato (Rookie):** Patrullas siempre con un Oficial Entrenador (**FTO: Sargento Vance**). Aprendes a priorizar llamados, decidir tácticas de persecución (a pie vs. vehículo, detrás vs. paralelo) y dominar los minijuegos básicos.
@@ -61,7 +63,8 @@ Eres un nuevo recluta que ingresa a la policía de una ciudad estadounidense de 
 
 - [01 — Prólogo: La Academia](01_Historia_y_Guion/01_Prologo_Academia.md)
 - [02 — Arco Narrativo del Año 1](01_Historia_y_Guion/02_Arco_Ano_1.md)
-- [03 — Roadmap de 5 Años y Examen de Detective](01_Historia_y_Guion/03_Roadmap_5_Anos.md)
+- [03 — Roadmap de 5 Años (campaña base) y Examen de Detective](01_Historia_y_Guion/03_Roadmap_5_Anos.md)
+- [Presión por Banda, Rotación y Juego Continuo](04_Mecanicas_y_Sistemas/Presion_y_Rotacion_de_Bandas.md)
 - [Minijuegos, Tácticas de Persecución e IA](04_Mecanicas_y_Sistemas/Minijuegos_y_Tacticas.md)
 - [Equipamiento, Vehículos y Armas](04_Mecanicas_y_Sistemas/Equipamiento_y_Armas.md)
 - [Estaciones, Años y Eventos](04_Mecanicas_y_Sistemas/Estaciones_y_Eventos.md)

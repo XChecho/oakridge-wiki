@@ -92,4 +92,4 @@ La landing es el cartel del juego y **rompe a propósito** las reglas «sin grad
 ## Wiki: grafo y cronología
 
 - **Relaciones** (`/wiki/relaciones`): SVG propio, sin librerías. Nodo = círculo con iniciales y borde del color de facción; tamaño ∝ conexiones. Hover resalta vecinos y atenúa el resto; clic abre el detalle. Vista «Facciones» con 4 tipos de arista que no dependen solo del color (trazo distinto + rótulo).
-- **Cronología** (`/wiki/cronologia`): eje de 5 años × 4 estaciones; barra llena = banda activa, rayada = latente; matriz de hilos y tarjetas por año con selector de arco de personaje.
+- **Cronología** (`/wiki/cronologia`): eje de la campaña base (5 años × 4 estaciones; el juego continúa después); barra llena = banda activa, rayada = latente; matriz de hilos y tarjetas por año con selector de arco de personaje.

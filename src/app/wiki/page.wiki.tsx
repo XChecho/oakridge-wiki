@@ -19,7 +19,7 @@ export default function Home() {
     {
       href: '/wiki/cronologia/',
       title: 'Cronología',
-      text: 'Los cinco años de carrera: dominio de bandas, hilos narrativos y arcos.',
+      text: 'La campaña base de cinco años: orden recomendado de bandas, hilos narrativos y arcos.',
     },
   ];
 
@@ -30,8 +30,9 @@ export default function Home() {
         <h1 className="text-4xl font-bold sm:text-5xl">Oakridge PD</h1>
         <p className="text-muted mt-3 max-w-2xl text-lg">
           Wiki de consulta del RPG policial 2D pixel art: personajes, pandillas, historias y
-          documentos de diseño en un solo lugar. Cinco años, cuatro estaciones por año, un
-          ecosistema criminal que se reacomoda cuando cae un jefe.
+          documentos de diseño en un solo lugar. Un juego continuo (la campaña base cubre cinco
+          años), cuatro estaciones que se repiten y un ecosistema criminal que se reacomoda cuando
+          cae un jefe o se descuida una banda.
         </p>
       </section>
 

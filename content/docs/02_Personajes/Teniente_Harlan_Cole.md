@@ -23,8 +23,8 @@
   - Revisar con **Elena Cruz** registros de radio alterados.
   - Contrastar con **Frank Donovan** quién modificó rutas de **convoyes penitenciarios**.
   - Destapar **chivos expiatorios** con **Claire Bennett**.
-- **Desenlace (Final del Año 5 / Versión 1):** Al reunir las pruebas con Miller y Vance, se ejecuta su arresto (puede intentar huir o usar guardaespaldas corruptos), cerrando tu etapa de Patrullero/Oficial Senior rumbo a la **Versión 2 (Detective)**.
+- **Desenlace (cierre de la campaña base; hacia el Año 5 si se juega el orden recomendado):** Al reunir las pruebas con Miller y Vance, se ejecuta su arresto (puede intentar huir o usar guardaespaldas corruptos), cerrando tu etapa de Patrullero/Oficial Senior rumbo a la **Versión 2 (Detective)**.
 
 ## 4. Líneas de Diálogo de Muestra
 - *Fingiendo amabilidad (Año 1–3):* `"Buen trabajo hoy, novato. Déjame esos reportes de drogas sobre mi mesa, yo me encargo de archivarlos."`
-- *Al verse acorralado (Año 5):* `"¿De verdad vas a manchar la placa de esta comisaría? Todos en Oakridge miran para otro lado cuando el precio es justo."`
+- *Al verse acorralado (cierre de la campaña base):* `"¿De verdad vas a manchar la placa de esta comisaría? Todos en Oakridge miran para otro lado cuando el precio es justo."`

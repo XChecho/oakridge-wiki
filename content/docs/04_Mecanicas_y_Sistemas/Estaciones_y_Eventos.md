@@ -1,7 +1,9 @@
 # Estaciones, Años y Sistema de Eventos (3 Niveles)
 
-> Cada estación dura **28 días** (4 semanas exactas = 112 días por año; 560 días en los 5 años de patrullaje).
+> Cada estación dura **28 días** (4 semanas exactas = 112 días por año; 560 días en la campaña base de 5 años; el calendario se repite año tras año y el juego continúa después).
 > **Frecuencia semanal:** Además del patrullaje diario, el juego genera **al menos 2 eventos aleatorios/especiales por semana** (entre Medianos y Grandes).
+
+> **Eventos recuperables:** un evento no atendido en el Año N reaparece en la misma estación del Año N+1 y suma presión a su banda (ver [Presión y Rotación de Bandas](Presion_y_Rotacion_de_Bandas.md)).
 
 ---
 
@@ -44,4 +46,4 @@ Todos los eventos se dividen en **3 niveles** y en **2 naturalezas** (*Apoyo y C
 | **Primavera** | Sol y brisa suave. Visibilidad óptima. | Día 1: Primer turno. Día 14: Festival de Primavera. Día 21: Comic-Con de Oakridge *(Grande)*. | Fines de semana deportivos, hurtos menores, primeras esquinas de venta ilegal. |
 | **Verano** | Calor intenso (mayor gasto de estamina). Noches largas. | Día 10: Concierto de Verano *(Grande)*. Día 24: Feria / Fuegos artificiales. | Ciclorutas nocturnas, carreras clandestinas, robos a joyerías, convoyes de prisión. |
 | **Otoño** | Lluvia frecuente (frenado largo en patrulla/camioneta). Anochece pronto. | Día 12: Tormenta y Apagón. Día 25: Crisis en el Museo *(Grande)*. | Estafas, fugas de convoy bajo lluvia, secuestros ligados a bandas, zonas calientes de fentanilo. |
-| **Invierno** | Nieve y hielo (derrapes). Frío nocturno. | Día 15: Robo coordinado al Banco *(Grande / Clímax)*. Día 28: Evaluación Anual. | Asaltos desesperados, emergencias viales en hielo, operativos contra jefes y corrupción. |
+| **Invierno** | Nieve y hielo (derrapes). Frío nocturno. | Día 15: Robo coordinado al Banco *(Grande / Clímax)*. Día 28: Evaluación Anual (balance de la ciudad, ver `Presion_y_Rotacion_de_Bandas.md`). | Asaltos desesperados, emergencias viales en hielo, operativos contra jefes y corrupción. |

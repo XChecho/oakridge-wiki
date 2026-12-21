@@ -1,6 +1,7 @@
 # 05 — Historias de NPCs (16 subtramas)
 
 > Generado desde la biblia narrativa (`lore_visual/`). Cada historia sube en tres niveles de amistad y termina en una decisión con consecuencia. Para convertirlas en misión usa `docs/05_Enemigos_y_Casos/_Plantilla_Caso.md`.
+> **Nota de canon:** las referencias a años (A1…A5) en historias y arcos indican el **orden recomendado de la campaña base**. El juego es continuo: las historias de NPC no caducan y pueden jugarse en cualquier año posterior.
 
 ## 1. El novato que corre
 - **Tipo:** Policía · **Inicio:** Primavera A1
