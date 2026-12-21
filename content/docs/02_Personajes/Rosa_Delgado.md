@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Ciudad · Bloque B — Vecinos, bar y comercio
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **19:00 – 02:00** | *El Ancla* (turno de noche) | Atiende a obreros, camioneros y policías fuera de servicio. Escucha todo, anota lo útil. |
 
 - **Variante (día libre / evento):** Los lunes cierra El Ancla y sale a pasear por el muelle. Si su hermano Omar aparece, deja a un cliente esperando.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Omar Delgado](Omar_Delgado.md): Hermano
@@ -47,7 +47,7 @@
 
 - **Gancho de misión:** Fuente de rumores y dilema moral con Omar.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Un viernes de patrulla entras a El Ancla y te ofrece agua sin preguntar.
 - **Qué le agrada (sube afinidad):** Consumir con moderación, pagar tus cuentas, respetar a los clientes que no quieren hablar.
 - **Qué le molesta (baja afinidad):** Arrestar clientes dentro del bar, hablar de su hermano Omar sin permiso.

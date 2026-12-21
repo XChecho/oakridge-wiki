@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Placa Sucia · Bloque G — Los Cuervos y la Placa Sucia
 - **Estado:** Antagonista oculto (Años 2–5)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -18,7 +18,7 @@
 ## 2. Personalidad e Historia
 - **Resumen:** Mano derecha de Cole en el turno noche; desaparece evidencias del depósito de comisaría.
 - **Motivación principal:** Dinero y estatus sin mancharse las manos.
-- **Secreto o conflicto interno:** Su hermano Liam trabaja para Nadia *(propuesta nueva)*.
+- **Secreto o conflicto interno:** Su hermano Liam trabaja para Nadia.
 
 ### Hoja de vida
 - **25 años:** entra al OPD
@@ -34,12 +34,12 @@
 | **22:00 – 06:00** | Patrulla nocturna (Centro y Suburbios) | Turno noche. Elige a qué llamados responde y cuáles «se pierden». |
 
 - **Variante (día libre / evento):** Los domingos visita a su madre, a la que no menciona a Liam. Si Cole lo llama, abandona cualquier otra cosa.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Harlan Cole](Teniente_Harlan_Cole.md): Su jefe
 - [Derek Shaw](Derek_Shaw.md): Su subordinado
-- [Liam Mercer](Liam_Mercer.md): Su hermano *(propuesta nueva)*
+- [Liam Mercer](Liam_Mercer.md): Su hermano
 - [Al Kowalczyk](Al_Kowalczyk.md): Quien desconfía de él
 
 ### Arco por año
@@ -48,7 +48,7 @@
 
 - **Gancho de misión:** Pruebas sembradas y evidencia robada.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Es tu compañero de turno noche; te recibe con cordialidad.
 - **Qué le agrada (sube afinidad):** Obedecer, no preguntar por evidencia, ser discreto.
 - **Qué le molesta (baja afinidad):** Cuestionar su evidencia, nombrar a Liam.

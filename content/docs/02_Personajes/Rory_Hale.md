@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Cuervos del Bosque · Bloque G — Los Cuervos y la Placa Sucia
 - **Estado:** Antagonista (Años 4–5)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Carretera rural (punto elevado) | Observa tráfico y convoyes; prepara posiciones de tiro. |
 
 - **Variante (día libre / evento):** En días de caza real (otoño) se pierde en el bosque. Si no hay objetivos, pasa horas sin disparar.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Dante Briggs](Dante_Briggs.md): Su jefe y su deuda
@@ -47,7 +47,7 @@
 
 - **Gancho de misión:** Emboscadas de convoy y persecuciones en bosque.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Lo ves en la emboscada al convoy del Año 4.
 - **Qué le agrada (sube afinidad):** Respetar su lealtad, ofrecerle una salida.
 - **Qué le molesta (baja afinidad):** Insultar a Dante, humillarlo.

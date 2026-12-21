@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Banda del Terciopelo · Bloque F — La Banda del Terciopelo
 - **Estado:** Antagonista (Años 3–4)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -18,7 +18,7 @@
 ## 2. Personalidad e Historia
 - **Resumen:** Intercepta las frecuencias normales del OPD y se obsesiona con el canal encriptado de Elena.
 - **Motivación principal:** El reto de escuchar lo que otros no pueden. Cada canal cerrado es una ofensa.
-- **Secreto o conflicto interno:** Su hermano mayor Brett es sargento del OPD y también filtra información; ninguno sabe del otro *(propuesta nueva)*.
+- **Secreto o conflicto interno:** Su hermano mayor Brett es sargento del OPD y también filtra información; ninguno sabe del otro.
 
 ### Hoja de vida
 - **19 años:** hacker autodidacta; entra al sistema de su escuela
@@ -33,11 +33,11 @@
 | **22:00 – 04:00** | Camioneta de escucha / Edificio alto | Instala antenas y graba movimientos de patrulla durante el turno nocturno. |
 
 - **Variante (día libre / evento):** Los domingos visita a su madre; no sabe que su hermano Brett también filtra al OPD.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Elena Cruz](Elena_Cruz.md): Su rival invisible
-- [Brett Mercer](Brett_Mercer.md): Su hermano *(propuesta nueva)*
+- [Brett Mercer](Brett_Mercer.md): Su hermano
 - [Nadia Sterling](Nadia_Sterling.md): Su jefa
 
 ### Arco por año
@@ -46,7 +46,7 @@
 
 - **Gancho de misión:** Frecuencias comprometidas y vía de filtración entre Terciopelo y Placa Sucia.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Interceptas su señal durante un golpe del Año 3.
 - **Qué le agrada (sube afinidad):** Hablarle de tecnología, reconocer su habilidad.
 - **Qué le molesta (baja afinidad):** Subestimarlo, cortar su equipo.

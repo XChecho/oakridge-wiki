@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Placa Sucia · Bloque G — Los Cuervos y la Placa Sucia
 - **Estado:** Antagonista oculto (Años 2–5)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -22,7 +22,7 @@
 
 ### Hoja de vida
 - **30 años:** contratista de obra pública
-- **40 años:** su bodega es el blanco de Lantern Street; Cole lo avisa a tiempo *(propuesta nueva)*
+- **40 años:** su bodega es el blanco de Lantern Street; Cole lo avisa a tiempo
 - **47 años:** financia la campaña de Holloway
 - **55 años:** su dinero sostiene a la Placa Sucia
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Restaurante del Centro / Club privado | Cenas de negocios. No habla de Lantern Street con nadie. |
 
 - **Variante (día libre / evento):** Los sábados juega golf con el Alcalde. No recibe visitas en casa.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Richard Holloway](Richard_Holloway.md): Su aliado político
@@ -48,7 +48,7 @@
 
 - **Gancho de misión:** Cabo suelto del final y puente hacia el rol de Detective.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Aparece como nombre en una constructora en el Año 3.
 - **Qué le agrada (sube afinidad):** Cortesía, no mencionar Lantern Street.
 - **Qué le molesta (baja afinidad):** Preguntar por Lantern Street.

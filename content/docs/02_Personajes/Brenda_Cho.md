@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Ciudad · Bloque B — Vecinos, bar y comercio
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Estadio / Calles de la Cicloruta Nocturna | Dirige partidos y rutas ciclistas nocturnas con apoyo de voluntarios. |
 
 - **Variante (día libre / evento):** En días de Cicloruta Nocturna extiende su turno hasta medianoche. Evita al Teniente Cole desde que le entregó los nombres.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Maya Lin](Maya_Lin.md): Socia de la Cicloruta
@@ -48,7 +48,7 @@
 
 - **Gancho de misión:** Financia cámaras si cubres bien los eventos Medianos.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Te la presenta Maya Lin en una reunión del barrio.
 - **Qué le agrada (sube afinidad):** Cubrir bien los eventos Medianos, participar en actos comunitarios, respetar a voluntarios.
 - **Qué le molesta (baja afinidad):** Ausentarte de eventos del barrio, ignorar a los voluntarios, hablar mal de la comunidad.

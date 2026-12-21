@@ -42,7 +42,7 @@
 
 ## 4. Elenco ampliado (60 personajes)
 
-> Directorio completo por bloque. Las 47 fichas añadidas incluyen rutina diaria, relación con el protagonista y niveles de amistad/vínculo *(propuestas pendientes de aprobación)*. Historias de NPC: [05_Historias_NPC](../01_Historia_y_Guion/05_Historias_NPC.md). Fuente narrativa: [04_Contexto_Narrativo_y_Elenco_60_Personajes](../01_Historia_y_Guion/04_Contexto_Narrativo_y_Elenco_60_Personajes.md).
+> Directorio completo por bloque. Las 47 fichas añadidas incluyen rutina diaria, relación con el protagonista y niveles de amistad/vínculo *(aprobados como canon el 2026-12-20; los efectos numéricos se balancean en pruebas)*. Historias de NPC: [05_Historias_NPC](../01_Historia_y_Guion/05_Historias_NPC.md). Fuente narrativa: [04_Contexto_Narrativo_y_Elenco_60_Personajes](../01_Historia_y_Guion/04_Contexto_Narrativo_y_Elenco_60_Personajes.md).
 
 ### Bloque A — Departamento de Policía y Academia
 

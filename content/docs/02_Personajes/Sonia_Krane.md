@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Sindicato Pálido · Bloque E — El Sindicato Pálido
 - **Estado:** Antagonista (Años 2–3)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **22:00 – 01:00** | Restaurante del Centro / Calle | Se reúne con Cole o con un intermediario para entregar los nombres previos al arresto. |
 
 - **Variante (día libre / evento):** Cambia de lugar de reunión cada semana. Si te ve, finge ser asistente social.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Kevin Park](Kevin_Park.md): Su víctima
@@ -47,7 +47,7 @@
 
 - **Gancho de misión:** Cadena de chivos expiatorios.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** La ves reclutando jóvenes en un comedor popular (Año 2).
 - **Qué le agrada (sube afinidad):** Mantener distancia amable, no amenazarla, mostrar interés por los chicos.
 - **Qué le molesta (baja afinidad):** Presionarla, nombrar a Cole.

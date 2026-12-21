@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Ciudad · Bloque B — Vecinos, bar y comercio
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Joyería / Casa (centro) | Cierra a las 18:00 y almuerza tarde; no llama a Nora aunque marque dos veces. |
 
 - **Variante (día libre / evento):** Domingos cerrado. Si lo visitas con regularidad, te muestra la bóveda y guarda una taza de café para ti.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Nora Hayes](Nora_Hayes.md): Hija *(vínculo aprobado)*
@@ -49,7 +49,7 @@
 
 - **Gancho de misión:** Víctima de dos arcos y pista sobre el lavado del Terciopelo.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Patrullas su cuadra y te ofrece café en la joyería.
 - **Qué le agrada (sube afinidad):** Aceptar su café, avisarle de rondas, no sugerirle que pague protección.
 - **Qué le molesta (baja afinidad):** Insinuar que pague extorsión, hablar de Nora, tocar vitrinas sin pedir permiso.

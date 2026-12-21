@@ -6,7 +6,7 @@
 - **Facción / Bloque:** OPD y Academia · Bloque A — Departamento de Policía y Academia
 - **Estado:** Activo
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Comisaría Central / casa de huéspedes | Repasa apuntes. Pasa por el despacho de Cole «a saludar» si ya salió el Sargento Vance. |
 
 - **Variante (día libre / evento):** Día libre: se ofrece de voluntaria para eventos comunitarios. Si ascendiste, te busca primero.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Protagonista](Protagonista.md): Su entrenador
@@ -49,7 +49,7 @@
 
 - **Gancho de misión:** Espejo del Año 1 del jugador y herramienta involuntaria de Cole.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Es tu cadete asignada en el Año 3, al ascender a Oficial Senior.
 - **Qué le agrada (sube afinidad):** Contestar sus preguntas con paciencia, reconocer sus aciertos, compartir tu experiencia.
 - **Qué le molesta (baja afinidad):** Humillarla delante de otros, ignorarla, descalificar sus anotaciones.

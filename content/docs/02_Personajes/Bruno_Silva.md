@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Pistones de Hierro · Bloque D — Los Pistones de Hierro
 - **Estado:** Antagonista (Años 1–2)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **22:00 – 04:00** | Estacionamientos de Suburbios y Centro | Roba autopartes; evita cámaras y patrullas. |
 
 - **Variante (día libre / evento):** Cada domingo cena con su madre, sin excusas. Si lo atrapas ese día, se entrega sin pelear.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Carla Méndez](Carla_Mendez.md): Entrega a Carla
@@ -46,7 +46,7 @@
 
 - **Gancho de misión:** Robos de Primavera del Año 1.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Lo atrapas en Primavera A1 robando autopartes en un estacionamiento de Suburbios.
 - **Qué le agrada (sube afinidad):** Tratarlo sin humillarlo, no involucrar a su madre, escuchar por qué roba.
 - **Qué le molesta (baja afinidad):** Nombrar a su madre en voz alta, tratarlo como delincuente sin matices.

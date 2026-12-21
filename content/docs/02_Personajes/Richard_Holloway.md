@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Instituciones · Bloque C — Prensa, ayuntamiento, justicia y prisión
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -21,7 +21,7 @@
 - **Secreto o conflicto interno:** Cole tiene una grabación suya con Elías Vance pidiéndole «arreglar una prueba». Se sabe cómplice y no se atreve a soltarlo.
 
 ### Hoja de vida
-- **35 años:** concejal por Oakwood; recibe su primera donación grande de una constructora *(propuesta nueva)*
+- **35 años:** concejal por Oakwood; recibe su primera donación grande de una constructora
 - **47 años:** gana la alcaldía con el lema «Oakridge no se detiene»
 - **52 años:** empieza a pedir reportes mensuales de arrestos por distrito
 - **56 años:** busca la reelección y el favor de Cole
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Eventos benéficos / Restaurante del Centro | Cenas con empresarios. Escolta personal; rara vez pasa por barrios populares. |
 
 - **Variante (día libre / evento):** En campaña visita el Diner y el estadio para fotos. Solo recibe al jugador si hay prensa o buenas cifras.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Harlan Cole](Teniente_Harlan_Cole.md): Cómplice político
@@ -49,7 +49,7 @@
 
 - **Gancho de misión:** Presión política que alimenta los chivos expiatorios.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Lo conoces en un acto público o en una rueda de prensa.
 - **Qué le agrada (sube afinidad):** Entregar cifras claras, discreción en conferencias, evitar contradecirlo en público.
 - **Qué le molesta (baja afinidad):** Cuestionar cifras, hablar con prensa sin avisarle, exponer chivos expiatorios.

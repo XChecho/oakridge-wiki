@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Banda del Terciopelo · Bloque F — La Banda del Terciopelo
 - **Estado:** Antagonista (Años 3–4)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **18:00 – 23:00** | Objetivo / Apartamento | Participa en asaltos o espera. Revisa que no haya civiles en la zona de ataque. |
 
 - **Variante (día libre / evento):** En día de golpe se aísla desde la madrugada. Si hay niños en el objetivo, aborta.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Nadia Sterling](Nadia_Sterling.md): Su jefa
@@ -47,7 +47,7 @@
 
 - **Gancho de misión:** Negociación y táctica en paralelo.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Te lo cruzas en la negociación del Museo (Año 3).
 - **Qué le agrada (sube afinidad):** No usar civiles como escudo, respetar los acuerdos.
 - **Qué le molesta (baja afinidad):** Mentirle, arriesgar rehenes.

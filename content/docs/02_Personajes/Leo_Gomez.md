@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Pistones de Hierro · Bloque D — Los Pistones de Hierro
 - **Estado:** Antagonista (Años 1–2)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **17:00 – 22:00** | Callejón del muelle / Casa | Toma encargos de última hora. A veces pasa por el Diner a robar comida. |
 
 - **Variante (día libre / evento):** Los domingos duerme hasta tarde. Si un oficial le habla con respeto, baja la guardia.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Viktor Kovacs](Viktor_Kovacs.md): Su jefe
@@ -46,7 +46,7 @@
 
 - **Gancho de misión:** Persecución a pie en la Zona Industrial.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Lo persigues a pie por la Zona Industrial tras detectar que vigila patrullas.
 - **Qué le agrada (sube afinidad):** Hablarle como persona, ofrecerle una salida o un lugar donde dormir.
 - **Qué le molesta (baja afinidad):** Tratarlo como niño, humillarlo ante la banda.

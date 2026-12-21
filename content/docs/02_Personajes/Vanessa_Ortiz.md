@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Instituciones · Bloque C — Prensa, ayuntamiento, justicia y prisión
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Despacho / Casa / *Oakridge Diner* | Redacta mociones, sale tarde y cena casi siempre de pie. Abre el buzón de sobres sin remitente. |
 
 - **Variante (día libre / evento):** Los sábados trabaja desde casa con las persianas cerradas. No se reúne en la comisaría salvo caso formal.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Harlan Cole](Teniente_Harlan_Cole.md): Su objetivo
@@ -49,7 +49,7 @@
 
 - **Gancho de misión:** Tramita órdenes de allanamiento en secreto.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Te solicita una declaración sobre un expediente alterado.
 - **Qué le agrada (sube afinidad):** Entregar casos sólidos con evidencia limpia, ser puntual, no filtrar.
 - **Qué le molesta (baja afinidad):** Cerrar casos a la ligera, presentarle evidencia dudosa, filtraciones.

@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Pistones de Hierro · Bloque D — Los Pistones de Hierro
 - **Estado:** Antagonista (Años 1–2)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **20:00 – 02:00** | Embarcadero | Embarca las cajas sin etiquetar; entrega mensajes a Pistones o al Sindicato según el día. |
 
 - **Variante (día libre / evento):** Cuando cae una banda, cambia de turno y de embarcadero en menos de 48 horas.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Viktor Kovacs](Viktor_Kovacs.md): Su jefe
@@ -47,7 +47,7 @@
 
 - **Gancho de misión:** Carga nocturna y vacío de poder.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Te topas con sus cajas sin etiqueta en un embarcadero de noche (Año 1).
 - **Qué le agrada (sube afinidad):** Hablarle con calma, no mencionar deudas de juego en público.
 - **Qué le molesta (baja afinidad):** Interrogarlo frente a la tripulación, presionar a su familia.

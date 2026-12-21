@@ -6,7 +6,7 @@
 - **Facción / Bloque:** OPD y Academia · Bloque A — Departamento de Policía y Academia
 - **Estado:** Activo
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -22,7 +22,7 @@
 
 ### Hoja de vida
 - **30 años:** patólogo en otra ciudad
-- **39 años:** asistente del forense de Oakridge cuando se archiva el caso Brandt *(propuesta nueva)*
+- **39 años:** asistente del forense de Oakridge cuando se archiva el caso Brandt
 - **49 años:** jefe de la sala de autopsias
 
 ## 3. Rutina Diaria
@@ -33,7 +33,7 @@
 | **17:00 – 22:00** | *Oakridge Diner* / casa | Come con su hermana Brenda los jueves. El resto de noches lee informes con una lámpara de escritorio. |
 
 - **Variante (día libre / evento):** Si el jugador entrega evidencia nueva en la tarde, se queda hasta 22:00 sin quejarse. Su carpeta del caso Brandt no sale nunca del cajón.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Brenda Cho](Brenda_Cho.md): Hermano de Brenda
@@ -46,7 +46,7 @@
 
 - **Gancho de misión:** Peritajes y prueba clave contra Cole.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Te entrega el primer informe de balística de una persecución.
 - **Qué le agrada (sube afinidad):** Entregar evidencia bien embalada, respetar la cadena de custodia, preguntar antes de suponer.
 - **Qué le molesta (baja afinidad):** Llevarle evidencia contaminada, exigirle conclusiones sin pruebas, apurarlo.

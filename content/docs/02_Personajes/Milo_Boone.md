@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Cuervos del Bosque · Bloque G — Los Cuervos y la Placa Sucia
 - **Estado:** Antagonista (Años 4–5)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **18:00 – 23:00** | Campamento / Cabaña | Cocina para los rehenes y habla con ellos más de lo prudente. |
 
 - **Variante (día libre / evento):** Si un rehén se enferma, no se mueve de la cabaña. Los días de traslado muda a todos en menos de una hora.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Dante Briggs](Dante_Briggs.md): Su jefe
@@ -45,7 +45,7 @@
 
 - **Gancho de misión:** Operativo de rescate en cabaña.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Encuentras una de sus cabañas con rehenes (Año 4).
 - **Qué le agrada (sube afinidad):** Tratar bien a los rehenes, cumplir pactos.
 - **Qué le molesta (baja afinidad):** Violencia contra rehenes, mentirle.

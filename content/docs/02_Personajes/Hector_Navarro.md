@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Instituciones · Bloque C — Prensa, ayuntamiento, justicia y prisión
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -23,7 +23,7 @@
 ### Hoja de vida
 - **22 años:** estudia diseño gráfico un año y abandona
 - **25 años:** falsifica matrículas para los Pistones
-- **34 años:** lo arrestan en un allanamiento; Tasha Quinn lo reemplaza *(propuesta nueva)*
+- **34 años:** lo arrestan en un allanamiento; Tasha Quinn lo reemplaza
 - **39 años:** informante de Donovan
 
 ## 3. Rutina Diaria
@@ -34,7 +34,7 @@
 | **17:00 – 21:00** | Celda / Sala de visitas | Reuniones con Donovan o con el jugador (si hay permiso); entrega datos a cambio de libros de dibujo. |
 
 - **Variante (día libre / evento):** Los miércoles es día de visitas; los jueves hay revisión. Si los Cuervos tienen presencia, pide traslado.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Tina Navarro](Tina_Navarro.md): Su hermana
@@ -49,7 +49,7 @@
 
 - **Gancho de misión:** Visitas a la cárcel.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Primera visita a Blackwood con permiso de Donovan.
 - **Qué le agrada (sube afinidad):** Libros de dibujo, discreción, cumplir tus promesas de protección.
 - **Qué le molesta (baja afinidad):** Visitas sin permiso, pedirle nombres sin ofrecer nada, amenazarlo.

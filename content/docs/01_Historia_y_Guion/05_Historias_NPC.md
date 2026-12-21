@@ -125,7 +125,7 @@
 - **Aliado**: tras la amenaza de Otoño acepta cámaras y cambia horarios. En el Año 3 te avisa de un tasador (Moreau) que preguntó demasiado por sus piezas.
 
 - **Dilema:** Convencerlo de pagar la cuota para que su hija esté a salvo, o dejarlo resistir y vigilar la tienda a costa de tu turno.
-- **Premio:** Alarma mejorada, el aviso previo del Año 3 y la reconciliación Hayes padre e hija *(propuesta nueva)*.
+- **Premio:** Alarma mejorada, el aviso previo del Año 3 y la reconciliación Hayes padre e hija.
 - **Si lo ignoras:** El atraco del Año 3 llega sin preaviso y hay un rehén.
 - **Hilo que alimenta:** Pistones (amenaza A1) · Terciopelo (golpe A3)
 

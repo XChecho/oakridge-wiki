@@ -1,5 +1,7 @@
 # Ciudad de Oakridge (Mapa General)
 
+> Distribución vigente en el [Plano maestro 04](Plano_Maestro_04.md). 
+
 > **Concepto geográfico:** Una ciudad estadounidense mediana rodeada de bosque y costa/río, diseñada como un **mundo abierto compacto** donde puedas ir a pie por el centro o cruzar rápido en patrulla/camioneta entre distritos.
 
 ---

@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Sindicato Pálido · Bloque E — El Sindicato Pálido
 - **Estado:** Antagonista (Años 2–3)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **22:00 – 02:00** | *El Ancla* | Se sienta en una mesa lejana a la barra; mira a Rosa sin atreverse a hablarle. |
 
 - **Variante (día libre / evento):** Los martes cena con Rosa y no menciona nada. Si lo arrestas, se desmorona; si lo ayudas, se vuelve testigo.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Rosa Delgado](Rosa_Delgado.md): Su hermana
@@ -47,7 +47,7 @@
 
 - **Gancho de misión:** Dilema moral con Rosa Delgado.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Primer encuentro en el Año 2, cuando lo detienes cerca de El Ancla.
 - **Qué le agrada (sube afinidad):** Respetar su vínculo con Rosa, ofrecerle una salida, mantener discreción.
 - **Qué le molesta (baja afinidad):** Hablar de Rosa sin su permiso, exponerlo ante ella.

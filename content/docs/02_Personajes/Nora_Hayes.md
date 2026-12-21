@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Ciudad · Bloque B — Vecinos, bar y comercio
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **17:00 – 22:00** | *Oakridge Diner* / Gimnasio municipal | Cena rápido y entrena con Leonard Briggs. No visita la joyería de su padre. |
 
 - **Variante (día libre / evento):** Si hubo un evento Grande en el día, no sale del hospital hasta que todos tengan alta.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Arthur Hayes](Arthur_Hayes.md): Padre *(vínculo aprobado)*
@@ -47,7 +47,7 @@
 
 - **Gancho de misión:** Detección de lotes y primeros auxilios.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Llegas a un choque y ella ya atiende al herido.
 - **Qué le agrada (sube afinidad):** Dar espacio para atender, informar el estado de la escena, avisar si hay químicos.
 - **Qué le molesta (baja afinidad):** Obstruir la ambulancia, interrogar a heridos antes de la atención, ignorar sus advertencias.

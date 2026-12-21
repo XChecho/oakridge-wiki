@@ -6,7 +6,7 @@
 - **Facción / Bloque:** OPD y Academia · Bloque A — Departamento de Policía y Academia
 - **Estado:** Activo
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **22:00 – 06:00** | Patrulla nocturna (Zona Industrial y Centro) | Turno noche. Hace paradas en esquinas conocidas donde recoge sobres pequeños. |
 
 - **Variante (día libre / evento):** Día libre: se queda en casa o en un bar lejos de su distrito. Si Mercer le escribe, contesta de inmediato.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Brett Mercer](Brett_Mercer.md): Su contacto
@@ -47,7 +47,7 @@
 
 - **Gancho de misión:** Eslabón menor de la Placa Sucia; rescatable.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Lo cruzas en rondas de turno noche; parece cansado y cordial.
 - **Qué le agrada (sube afinidad):** Invitarle café sin segundas intenciones, ofrecer ayuda para sus problemas sin juzgar.
 - **Qué le molesta (baja afinidad):** Hablarle de ética, mencionar a Mercer o a Cole, interrogarlo sin motivo.

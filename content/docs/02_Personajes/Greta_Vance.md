@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Cuervos del Bosque · Bloque G — Los Cuervos y la Placa Sucia
 - **Estado:** Antagonista (Años 4–5)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **21:00 – 02:00** | Motel de carretera / Campamento | Cambia de lugar casi cada noche. Lee el obituario de su nombre prestado. |
 
 - **Variante (día libre / evento):** No se detiene en el mismo pueblo dos días seguidos. Si hay un retén cerca, desvía por caminos rurales.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Dante Briggs](Dante_Briggs.md): Su jefe
@@ -44,7 +44,7 @@
 
 - **Gancho de misión:** Células móviles de distribución.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Te cruzas con su furgoneta en un retén rural (Año 4).
 - **Qué le agrada (sube afinidad):** No revelar su nombre real, respetar su rutina.
 - **Qué le molesta (baja afinidad):** Mencionar su orden de arresto, perseguirla sin necesidad.

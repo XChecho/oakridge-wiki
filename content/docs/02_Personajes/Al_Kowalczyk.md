@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Ciudad · Bloque B — Vecinos, bar y comercio
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Depósito de grúas / *El Ancla* | Fotografía los maleteros antes de entregarlos al depósito oficial; después toma una cerveza sin conversar. |
 
 - **Variante (día libre / evento):** Si hubo una persecución grande, se queda hasta que el último auto esté en el patio. Los domingos duerme.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Brett Mercer](Brett_Mercer.md): Mercer maneja el depósito
@@ -48,7 +48,7 @@
 
 - **Gancho de misión:** Pistas ocultas en maleteros y registro de entradas del depósito.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Aparece en una persecución con la grúa para remolcar un auto.
 - **Qué le agrada (sube afinidad):** Avisarle antes de remolcar, no obstruir maniobras, reconocer sus fotos.
 - **Qué le molesta (baja afinidad):** Presionarlo por tiempos, ignorar sus advertencias sobre el depósito.

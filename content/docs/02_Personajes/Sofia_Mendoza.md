@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Ciudad · Bloque B — Vecinos, bar y comercio
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **18:00 – 06:00** | Farmacia 24h (Distrito Central) | Atiende mostrador y reposición de inventario. De madrugada revisa la mercancía que no cuadra. |
 
 - **Variante (día libre / evento):** Cuando hay examen, no trabaja. Si la ves en el pasillo, te pregunta si te dolió algo en la patrulla.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Nora Hayes](Nora_Hayes.md): Su modelo a seguir
@@ -47,7 +47,7 @@
 
 - **Gancho de misión:** Vida personal y trama del Sindicato.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Es tu vecina; te cruzas con ella al regresar de madrugada.
 - **Qué le agrada (sube afinidad):** Acompañarla de regreso si es tarde, no cuestionar su horario, respetar su estudio.
 - **Qué le molesta (baja afinidad):** Mencionar la farmacia en voz alta, hacerle preguntas sobre su inventario.

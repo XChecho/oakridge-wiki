@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Pistones de Hierro · Bloque D — Los Pistones de Hierro
 - **Estado:** Antagonista (Años 1–2)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | *El Ancla* / Bodega del muelle | Reporta a Viktor, vigila a un secuestrado cuando hay encargo, y regresa antes de que su hija duerma. |
 
 - **Variante (día libre / evento):** Domingos lleva a su hija al puerto «para ver los barcos». Ese día no cobra.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Maya Lin](Maya_Lin.md): Su cuota mensual
@@ -48,7 +48,7 @@
 
 - **Gancho de misión:** Extorsión a Maya Lin y custodia del secuestrado.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Lo ves cobrando a Maya Lin en el Diner durante el Año 1.
 - **Qué le agrada (sube afinidad):** Que no menciones a su hija, hablarle sin alzar la voz, cumplir tu palabra.
 - **Qué le molesta (baja afinidad):** Amenazar a su familia, escenas públicas, humillarlo.

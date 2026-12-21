@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Instituciones · Bloque C — Prensa, ayuntamiento, justicia y prisión
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Casa / Biblioteca del Condado | Lee jurisprudencia y estudia casos pasados; todavía repasa el caso en el que cedió. |
 
 - **Variante (día libre / evento):** Los sábados pasea por el lago. Si pides una orden sin pruebas físicas, la rechaza y no repite razones.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Vanessa Ortiz](Vanessa_Ortiz.md): Fiscal a la que respeta
@@ -47,7 +47,7 @@
 
 - **Gancho de misión:** Autoriza allanamientos.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Pides tu primera orden de allanamiento ante su juzgado.
 - **Qué le agrada (sube afinidad):** Pruebas físicas, redacción clara, puntualidad en audiencias.
 - **Qué le molesta (baja afinidad):** Resúmenes vagos, órdenes sin pruebas, insinuar presión política.

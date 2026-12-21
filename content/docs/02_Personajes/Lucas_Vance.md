@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Ciudad · Bloque B — Vecinos, bar y comercio
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **17:00 – 22:00** | *El Ancla* (escenario) | Los viernes toca en vivo a las 21:00; el resto de noches toma turnos de barra. |
 
 - **Variante (día libre / evento):** Evita cruzarse con su tío Marcus. Si el jugador pregunta por Marcus, cambia la canción.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Marcus Vance](Sargento_Vance.md): Tío
@@ -46,7 +46,7 @@
 
 - **Gancho de misión:** Declaración que conecta con el secuestro.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Lo ves tocar en El Ancla un viernes de tu primer año; luego aparece como testigo.
 - **Qué le agrada (sube afinidad):** Pedir canciones, reconocer su talento, no mencionar a su tío salvo que él lo haga.
 - **Qué le molesta (baja afinidad):** Hablar de Marcus como si lo supieras todo, tratarlo como niño.

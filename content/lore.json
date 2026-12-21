@@ -120,7 +120,7 @@
    "bio": "Mentor cínico que enseña con dureza porque ya enterró a un compañero. Protocolo, papeleo y fuerza progresiva son su religión.",
    "cv": [
     "24 — entra al OPD; forma pareja con Daniel Brandt",
-    "32 — Operación Lantern Street: Brandt muere; el expediente desaparece (nuevo)",
+    "32 — Operación Lantern Street: Brandt muere; el expediente desaparece",
     "33 — deja la calle y pasa a instruir en la Academia",
     "42 — te asigna a la Patrulla 04"
    ],
@@ -236,7 +236,7 @@
    "bio": "Veterano «eficiente y amable» que vende rutas, encubre zonas de fentanilo y fabrica chivos expiatorios para mantener estadísticas perfectas.",
    "cv": [
     "28 — promoción de academia con Miller; brilla en papeleo, no en calle",
-    "40 — Lantern Street: avisa a un donante antes del allanamiento y cobra su primer sobre (nuevo)",
+    "40 — Lantern Street: avisa a un donante antes del allanamiento y cobra su primer sobre",
     "41 — asciende a Teniente de Asuntos Administrativos",
     "46 — controla qué reportes llegan a la fiscalía",
     "50 — compra y vende horarios, rutas y expedientes"
@@ -353,7 +353,7 @@
    "cv": [
     "24 — entra al OPD",
     "49 — lesión de espalda; lo mandan al archivo",
-    "49 — copia el expediente de Lantern Street antes de que lo borren y lo guarda sin leerlo (nuevo)",
+    "49 — copia el expediente de Lantern Street antes de que lo borren y lo guarda sin leerlo",
     "59 — cuenta los días para el retiro"
    ],
    "mot": "Llegar a la jubilación sin que nada lo despierte de noche.",
@@ -549,7 +549,7 @@
    "bio": "Analiza pureza de fentanilo y balística. Solo dice lo que puede probar.",
    "cv": [
     "30 — patólogo en otra ciudad",
-    "39 — asistente del forense de Oakridge cuando se archiva el caso Brandt (nuevo)",
+    "39 — asistente del forense de Oakridge cuando se archiva el caso Brandt",
     "49 — jefe de la sala de autopsias"
    ],
    "mot": "Que los muertos hablen en un juicio.",
@@ -700,7 +700,7 @@
    "look": "Overol con grasa, tatuaje de pistón en el antebrazo.",
    "bio": "Repara las patrullas del OPD y se niega a troquelar chasis robados. Sabe qué pieza viene de dónde.",
    "cv": [
-    "17 — aprendiz en el taller de Kovacs; se tatúa el pistón (nuevo)",
+    "17 — aprendiz en el taller de Kovacs; se tatúa el pistón",
     "19 — se va tras ver cómo troquelan un chasis robado",
     "25 — abre su propio taller en la Zona Industrial",
     "35 — repara patrullas y resiste a los Pistones"
@@ -1247,7 +1247,7 @@
    "cv": [
     "24 — pasante en el Chronicle; cubre sucesos y juzgados",
     "28 — su primera nota sobre una detención dudosa hace que Holloway pida su despido",
-    "30 — recibe un sobre anónimo con la primera página de un informe forense sobre un policía llamado Brandt (nuevo)",
+    "30 — recibe un sobre anónimo con la primera página de un informe forense sobre un policía llamado Brandt",
     "31 — investiga a Cole sin decírselo a nadie"
    ],
    "mot": "Publicar algo que cambie una decisión y no solo una opinión.",
@@ -1357,7 +1357,7 @@
    "look": "Traje caro, sonrisa de campaña, pin del escudo de la ciudad.",
    "bio": "Vende Oakridge como «ciudad segura» para atraer inversión. Quiere cifras limpias de arrestos y no pregunta de dónde salen.",
    "cv": [
-    "35 — concejal por Oakwood; recibe su primera donación grande de una constructora (nuevo)",
+    "35 — concejal por Oakwood; recibe su primera donación grande de una constructora",
     "47 — gana la alcaldía con el lema «Oakridge no se detiene»",
     "52 — empieza a pedir reportes mensuales de arrestos por distrito",
     "56 — busca la reelección y el favor de Cole"
@@ -1563,7 +1563,7 @@
    "cv": [
     "22 — estudia diseño gráfico un año y abandona",
     "25 — falsifica matrículas para los Pistones",
-    "34 — lo arrestan en un allanamiento; Tasha Quinn lo reemplaza (nuevo)",
+    "34 — lo arrestan en un allanamiento; Tasha Quinn lo reemplaza",
     "39 — informante de Donovan"
    ],
    "mot": "Proteger a su hermana Tina desde adentro.",
@@ -1661,7 +1661,7 @@
    "bio": "Ex-corredor clandestino que convirtió el cierre del astillero en peaje. Pragmático; solo es brutal cuando el negocio lo exige.",
    "cv": [
     "22 — corredor clandestino en la carretera oeste",
-    "26 — abre el taller clandestino «El Pistón»; su primer aprendiz es Sam Morales (nuevo)",
+    "26 — abre el taller clandestino «El Pistón»; su primer aprendiz es Sam Morales",
     "33 — cierra el astillero; desarma camiones abandonados",
     "36 — funda los Pistones de Hierro",
     "44 — controla muelles, contrabando y un secuestro"
@@ -1994,7 +1994,7 @@
    "bio": "Imprime matrículas falsas para las camionetas negras hasta que cae en un allanamiento.",
    "cv": [
     "20 — estudia diseño gráfico",
-    "25 — conoce a Héctor Navarro; aprende el oficio de él (nuevo)",
+    "25 — conoce a Héctor Navarro; aprende el oficio de él",
     "26 — su primer encargo para Viktor",
     "28 — cae en allanamiento"
    ],
@@ -2355,7 +2355,7 @@
    "look": "Traje sastre oscuro, cronómetro de bolsillo, guantes de cuero.",
    "bio": "Ex-auditora de seguridad convertida en ladrona de guante blanco. Estudia los horarios de patrullaje y planea cada golpe a la décima de segundo.",
    "cv": [
-    "24 — auditora en Aegis Civic Systems, contratista del Ayuntamiento (nuevo)",
+    "24 — auditora en Aegis Civic Systems, contratista del Ayuntamiento",
     "30 — documenta fallas graves y la despiden",
     "31 — pierde la demanda",
     "33 — recluta su célula",
@@ -2590,7 +2590,7 @@
     "29 — Nadia lo recluta tras ver cómo descifra un canal municipal"
    ],
    "mot": "El reto de escuchar lo que otros no pueden. Cada canal cerrado es una ofensa.",
-   "sec": "Su hermano mayor Brett es sargento del OPD y también filtra información; ninguno sabe del otro (nuevo).",
+   "sec": "Su hermano mayor Brett es sargento del OPD y también filtra información; ninguno sabe del otro.",
    "rel": [
     [
      "04",
@@ -2598,7 +2598,7 @@
     ],
     [
      "58",
-     "Su hermano (nuevo)"
+     "Su hermano"
     ],
     [
      "48",
@@ -2810,7 +2810,7 @@
     "45 — controla el depósito"
    ],
    "mot": "Dinero y estatus sin mancharse las manos.",
-   "sec": "Su hermano Liam trabaja para Nadia (nuevo).",
+   "sec": "Su hermano Liam trabaja para Nadia.",
    "rel": [
     [
      "05",
@@ -2822,7 +2822,7 @@
     ],
     [
      "53",
-     "Su hermano (nuevo)"
+     "Su hermano"
     ],
     [
      "23",
@@ -2900,7 +2900,7 @@
    "bio": "Dueño de constructoras que lava dinero de Cole y Holloway. Nadie lo ha acusado de nada y por eso nadie lo vigila.",
    "cv": [
     "30 — contratista de obra pública",
-    "40 — su bodega es el blanco de Lantern Street; Cole lo avisa a tiempo (nuevo)",
+    "40 — su bodega es el blanco de Lantern Street; Cole lo avisa a tiempo",
     "47 — financia la campaña de Holloway",
     "55 — su dinero sostiene a la Placa Sucia"
    ],
@@ -2997,7 +2997,7 @@
    "origen": [
     [
      "Hace 11 años",
-     "Cierran el astillero Harmon & Voss y dos plantas automotrices en un mismo trimestre. Unos 900 empleos del sur desaparecen. (nuevo)"
+     "Cierran el astillero Harmon & Voss y dos plantas automotrices en un mismo trimestre. Unos 900 empleos del sur desaparecen."
     ],
     [
      "Hace 9 años",
@@ -3093,7 +3093,7 @@
    "origen": [
     [
      "Hace 7 años",
-     "La planta farmacéutica Calder-Meyer cierra. Mateo Salgado, técnico de control de calidad con 14 años de servicio, queda sin liquidación. (nuevo)"
+     "La planta farmacéutica Calder-Meyer cierra. Mateo Salgado, técnico de control de calidad con 14 años de servicio, queda sin liquidación."
     ],
     [
      "Hace 6 años",
@@ -3197,7 +3197,7 @@
    "origen": [
     [
      "Hace 6 años",
-     "Nadia Sterling, auditora de seguridad en la contratista Aegis Civic Systems, documenta fallas graves en alarmas del Museo y del Banco. La despiden y la silencian con un acuerdo de confidencialidad. (nuevo)"
+     "Nadia Sterling, auditora de seguridad en la contratista Aegis Civic Systems, documenta fallas graves en alarmas del Museo y del Banco. La despiden y la silencian con un acuerdo de confidencialidad."
     ],
     [
      "Hace 5 años",
@@ -3391,7 +3391,7 @@
    "origen": [
     [
      "Hace 10 años",
-     "Operación Lantern Street: Vance y su compañero Daniel Brandt allanan una bodega ligada a Elías Vance, contratista y donante del alcalde. Cole avisó antes y cobra su primer sobre. Brandt muere; el expediente desaparece. (nuevo)"
+     "Operación Lantern Street: Vance y su compañero Daniel Brandt allanan una bodega ligada a Elías Vance, contratista y donante del alcalde. Cole avisó antes y cobra su primer sobre. Brandt muere; el expediente desaparece."
     ],
     [
      "Hace 9 años",

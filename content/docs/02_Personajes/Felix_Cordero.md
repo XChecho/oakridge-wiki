@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Sindicato Pálido · Bloque E — El Sindicato Pálido
 - **Estado:** Antagonista (Años 2–3)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Residencia / Restaurante del Centro | Cena con Salgado y se reúne después con Cole, a quien da datos del jefe. |
 
 - **Variante (día libre / evento):** Los sábados es el único día en que se aparta de Salgado; ese día está más vulnerable.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Mateo Salgado](Mateo_Salgado.md): Su jefe
@@ -46,7 +46,7 @@
 
 - **Gancho de misión:** Evento mediano: convoy comprometido.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Lo ves escoltando a Salgado frente al Juzgado Central.
 - **Qué le agrada (sube afinidad):** Respeto profesional, no cuestionar su lealtad delante de Salgado.
 - **Qué le molesta (baja afinidad):** Insinuar que es desleal, nombrar a Cole en público.

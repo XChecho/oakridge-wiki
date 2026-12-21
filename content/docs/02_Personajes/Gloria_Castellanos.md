@@ -6,7 +6,7 @@
 - **Facción / Bloque:** OPD y Academia · Bloque A — Departamento de Policía y Academia
 - **Estado:** Activo
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **17:00 – 22:00** | Polígono vacío / casa | Dispara sola en horario cerrado, con munición propia. Después regresa a casa y apaga las luces temprano. |
 
 - **Variante (día libre / evento):** Los jueves acepta recertificar a oficiales en servicio; los miércoles por la noche no responde llamadas.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Marcus Vance](Sargento_Vance.md): Colega de Academia
@@ -47,7 +47,7 @@
 
 - **Gancho de misión:** Desbloquea puntería y arma larga.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Módulo 3 de la Academia, durante tu prólogo.
 - **Qué le agrada (sube afinidad):** Llegar puntual, respetar el polígono, explicar por qué disparaste, no solo si acertaste.
 - **Qué le molesta (baja afinidad):** Disparar sin identificarse, bromear con las armas, llegar tarde.

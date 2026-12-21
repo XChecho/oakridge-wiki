@@ -6,7 +6,7 @@
 - **Facción / Bloque:** OPD y Academia · Bloque A — Departamento de Policía y Academia
 - **Estado:** Activo
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **17:00 – 22:00** | Gimnasio municipal / *Oakridge Diner* | Entrena Vigor y presume cifras de arresto. Si el Teniente Cole anda cerca, se queda hasta que lo vea. |
 
 - **Variante (día libre / evento):** Día libre: no descansa; se ofrece de voluntario para turnos extra. Tras un reporte rechazado evita la comisaría y se queda en el garaje.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Protagonista](Protagonista.md): Rival y espejo
@@ -48,7 +48,7 @@
 
 - **Gancho de misión:** Rivalidad de arrestos; su elección es el primer ejemplo de a quién llega Cole.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Compañero de promoción en la Academia; vuelven a coincidir en el primer turno.
 - **Qué le agrada (sube afinidad):** Que lo respetes como igual, reconocer sus arrestos, compartir créditos en un reporte.
 - **Qué le molesta (baja afinidad):** Corregirlo delante de otros, citar el protocolo como reproche, quitarle un arresto.

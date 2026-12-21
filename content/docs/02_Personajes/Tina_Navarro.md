@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Placa Sucia · Bloque G — Los Cuervos y la Placa Sucia
 - **Estado:** Antagonista oculto (Años 2–5)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **20:00 – 23:00** | Apartamento / Visita a Blackwood (fines de semana) | Escribe cartas a su hermano; los sábados lo visita si hay permiso. |
 
 - **Variante (día libre / evento):** Los días de visita llega pálida y habla poco. Si le prometes protección, deja de mirar el teléfono.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Héctor Navarro](Hector_Navarro.md): Su hermano
@@ -46,7 +46,7 @@
 
 - **Gancho de misión:** Rescate emocional.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Es una compañera joven; compartes pasillos y turnos.
 - **Qué le agrada (sube afinidad):** Discreción, ofrecer ayuda sin presionar, proteger su secreto.
 - **Qué le molesta (baja afinidad):** Presionarla, mencionar a su hermano sin permiso.

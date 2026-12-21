@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Ciudad · Bloque B — Vecinos, bar y comercio
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Casa / Bosque (cabaña) | Cierra el gimnasio y, una vez por semana, sube con víveres a la cabaña donde se esconde Dante. |
 
 - **Variante (día libre / evento):** Los domingos el gimnasio está cerrado; regresa al bosque solo. Desde el Año 4 cambia la ruta cada vez.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Dante Briggs](Dante_Briggs.md): Sobrino
@@ -48,7 +48,7 @@
 
 - **Gancho de misión:** Pista de la cabaña de Dante y arco de decisión familiar.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Te inscribes en el gimnasio municipal para entrenar Vigor y Táctica.
 - **Qué le agrada (sube afinidad):** Entrenar con constancia, controlar la fuerza, cuidar a los chicos más jóvenes.
 - **Qué le molesta (baja afinidad):** Presumir fuerza, golpear sin técnica, pronunciar el nombre de Dante con desprecio.

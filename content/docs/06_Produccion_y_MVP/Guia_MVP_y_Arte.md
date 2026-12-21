@@ -53,7 +53,7 @@ En lugar de construir los 5 años y 5 distritos de golpe, el **MVP** demuestra e
 
 ## 3. Checklist de Producción Antes de los Eventos (Orden Recomendado)
 
-1. **Boceto de Mapa (Blockout):** Ya definido en [Plano del Distrito Central e Interiores](../03_Mundo_y_Ambientes/Plano_Distrito_Central.md) (`80 x 60 tiles` + 3 interiores MVP).
+1. **Distribución aprobada** en el [Plano maestro 04](../03_Mundo_y_Ambientes/Plano_Maestro_04.md). Pendiente de validar dimensiones y recorridos en Godot.
 2. **Biblia de Arte (`32 x 32 px`):** Paleta oficial de 32 colores, layouts de spritesheets y lista exacta de archivos Lote 1 en [Biblia de Arte Pixel Art (`32 x 32 px`)](Biblia_de_Arte_32x32.md).
 3. **Prototipo "Cajas Grises" en Godot (sin esperar al arte final):** Probar cámara, caminar, subir al Sedán Patrulla, reloj de 28 días y colisiones mientras el arte se dibuja en paralelo.
 4. **Lista de Arte MVP (Lote 1):**

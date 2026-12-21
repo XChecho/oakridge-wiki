@@ -6,7 +6,7 @@
 - **Facción / Bloque:** OPD y Academia · Bloque A — Departamento de Policía y Academia
 - **Estado:** Activo
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -23,7 +23,7 @@
 ### Hoja de vida
 - **24 años:** entra al OPD
 - **49 años:** lesión de espalda; lo mandan al archivo
-- **49 años:** copia el expediente de Lantern Street antes de que lo borren y lo guarda sin leerlo *(propuesta nueva)*
+- **49 años:** copia el expediente de Lantern Street antes de que lo borren y lo guarda sin leerlo
 - **59 años:** cuenta los días para el retiro
 
 ## 3. Rutina Diaria
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Casa de Oakwood / *El Ancla* | Cena sola frente al televisor; los viernes toma una cerveza en El Ancla, en la mesa del fondo, sin hablar con nadie del OPD. |
 
 - **Variante (día libre / evento):** Cuenta los días en un calendario del archivo. Los domingos no pisa la comisaría; pasea por el parque municipal con el termo.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Marcus Vance](Sargento_Vance.md): Le debe una explicación
@@ -48,7 +48,7 @@
 
 - **Gancho de misión:** Cadena de amistad que abre el archivo de hace 10 años.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Te lo asignan como compañero de guardia en el archivo durante tu primera semana.
 - **Qué le agrada (sube afinidad):** Cubrir sus guardias, café caliente, no preguntar por el sótano antes de tiempo.
 - **Qué le molesta (baja afinidad):** Apurarlo, hacer ruido en el archivo, mencionar a Cole delante de él.

@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Instituciones · Bloque C — Prensa, ayuntamiento, justicia y prisión
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Restaurante del Centro | Cenas con clientes del Sindicato. Llama a Salgado antes de acostarse. |
 
 - **Variante (día libre / evento):** Los domingos juega golf y no contesta llamadas de la comisaría.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Mateo Salgado](Mateo_Salgado.md): Su cliente y su miedo
@@ -48,7 +48,7 @@
 
 - **Gancho de misión:** Mecánica de papeleo con consecuencia en pasillos.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Te interroga en una audiencia por un reporte con fallas.
 - **Qué le agrada (sube afinidad):** Reportes impecables, citar el Miranda, no dejar casillas vacías.
 - **Qué le molesta (baja afinidad):** Reportes incompletos, cortarlo en audiencias, burlas.

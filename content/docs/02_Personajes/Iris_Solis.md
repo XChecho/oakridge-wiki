@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Sindicato Pálido · Bloque E — El Sindicato Pálido
 - **Estado:** Antagonista (Años 2–3)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Apartamento sobre el sótano | Casi no sale; ve noticias de sobredosis y repasa notas del laboratorio. |
 
 - **Variante (día libre / evento):** Si el jugador la visita, se esconde detrás de la puerta. Cuando hay contaminación grave, no duerme.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Mateo Salgado](Mateo_Salgado.md): Su jefe
@@ -47,7 +47,7 @@
 
 - **Gancho de misión:** Allanamiento al laboratorio.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** El laboratorio aparece en el Año 2; la conoces en el allanamiento del Año 3.
 - **Qué le agrada (sube afinidad):** Escucharla sin amenazar, reconocer su talento, ofrecer protección real.
 - **Qué le molesta (baja afinidad):** Amenazas, desprecio por su trabajo, nombrar a Félix Cordero.

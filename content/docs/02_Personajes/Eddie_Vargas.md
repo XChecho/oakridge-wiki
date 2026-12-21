@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Pistones de Hierro · Bloque D — Los Pistones de Hierro
 - **Estado:** Antagonista (Años 1–2)
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **20:00 – 04:00** | Rutas nocturnas (Zona Industrial y carretera) | Conduce las camionetas negras sin placas en convoyes y carreras. |
 
 - **Variante (día libre / evento):** Los domingos visita a una vieja pista sin autorización para correr solo. Si lo ves a solas, está más nervioso.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Viktor Kovacs](Viktor_Kovacs.md): Su jefe
@@ -47,7 +47,7 @@
 
 - **Gancho de misión:** Persecución paralela y cadena de pistas.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Primera persecución del Año 1 (Verano); lo reconoces por las camionetas negras sin placas.
 - **Qué le agrada (sube afinidad):** Respetar el duelo de conducción, cumplir lo pactado, no tocar a su familia.
 - **Qué le molesta (baja afinidad):** Embestirlo, sirenas innecesarias, mencionar a Viktor como si fuera su dueño.

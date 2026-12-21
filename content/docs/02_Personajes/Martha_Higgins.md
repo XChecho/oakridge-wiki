@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Ciudad · Bloque B — Vecinos, bar y comercio
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -34,7 +34,7 @@
 | **17:00 – 22:00** | Tienda / Departamento sobre la tienda | Cierra a las 21:00. Hace cuentas, reza un poco y revisa quién le debe. |
 
 - **Variante (día libre / evento):** Domingos abre solo hasta mediodía. Si ves a un niño perdido por la calle, ya lo tiene en el mostrador.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Maya Lin](Maya_Lin.md): Amiga de décadas
@@ -48,7 +48,7 @@
 
 - **Gancho de misión:** Alertas de barrio y testimonio protegido.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Atiendes su primer reporte: un niño perdido en la esquina.
 - **Qué le agrada (sube afinidad):** Comprar en su tienda, avisarle de patrullas, ayudar con reportes pequeños.
 - **Qué le molesta (baja afinidad):** Interrogar a clientes frente a ella, ignorar sus reportes menores.

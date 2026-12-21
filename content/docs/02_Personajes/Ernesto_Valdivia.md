@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Ciudad · Bloque B — Vecinos, bar y comercio
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **17:00 – 21:00** | Departamento 3B | Cena temprano y vuelve al balcón. Si dejaste algo en tu puerta, ya sabe quién lo trajo. |
 
 - **Variante (día libre / evento):** Los domingos va a misa de las 10:00 y regresa con pan para ti, si lo has ayudado antes.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Sofía Mendoza](Sofia_Mendoza.md): Vecina de abajo
@@ -46,7 +46,7 @@
 
 - **Gancho de misión:** Alertas sobre autos sospechosos.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Vive en tu mismo edificio; la primera semana te reclama el volumen de la radio.
 - **Qué le agrada (sube afinidad):** Bajar la radio, saludarlo, traerle el pan o compras pesadas, escucharlo contar de su oficio.
 - **Qué le molesta (baja afinidad):** Ruido a deshoras, dejar la bicicleta en el pasillo, ignorarlo.

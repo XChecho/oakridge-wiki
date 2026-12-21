@@ -6,7 +6,7 @@
 - **Facción / Bloque:** Ciudad · Bloque C — Prensa, ayuntamiento, justicia y prisión
 - **Estado:** Activo / Desbloqueable
 
-> Ficha generada desde la biblia narrativa (`lore_visual/`). Lo marcado como *(propuesta nueva)* no existe en los docs canon previos y requiere aprobación.
+> Ficha generada desde la biblia narrativa (`lore_visual/`). Las ampliaciones que contiene fueron aprobadas como canon (2026-12-20).
 
 ---
 
@@ -33,7 +33,7 @@
 | **17:00 – 22:00** | Central de mensajería / Casa | Cobra el día, descansa y revisa el teléfono con miedo. No quiere hablar del arresto. |
 
 - **Variante (día libre / evento):** Tras el arresto: arraigo domiciliario o, si el caso sigue, visitas semanales a la fiscalía. Evita la bicicleta.
-- *Rutina propuesta; sujeta a ajuste con el calendario del juego (temporadas de 28 días).*
+- *Los horarios se ajustan al calendario del juego (estaciones de 28 días) y a los eventos.*
 
 ## 4. Relaciones y Arco
 - [Claire Bennett](Claire_Bennett.md): Aliada
@@ -46,7 +46,7 @@
 
 - **Gancho de misión:** Caso modelo de chivo expiatorio.
 
-### Relación con el protagonista *(propuesta)*
+### Relación con el protagonista
 - **Cómo se conocen:** Lo arrestan frente a ti con una mochila que no era suya.
 - **Qué le agrada (sube afinidad):** Escucharlo, revisar su caso con calma, no tratarlo como culpable.
 - **Qué le molesta (baja afinidad):** Mostrar prejuicio, ignorar sus explicaciones, interrogatorios largos.
