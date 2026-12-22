@@ -11,7 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { CHARACTERS_DIR, NON_CHARACTER_FILES, assetFolder, slugify } from '../src/lib/paths';
-import type { CharacterIndexEntry, Lore, Portrait } from '../src/lib/types';
+import type { CharacterIndexEntry, Lore, Portrait, SpriteSheet } from '../src/lib/types';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SOURCE = path.resolve(ROOT, process.env.PROYECTA_PATH ?? '../proyectA');
@@ -83,6 +83,46 @@ function sourceFiles(srcDir: string): Map<string, string> {
     }
   }
   return map;
+}
+
+/** Ancho y alto de un PNG (cabecera IHDR). */
+function pngSize(file: string): { w: number; h: number } {
+  const head = fs.readFileSync(file).subarray(16, 24);
+  return { w: head.readUInt32BE(0), h: head.readUInt32BE(4) };
+}
+
+const WALK_ROWS = ['Frente', 'Espalda', 'Derecha', 'Izquierda'];
+const RADIO_ROWS = ['Neutral', 'Alerta', 'Preocupada'];
+
+/** Hojas animables: caminata (celdas 64×96) y radio (celdas 128×128). */
+function collectSheets(folder: string): SpriteSheet[] {
+  const srcDir = path.join(SOURCE, 'assets', 'personajes', folder);
+  if (!fs.existsSync(srcDir)) return [];
+  const sheets: SpriteSheet[] = [];
+  const add = (src: string, out: string, label: string, fw: number, fh: number, rows: string[]) => {
+    const { w, h } = pngSize(src);
+    if (w % fw !== 0 || h !== fh * rows.length) fail(`Hoja con medidas inesperadas: ${src}`);
+    fs.mkdirSync(path.join(OUT_PUBLIC, folder), { recursive: true });
+    fs.copyFileSync(src, path.join(OUT_PUBLIC, folder, out));
+    sheets.push({ file: out, label, frameW: fw, frameH: fh, cols: w / fw, rows });
+  };
+
+  // v3 es una propuesta de proporciones en revisión: se muestra aparte, sin sustituir a v2.
+  const v3 = path.join(srcDir, 'v3');
+  const hasV3 = fs.existsSync(v3);
+  for (const [f, src] of sourceFiles(srcDir)) {
+    if (/_walk\.png$/i.test(f)) {
+      add(src, f, hasV3 ? 'Caminata (v2, actual)' : 'Caminata', 64, 96, WALK_ROWS);
+    } else if (/_radio\.png$/i.test(f)) {
+      add(src, f, 'Radio', 128, 128, RADIO_ROWS);
+    }
+  }
+  if (hasV3) {
+    for (const f of fs.readdirSync(v3).filter((n) => /_walk\.png$/i.test(n))) {
+      add(path.join(v3, f), `v3_${f}`, 'Caminata (v3, en revisión)', 64, 96, WALK_ROWS);
+    }
+  }
+  return sheets;
 }
 
 function collectPortraits(folder: string): { portraits: Portrait[]; sprite: string | null } {
@@ -165,6 +205,7 @@ function main(): void {
       folder,
       portraits,
       sprite,
+      sheets: collectSheets(folder),
     });
   }
   if (missing.length) fail(`Personajes sin ficha .md: ${missing.join(', ')}`);

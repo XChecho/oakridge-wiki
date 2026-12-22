@@ -205,3 +205,16 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
+
+/* Animación de hojas de sprites: --sheet-w es el ancho total de la hoja ya escalada. */
+.sprite-anim {
+  animation: sprite-run var(--sprite-duration) steps(var(--sprite-cols)) infinite;
+}
+@keyframes sprite-run {
+  from {
+    background-position-x: 0;
+  }
+  to {
+    background-position-x: calc(-1 * var(--sheet-w));
+  }
+}

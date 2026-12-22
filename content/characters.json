@@ -22,7 +22,35 @@
     "label": "civil neutral"
    }
   ],
-  "sprite": "char_prota_uniforme.png"
+  "sprite": "char_prota_uniforme.png",
+  "sheets": [
+   {
+    "file": "char_prota_uniforme_walk.png",
+    "label": "Caminata (v2, actual)",
+    "frameW": 64,
+    "frameH": 96,
+    "cols": 8,
+    "rows": [
+     "Frente",
+     "Espalda",
+     "Derecha",
+     "Izquierda"
+    ]
+   },
+   {
+    "file": "v3_char_prota_uniforme_walk.png",
+    "label": "Caminata (v3, en revisión)",
+    "frameW": 64,
+    "frameH": 96,
+    "cols": 8,
+    "rows": [
+     "Frente",
+     "Espalda",
+     "Derecha",
+     "Izquierda"
+    ]
+   }
+  ]
  },
  {
   "id": "02",
@@ -43,7 +71,22 @@
     "label": "neutral"
    }
   ],
-  "sprite": "char_miller_idle_down.png"
+  "sprite": "char_miller_idle_down.png",
+  "sheets": [
+   {
+    "file": "char_miller_walk.png",
+    "label": "Caminata",
+    "frameW": 64,
+    "frameH": 96,
+    "cols": 8,
+    "rows": [
+     "Frente",
+     "Espalda",
+     "Derecha",
+     "Izquierda"
+    ]
+   }
+  ]
  },
  {
   "id": "03",
@@ -64,7 +107,22 @@
     "label": "sonrisa_leve"
    }
   ],
-  "sprite": "char_vance_idle_down.png"
+  "sprite": "char_vance_idle_down.png",
+  "sheets": [
+   {
+    "file": "char_vance_walk.png",
+    "label": "Caminata",
+    "frameW": 64,
+    "frameH": 96,
+    "cols": 8,
+    "rows": [
+     "Frente",
+     "Espalda",
+     "Derecha",
+     "Izquierda"
+    ]
+   }
+  ]
  },
  {
   "id": "04",
@@ -85,7 +143,21 @@
     "label": "preocupada"
    }
   ],
-  "sprite": null
+  "sprite": null,
+  "sheets": [
+   {
+    "file": "char_elena_radio.png",
+    "label": "Radio",
+    "frameW": 128,
+    "frameH": 128,
+    "cols": 12,
+    "rows": [
+     "Neutral",
+     "Alerta",
+     "Preocupada"
+    ]
+   }
+  ]
  },
  {
   "id": "05",
@@ -93,7 +165,8 @@
   "file": "02_Personajes/Teniente_Harlan_Cole.md",
   "folder": "teniente_harlan_cole",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "06",
@@ -101,7 +174,8 @@
   "file": "02_Personajes/Mateo_Jenkins.md",
   "folder": "mateo_jenkins",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "07",
@@ -109,7 +183,8 @@
   "file": "02_Personajes/Ray_Kowalski.md",
   "folder": "ray_kowalski",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "08",
@@ -117,7 +192,8 @@
   "file": "02_Personajes/Priya_Nair.md",
   "folder": "priya_nair",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "09",
@@ -125,7 +201,8 @@
   "file": "02_Personajes/Gloria_Castellanos.md",
   "folder": "gloria_castellanos",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "10",
@@ -133,7 +210,8 @@
   "file": "02_Personajes/Derek_Shaw.md",
   "folder": "derek_shaw",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "11",
@@ -141,7 +219,8 @@
   "file": "02_Personajes/Samuel_Cho.md",
   "folder": "samuel_cho",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "12",
@@ -149,7 +228,8 @@
   "file": "02_Personajes/Amy_Bell.md",
   "folder": "amy_bell",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "13",
@@ -170,7 +250,22 @@
     "label": "preocupada"
    }
   ],
-  "sprite": "char_maya_idle_down.png"
+  "sprite": "char_maya_idle_down.png",
+  "sheets": [
+   {
+    "file": "char_maya_walk.png",
+    "label": "Caminata",
+    "frameW": 64,
+    "frameH": 96,
+    "cols": 8,
+    "rows": [
+     "Frente",
+     "Espalda",
+     "Derecha",
+     "Izquierda"
+    ]
+   }
+  ]
  },
  {
   "id": "14",
@@ -178,7 +273,8 @@
   "file": "02_Personajes/Sam_Morales.md",
   "folder": "sam_morales",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "15",
@@ -186,7 +282,8 @@
   "file": "02_Personajes/Rosa_Delgado.md",
   "folder": "rosa_delgado",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "16",
@@ -194,7 +291,8 @@
   "file": "02_Personajes/Lucas_Vance.md",
   "folder": "lucas_vance",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "17",
@@ -202,7 +300,8 @@
   "file": "02_Personajes/Ernesto_Valdivia.md",
   "folder": "ernesto_valdivia",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "18",
@@ -210,7 +309,8 @@
   "file": "02_Personajes/Sofia_Mendoza.md",
   "folder": "sofia_mendoza",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "19",
@@ -218,7 +318,8 @@
   "file": "02_Personajes/Nora_Hayes.md",
   "folder": "nora_hayes",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "20",
@@ -226,7 +327,8 @@
   "file": "02_Personajes/Leonard_Briggs.md",
   "folder": "leonard_briggs",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "21",
@@ -234,7 +336,8 @@
   "file": "02_Personajes/Arthur_Hayes.md",
   "folder": "arthur_hayes",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "22",
@@ -242,7 +345,8 @@
   "file": "02_Personajes/Brenda_Cho.md",
   "folder": "brenda_cho",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "23",
@@ -250,7 +354,8 @@
   "file": "02_Personajes/Al_Kowalczyk.md",
   "folder": "al_kowalczyk",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "24",
@@ -258,7 +363,8 @@
   "file": "02_Personajes/Martha_Higgins.md",
   "folder": "martha_higgins",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "25",
@@ -266,7 +372,8 @@
   "file": "02_Personajes/Claire_Bennett.md",
   "folder": "claire_bennett",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "26",
@@ -274,7 +381,8 @@
   "file": "02_Personajes/Frank_Donovan.md",
   "folder": "frank_donovan",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "27",
@@ -282,7 +390,8 @@
   "file": "02_Personajes/Richard_Holloway.md",
   "folder": "richard_holloway",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "28",
@@ -290,7 +399,8 @@
   "file": "02_Personajes/Vanessa_Ortiz.md",
   "folder": "vanessa_ortiz",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "29",
@@ -298,7 +408,8 @@
   "file": "02_Personajes/Julian_Thorne.md",
   "folder": "julian_thorne",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "30",
@@ -306,7 +417,8 @@
   "file": "02_Personajes/Walter_Vance_Pryce.md",
   "folder": "walter_vance_pryce",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "31",
@@ -314,7 +426,8 @@
   "file": "02_Personajes/Hector_Navarro.md",
   "folder": "hector_navarro",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "32",
@@ -322,7 +435,8 @@
   "file": "02_Personajes/Kevin_Park.md",
   "folder": "kevin_park",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "33",
@@ -330,7 +444,8 @@
   "file": "02_Personajes/Viktor_Kovacs.md",
   "folder": "viktor_kovacs",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "34",
@@ -338,7 +453,8 @@
   "file": "02_Personajes/Eddie_Vargas.md",
   "folder": "eddie_vargas",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "35",
@@ -346,7 +462,8 @@
   "file": "02_Personajes/Bruno_Silva.md",
   "folder": "bruno_silva",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "36",
@@ -354,7 +471,8 @@
   "file": "02_Personajes/Carla_Mendez.md",
   "folder": "carla_mendez",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "37",
@@ -362,7 +480,8 @@
   "file": "02_Personajes/Boris_Petrov.md",
   "folder": "boris_petrov",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "38",
@@ -370,7 +489,8 @@
   "file": "02_Personajes/Leo_Gomez.md",
   "folder": "leo_gomez",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "39",
@@ -378,7 +498,8 @@
   "file": "02_Personajes/Nino_Ferraro.md",
   "folder": "nino_ferraro",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "40",
@@ -386,7 +507,8 @@
   "file": "02_Personajes/Tasha_Quinn.md",
   "folder": "tasha_quinn",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "41",
@@ -394,7 +516,8 @@
   "file": "02_Personajes/Mateo_Salgado.md",
   "folder": "mateo_salgado",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "42",
@@ -402,7 +525,8 @@
   "file": "02_Personajes/Toby_Reyes.md",
   "folder": "toby_reyes",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "43",
@@ -410,7 +534,8 @@
   "file": "02_Personajes/Iris_Solis.md",
   "folder": "iris_solis",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "44",
@@ -418,7 +543,8 @@
   "file": "02_Personajes/Omar_Delgado.md",
   "folder": "omar_delgado",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "45",
@@ -426,7 +552,8 @@
   "file": "02_Personajes/Sonia_Krane.md",
   "folder": "sonia_krane",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "46",
@@ -434,7 +561,8 @@
   "file": "02_Personajes/Felix_Cordero.md",
   "folder": "felix_cordero",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "47",
@@ -442,7 +570,8 @@
   "file": "02_Personajes/Javi_Morales.md",
   "folder": "javi_morales",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "48",
@@ -450,7 +579,8 @@
   "file": "02_Personajes/Nadia_Sterling.md",
   "folder": "nadia_sterling",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "49",
@@ -458,7 +588,8 @@
   "file": "02_Personajes/Marcus_Kerr.md",
   "folder": "marcus_kerr",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "50",
@@ -466,7 +597,8 @@
   "file": "02_Personajes/Sombra_Kael.md",
   "folder": "sombra_kael",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "51",
@@ -474,7 +606,8 @@
   "file": "02_Personajes/Chloe_Vance_Noel.md",
   "folder": "chloe_vance_noel",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "52",
@@ -482,7 +615,8 @@
   "file": "02_Personajes/Arthur_Moreau.md",
   "folder": "arthur_moreau",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "53",
@@ -490,7 +624,8 @@
   "file": "02_Personajes/Liam_Mercer.md",
   "folder": "liam_mercer",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "54",
@@ -498,7 +633,8 @@
   "file": "02_Personajes/Dante_Briggs.md",
   "folder": "dante_briggs",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "55",
@@ -506,7 +642,8 @@
   "file": "02_Personajes/Rory_Hale.md",
   "folder": "rory_hale",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "56",
@@ -514,7 +651,8 @@
   "file": "02_Personajes/Milo_Boone.md",
   "folder": "milo_boone",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "57",
@@ -522,7 +660,8 @@
   "file": "02_Personajes/Greta_Vance.md",
   "folder": "greta_vance",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "58",
@@ -530,7 +669,8 @@
   "file": "02_Personajes/Brett_Mercer.md",
   "folder": "brett_mercer",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "59",
@@ -538,7 +678,8 @@
   "file": "02_Personajes/Tina_Navarro.md",
   "folder": "tina_navarro",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  },
  {
   "id": "60",
@@ -546,6 +687,7 @@
   "file": "02_Personajes/Elias_Vance.md",
   "folder": "elias_vance",
   "portraits": [],
-  "sprite": null
+  "sprite": null,
+  "sheets": []
  }
 ]

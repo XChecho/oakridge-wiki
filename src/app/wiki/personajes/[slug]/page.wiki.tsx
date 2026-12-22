@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { SpriteViewer } from '@/components/SpriteViewer';
 import { FactionBadge } from '@/components/FactionBadge';
 import { Markdown } from '@/components/Markdown';
 import { Portrait } from '@/components/Portrait';
@@ -75,6 +76,14 @@ export default async function CharacterPage({ params }: { params: Promise<Params
             </span>
           </div>
         )}
+        {entry.sheets.map((sheet) => (
+          <SpriteViewer
+            key={sheet.file}
+            name={c.n}
+            src={asset(`/personajes/${entry.folder}/${sheet.file}`)}
+            sheet={sheet}
+          />
+        ))}
         <dl className="panel grid gap-2 p-4 text-sm">
           <Row k="N.º" v={`#${c.id}`} />
           <Row k="Rol" v={c.rol} />

@@ -98,6 +98,16 @@ export interface Portrait {
   label: string;
 }
 
+export interface SpriteSheet {
+  file: string;
+  label: string;
+  frameW: number;
+  frameH: number;
+  cols: number;
+  /** Nombre de cada fila de la hoja (dirección o estado). */
+  rows: string[];
+}
+
 export interface CharacterIndexEntry {
   id: string;
   slug: string;
@@ -107,4 +117,5 @@ export interface CharacterIndexEntry {
   folder: string;
   portraits: Portrait[];
   sprite: string | null;
+  sheets: SpriteSheet[];
 }
