@@ -118,4 +118,6 @@ export interface CharacterIndexEntry {
   portraits: Portrait[];
   sprite: string | null;
   sheets: SpriteSheet[];
+  /** Versiones del armario por capas disponibles (p. ej. `v2`, `v3`). */
+  wardrobe: string[];
 }

@@ -50,6 +50,10 @@
      "Izquierda"
     ]
    }
+  ],
+  "wardrobe": [
+   "v2",
+   "v3"
   ]
  },
  {
@@ -86,7 +90,8 @@
      "Izquierda"
     ]
    }
-  ]
+  ],
+  "wardrobe": []
  },
  {
   "id": "03",
@@ -122,7 +127,8 @@
      "Izquierda"
     ]
    }
-  ]
+  ],
+  "wardrobe": []
  },
  {
   "id": "04",
@@ -157,7 +163,8 @@
      "Preocupada"
     ]
    }
-  ]
+  ],
+  "wardrobe": []
  },
  {
   "id": "05",
@@ -166,7 +173,8 @@
   "folder": "teniente_harlan_cole",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "06",
@@ -175,7 +183,8 @@
   "folder": "mateo_jenkins",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "07",
@@ -184,7 +193,8 @@
   "folder": "ray_kowalski",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "08",
@@ -193,7 +203,8 @@
   "folder": "priya_nair",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "09",
@@ -202,7 +213,8 @@
   "folder": "gloria_castellanos",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "10",
@@ -211,7 +223,8 @@
   "folder": "derek_shaw",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "11",
@@ -220,7 +233,8 @@
   "folder": "samuel_cho",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "12",
@@ -229,7 +243,8 @@
   "folder": "amy_bell",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "13",
@@ -265,7 +280,8 @@
      "Izquierda"
     ]
    }
-  ]
+  ],
+  "wardrobe": []
  },
  {
   "id": "14",
@@ -274,7 +290,8 @@
   "folder": "sam_morales",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "15",
@@ -283,7 +300,8 @@
   "folder": "rosa_delgado",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "16",
@@ -292,7 +310,8 @@
   "folder": "lucas_vance",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "17",
@@ -301,7 +320,8 @@
   "folder": "ernesto_valdivia",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "18",
@@ -310,7 +330,8 @@
   "folder": "sofia_mendoza",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "19",
@@ -319,7 +340,8 @@
   "folder": "nora_hayes",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "20",
@@ -328,7 +350,8 @@
   "folder": "leonard_briggs",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "21",
@@ -337,7 +360,8 @@
   "folder": "arthur_hayes",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "22",
@@ -346,7 +370,8 @@
   "folder": "brenda_cho",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "23",
@@ -355,7 +380,8 @@
   "folder": "al_kowalczyk",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "24",
@@ -364,7 +390,8 @@
   "folder": "martha_higgins",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "25",
@@ -373,7 +400,8 @@
   "folder": "claire_bennett",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "26",
@@ -382,7 +410,8 @@
   "folder": "frank_donovan",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "27",
@@ -391,7 +420,8 @@
   "folder": "richard_holloway",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "28",
@@ -400,7 +430,8 @@
   "folder": "vanessa_ortiz",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "29",
@@ -409,7 +440,8 @@
   "folder": "julian_thorne",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "30",
@@ -418,7 +450,8 @@
   "folder": "walter_vance_pryce",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "31",
@@ -427,7 +460,8 @@
   "folder": "hector_navarro",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "32",
@@ -436,7 +470,8 @@
   "folder": "kevin_park",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "33",
@@ -445,7 +480,8 @@
   "folder": "viktor_kovacs",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "34",
@@ -454,7 +490,8 @@
   "folder": "eddie_vargas",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "35",
@@ -463,7 +500,8 @@
   "folder": "bruno_silva",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "36",
@@ -472,7 +510,8 @@
   "folder": "carla_mendez",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "37",
@@ -481,7 +520,8 @@
   "folder": "boris_petrov",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "38",
@@ -490,7 +530,8 @@
   "folder": "leo_gomez",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "39",
@@ -499,7 +540,8 @@
   "folder": "nino_ferraro",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "40",
@@ -508,7 +550,8 @@
   "folder": "tasha_quinn",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "41",
@@ -517,7 +560,8 @@
   "folder": "mateo_salgado",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "42",
@@ -526,7 +570,8 @@
   "folder": "toby_reyes",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "43",
@@ -535,7 +580,8 @@
   "folder": "iris_solis",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "44",
@@ -544,7 +590,8 @@
   "folder": "omar_delgado",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "45",
@@ -553,7 +600,8 @@
   "folder": "sonia_krane",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "46",
@@ -562,7 +610,8 @@
   "folder": "felix_cordero",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "47",
@@ -571,7 +620,8 @@
   "folder": "javi_morales",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "48",
@@ -580,7 +630,8 @@
   "folder": "nadia_sterling",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "49",
@@ -589,7 +640,8 @@
   "folder": "marcus_kerr",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "50",
@@ -598,7 +650,8 @@
   "folder": "sombra_kael",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "51",
@@ -607,7 +660,8 @@
   "folder": "chloe_vance_noel",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "52",
@@ -616,7 +670,8 @@
   "folder": "arthur_moreau",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "53",
@@ -625,7 +680,8 @@
   "folder": "liam_mercer",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "54",
@@ -634,7 +690,8 @@
   "folder": "dante_briggs",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "55",
@@ -643,7 +700,8 @@
   "folder": "rory_hale",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "56",
@@ -652,7 +710,8 @@
   "folder": "milo_boone",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "57",
@@ -661,7 +720,8 @@
   "folder": "greta_vance",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "58",
@@ -670,7 +730,8 @@
   "folder": "brett_mercer",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "59",
@@ -679,7 +740,8 @@
   "folder": "tina_navarro",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  },
  {
   "id": "60",
@@ -688,6 +750,7 @@
   "folder": "elias_vance",
   "portraits": [],
   "sprite": null,
-  "sheets": []
+  "sheets": [],
+  "wardrobe": []
  }
 ]

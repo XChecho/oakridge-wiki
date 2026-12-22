@@ -125,6 +125,28 @@ function collectSheets(folder: string): SpriteSheet[] {
   return sheets;
 }
 
+/** Capas del armario civil (512×576: 8 columnas × 6 filas), por versión de proporciones. */
+function collectWardrobe(folder: string): string[] {
+  const base = path.join(SOURCE, 'assets', 'personajes', folder);
+  const sources: [string, string][] = [
+    ['v2', path.join(base, 'armario', 'animado')],
+    ['v3', path.join(base, 'v3', 'civil')],
+  ];
+  const versions: string[] = [];
+  for (const [version, dir] of sources) {
+    if (!fs.existsSync(dir)) continue;
+    const out = path.join(OUT_PUBLIC, folder, 'armario', version);
+    fs.mkdirSync(out, { recursive: true });
+    for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.png'))) {
+      const { w, h } = pngSize(path.join(dir, f));
+      if (w !== 512 || h !== 576) fail(`Capa con medidas inesperadas: ${path.join(dir, f)}`);
+      fs.copyFileSync(path.join(dir, f), path.join(out, f));
+    }
+    versions.push(version);
+  }
+  return versions;
+}
+
 function collectPortraits(folder: string): { portraits: Portrait[]; sprite: string | null } {
   const srcDir = path.join(SOURCE, 'assets', 'personajes', folder);
   if (!fs.existsSync(srcDir)) return { portraits: [], sprite: null };
@@ -206,6 +228,7 @@ function main(): void {
       portraits,
       sprite,
       sheets: collectSheets(folder),
+      wardrobe: collectWardrobe(folder),
     });
   }
   if (missing.length) fail(`Personajes sin ficha .md: ${missing.join(', ')}`);

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { SpriteViewer } from '@/components/SpriteViewer';
+import { Wardrobe } from '@/components/Wardrobe';
 import { FactionBadge } from '@/components/FactionBadge';
 import { Markdown } from '@/components/Markdown';
 import { Portrait } from '@/components/Portrait';
@@ -84,6 +85,13 @@ export default async function CharacterPage({ params }: { params: Promise<Params
             sheet={sheet}
           />
         ))}
+        {entry.wardrobe.length > 0 && (
+          <Wardrobe
+            name={c.n}
+            base={asset(`/personajes/${entry.folder}/armario`)}
+            versions={entry.wardrobe}
+          />
+        )}
         <dl className="panel grid gap-2 p-4 text-sm">
           <Row k="N.º" v={`#${c.id}`} />
           <Row k="Rol" v={c.rol} />

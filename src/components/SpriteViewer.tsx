@@ -1,19 +1,10 @@
 'use client';
 
-import { useState, useSyncExternalStore, type CSSProperties } from 'react';
+import type { CSSProperties } from 'react';
+import { usePlayback } from './usePlayback';
 import type { SpriteSheet } from '@/lib/types';
 
 const FPS = 10;
-const MOTION = '(prefers-reduced-motion: reduce)';
-
-function subscribeMotion(onChange: () => void): () => void {
-  const mq = window.matchMedia(MOTION);
-  mq.addEventListener('change', onChange);
-  return () => mq.removeEventListener('change', onChange);
-}
-
-const readMotion = () => window.matchMedia(MOTION).matches;
-
 export interface SpriteViewerProps {
   name: string;
   src: string;
@@ -21,10 +12,7 @@ export interface SpriteViewerProps {
 }
 
 export function SpriteViewer({ name, src, sheet }: SpriteViewerProps) {
-  const reduced = useSyncExternalStore(subscribeMotion, readMotion, () => false);
-  // Con movimiento reducido arranca en pausa; el botón permite reproducir igualmente.
-  const [choice, setChoice] = useState<boolean | null>(null);
-  const playing = choice ?? !reduced;
+  const [playing, togglePlaying] = usePlayback();
 
   const w = sheet.frameW;
   const h = sheet.frameH;
@@ -36,7 +24,7 @@ export function SpriteViewer({ name, src, sheet }: SpriteViewerProps) {
         <span className="text-muted tracking-wide">{sheet.label}</span>
         <button
           type="button"
-          onClick={() => setChoice(!playing)}
+          onClick={togglePlaying}
           aria-label={`${playing ? 'Pausar' : 'Reproducir'} ${sheet.label} de ${name}`}
           className="border-line bg-surface-2 hover:text-accent border-2 px-2 py-0.5 uppercase"
         >
