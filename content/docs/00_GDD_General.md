@@ -9,7 +9,7 @@
 
 ## 1. Concepto Central
 
-Eres un nuevo recluta que ingresa a la policía de una ciudad estadounidense de tamaño medio (**Oakridge**). El juego combina **dos vidas en paralelo**:
+Eres un nuevo recluta que ingresa a la policía de una ciudad estadounidense de tamaño medio (**Oakridge**). El título alude a **Copper Hill**, el barrio residencial de las laderas del noroeste. El juego combina **dos vidas en paralelo**:
 
 1. **El Turno Policial:** Conducir patrullas y camionetas, atender emergencias por radio, usar herramientas progresivas (desde gas pimienta hasta armas largas en casos extremos), leer derechos, arrestar sospechosos y hacer el papeleo real.
 2. **La Vida Personal y Progresión RPG:** Al terminar el turno, te quitas el uniforme. Administras tu sueldo, mejoras tu departamento, entrenas tus atributos, construyes amistades o rivalidades con vecinos y compañeros, y decides qué tipo de policía quieres ser.

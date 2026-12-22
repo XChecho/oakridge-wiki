@@ -19,6 +19,7 @@
 
 ### 🏡 3. Suburbios / Oakwood Residencial (Norte)
 - **Edificios clave:** Casas familiares, escuela primaria, parque municipal, gimnasio comunitario.
+- **Barrio Copper Hill (laderas del noroeste):** la colina residencial que da nombre al juego. Subbarrio de Oakwood, no un distrito aparte (decidido 2026-12-22). Abierto: el departamento del protagonista está hoy en el Distrito Central; decidir si se mantiene allí o se traslada a Copper Hill.
 - **Crímenes habituales:** Robos a casas vacías, disputas vecinales, exceso de velocidad en zona escolar, personas perdidas.
 
 ### 🏭 4. Zona Industrial y Muelles (Sur)

@@ -6,6 +6,8 @@ El centro tiene 16 manzanas en cuatro filas, numeradas de oeste a este desde el 
 
 ![Plano aprobado](Oakridge_04.png)
 
+> **Copper Hill** es el nombre del barrio de las laderas residenciales del noroeste (subbarrio de Oakwood). El resto de Oakwood conserva su nombre. El departamento del protagonista sigue en M02 (Distrito Central); trasladarlo a Copper Hill queda como decisión abierta.
+
 ## Qué define cada referencia
 
 - El mapa fija la distribución general. Los edificios dibujados son ilustrativos. La trama y los atajos se ajustarán al probar el movimiento. Las medidas anteriores de 80 × 60 y 160 × 160 quedan como antecedentes.
