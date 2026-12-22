@@ -6,7 +6,7 @@ El centro tiene 16 manzanas en cuatro filas, numeradas de oeste a este desde el 
 
 ![Plano aprobado](Oakridge_04.png)
 
-> **Copper Hill** es el nombre del barrio de las laderas residenciales del noroeste (subbarrio de Oakwood). El resto de Oakwood conserva su nombre. El departamento del protagonista sigue en M02 (Distrito Central); trasladarlo a Copper Hill queda como decisión abierta.
+> **Copper Hill** es el nombre del barrio de las laderas residenciales del noroeste (subbarrio de Oakwood). El resto de Oakwood conserva su nombre. El departamento del protagonista está en Copper Hill (decidido 2026-12-22). Para no alterar el mapa ni la fachada ya hecha, el edificio de apartamentos se mantiene en M02, que pasa a ser la entrada del barrio desde el centro; las laderas se extienden al noroeste de M01 y M02.
 
 ## Qué define cada referencia
 
@@ -36,4 +36,4 @@ Copiar esta ficha en la carpeta de referencias antes de diseñar. Adjuntar el ma
 
 [Catálogo y medidas](../../assets/escenarios/edificios/LEEME.md) · [Lámina de referencia](../arte/exteriores_01.png)
 
-La comisaría B se adaptó a la M12 con el garaje a la derecha. El Diner ocupa el lado norte de M09 y el apartamento del protagonista se propone en M02. Las medidas del registro para estas tres filas corresponden a la fachada, no a la manzana completa. Las tres adaptaciones quedan pendientes de revisión a escala de juego.
+La comisaría B se adaptó a la M12 con el garaje a la derecha. El Diner ocupa el lado norte de M09 y el apartamento del protagonista se propone en M02 (puerta de Copper Hill). Las medidas del registro para estas tres filas corresponden a la fachada, no a la manzana completa. Las tres adaptaciones quedan pendientes de revisión a escala de juego.

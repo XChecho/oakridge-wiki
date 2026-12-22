@@ -1,6 +1,6 @@
 # Plano del Mundo Abierto — Distrito Central (Zona MVP)
 
-> Distribución vigente en el [Plano maestro 04](Plano_Maestro_04.md). El exterior de este documento queda como antecedente. Se conservan las referencias de interiores.
+> Distribución vigente en el [Plano maestro 04](Plano_Maestro_04.md). El exterior de este documento queda como antecedente. El departamento del protagonista está ahora en el barrio Copper Hill, en el borde noroeste (ver Plano maestro 04); el interior descrito aquí sigue vigente. Se conservan las referencias de interiores.
 
 > **Escala base:** Cada celda (`tile`) mide **`32 x 32 px`**.
 > **Tamaño del mapa exterior MVP (Distrito Central):** **`80 x 60 tiles`** (`2560 x 1920 px`), equivalente a unas **4 pantallas de ancho × 5 pantallas de alto** en cámara base `640 x 360 px`. Es lo bastante amplio para conducir el **Sedán Patrulla** y hacer persecuciones, pero lo bastante compacto para recorrerlo a pie en tu vida personal.

@@ -11,9 +11,9 @@
 - **Título:** *Copper Hill* (nombre de código: *Proyecto A*; la ciudad sigue siendo Oakridge)
 - **Género y Referentes:** RPG policial + Simulador de vida en **2D Pixel Art (`32 x 32 px`)** estilo *Stardew Valley*, con estructura de carrera policial inspirada en *The Rookie*, patrullaje de *The Precinct* / *Beat Cop* e investigación ligera.
 - **Ciudad:** **Oakridge**, ciudad estadounidense mediana de 5 zonas conectadas:
-  1. **Distrito Central (Downtown):** Comisaría Central OPD, Ayuntamiento, Tu Departamento, *Oakridge Diner*, Bar *El Ancla*, Banco, Museo, Joyería, Parque/Estadio y Esquina Caliente Sur.
+  1. **Distrito Central (Downtown):** Comisaría Central OPD, Ayuntamiento, *Oakridge Diner*, Bar *El Ancla*, Banco, Museo, Joyería, Parque/Estadio y Esquina Caliente Sur.
   2. **Campus de la Academia (Este):** Prólogo jugable (4 módulos) y centro de entrenamiento libre.
-  3. **Suburbios Oakwood (Norte):** Residencias, escuela primaria, gimnasio comunitario. Incluye el barrio **Copper Hill** (laderas del noroeste) que da nombre al juego.
+  3. **Suburbios Oakwood (Norte):** Residencias, escuela primaria, gimnasio comunitario. Incluye el barrio **Copper Hill** (laderas del noroeste) que da nombre al juego y donde está el departamento del protagonista.
   4. **Zona Industrial y Muelles (Sur):** Bodegas viejas, puerto, Taller Mecánico de Sam Morales.
   5. **Carretera Rural, Bosque y Prisión Estatal de Blackwood (Oeste):** Convoyes penitenciarios, fugas y cabañas aisladas.
 - **Estructura Temporal (Versión 1 = campaña base de 5 años; el juego es continuo y no termina en el Año 5):**

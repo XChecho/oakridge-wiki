@@ -9,7 +9,7 @@
 ## 1. Distritos y Zonas Principales
 
 ### 🏛️ 1. Distrito Central (Downtown)
-- **Edificios clave:** Comisaría Central de Oakridge, Ayuntamiento, Departamento del Jugador, *Diner* 24h, Banco local y tiendas.
+- **Edificios clave:** Comisaría Central de Oakridge, Ayuntamiento, *Diner* 24h, Banco local y tiendas.
 - **Tráfico y ambiente:** Calles anchas con semáforos, peatones constantes de día.
 - **Crímenes habituales:** Hurtos en tiendas, infracciones de tráfico, carteristas en eventos, discusiones en bares de noche.
 
@@ -19,7 +19,7 @@
 
 ### 🏡 3. Suburbios / Oakwood Residencial (Norte)
 - **Edificios clave:** Casas familiares, escuela primaria, parque municipal, gimnasio comunitario.
-- **Barrio Copper Hill (laderas del noroeste):** la colina residencial que da nombre al juego. Subbarrio de Oakwood, no un distrito aparte (decidido 2026-12-22). Abierto: el departamento del protagonista está hoy en el Distrito Central; decidir si se mantiene allí o se traslada a Copper Hill.
+- **Barrio Copper Hill (laderas del noroeste):** la colina residencial que da nombre al juego. Subbarrio de Oakwood, no un distrito aparte (decidido 2026-12-22). Es el **hogar del protagonista**: su departamento está aquí (decidido 2026-12-22), en el edificio de apartamentos que comparte con Maya Lin y Don Ernesto. Queda en el borde noroeste del centro, a pocos minutos a pie del Diner y la comisaría.
 - **Crímenes habituales:** Robos a casas vacías, disputas vecinales, exceso de velocidad en zona escolar, personas perdidas.
 
 ### 🏭 4. Zona Industrial y Muelles (Sur)

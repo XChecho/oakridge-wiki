@@ -1,7 +1,7 @@
 # Protagonista (El Novato / Placa #408)
 
 - **Rol:** Jugador (Oficial de Policía en formación → Oficial → Detective)
-- **Vivienda inicial:** Departamento pequeño en el Distrito Central (alquiler mensual/quincenal).
+- **Vivienda inicial:** Departamento pequeño en el barrio **Copper Hill** (laderas del noroeste, Oakwood), en el borde del Distrito Central (alquiler mensual/quincenal).
 - **Carpeta de assets:** `assets/personajes/protagonista/`
 
 ---

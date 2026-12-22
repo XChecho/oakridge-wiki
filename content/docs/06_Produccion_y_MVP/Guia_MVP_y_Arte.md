@@ -9,7 +9,7 @@
 En lugar de construir los 5 años y 5 distritos de golpe, el **MVP** demuestra el bucle completo del juego en pequeño:
 
 - **Contenido temporal:** **3 días jugables de Primavera (Año 1)** (o Prólogo corto + Día 1 y 2).
-- **Mapa abierto MVP:** **Distrito Central (bloque compacto)** + **3 interiores** (Tu Departamento, Comisaría Central, *Oakridge Diner*).
+- **Mapa abierto MVP:** **Distrito Central (bloque compacto)** + **3 interiores** (Tu Departamento en Copper Hill, Comisaría Central, *Oakridge Diner*). El edificio queda en el borde noroeste del bloque compacto, así que el MVP no necesita un mapa extra.
 - **Elenco MVP (5 personajes):** Protagonista (uniforme y civil), Sargento Vance (FTO), Capitán Miller, Maya Lin y 2–3 civiles/sospechosos genéricos (con variación de color).
 - **Vehículo MVP:** 1 **Sedán Patrulla** funcional (subir/bajar, conducir, sirena; la camioneta 4x4 queda para desbloqueo posterior).
 - **Herramientas MVP:** Radio (llamados de Elena), Gas Pimienta, Esposas + Derechos Miranda, y Papeleo rápido al final del turno.
