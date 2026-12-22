@@ -10,8 +10,8 @@ export interface ExternalLink {
 }
 
 export const site = {
-  name: 'Oakridge PD',
-  /** Título provisional del juego (ver GDD). */
+  name: 'Copper Hill',
+  /** Título del juego (definido 2026-12-22; «Proyecto A» es el nombre de código). */
   tagline: 'Patrulla de día. Vive de noche. Una ciudad que respira y no se detiene.',
   description:
     'RPG policial 2D en pixel art con el ritmo de un simulador de vida: patrullas, radio, papeleo real y una vida fuera de servicio en la ciudad de Oakridge. En desarrollo con Godot 4.',

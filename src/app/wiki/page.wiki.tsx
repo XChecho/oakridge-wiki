@@ -32,7 +32,7 @@ export default function Home() {
     <div className="grid gap-10">
       <section>
         <p className="text-amber font-mono text-xs tracking-widest uppercase">Proyecto A</p>
-        <h1 className="text-4xl font-bold sm:text-5xl">Oakridge PD</h1>
+        <h1 className="text-4xl font-bold sm:text-5xl">Copper Hill</h1>
         <p className="text-muted mt-3 max-w-2xl text-lg">
           Wiki de consulta del RPG policial 2D pixel art: personajes, pandillas, historias y
           documentos de diseño en un solo lugar. Un juego continuo (la campaña base cubre cinco

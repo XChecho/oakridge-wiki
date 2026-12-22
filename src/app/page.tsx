@@ -689,8 +689,7 @@ export default function Landing() {
                 Sigue el <span className="text-amber">desarrollo</span>
               </h2>
               <p className="text-muted mx-auto mt-5 max-w-xl text-lg">
-                Proyecto en desarrollo activo con Godot 4. El título es provisional y el contenido
-                puede cambiar.
+                Proyecto en desarrollo activo con Godot 4. El contenido puede cambiar.
               </p>
               <div className="mt-9 flex flex-wrap justify-center gap-4">
                 {site.links.map((l) => (
@@ -728,7 +727,7 @@ export default function Landing() {
       </main>
       <div className="hazard" aria-hidden="true" />
       <footer className="text-muted mx-auto max-w-6xl px-4 py-10 font-mono text-xs">
-        {site.name} · título provisional · {site.status.toLowerCase()}.
+        {site.name} · {site.status.toLowerCase()}.
       </footer>
     </div>
   );

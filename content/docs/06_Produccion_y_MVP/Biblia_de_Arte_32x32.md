@@ -1,4 +1,4 @@
-# Biblia de Arte Pixel Art (`32 x 32 px`) — Oakridge PD
+# Biblia de Arte Pixel Art (`32 x 32 px`) — Copper Hill
 
 > **Objetivo:** Esta guía fija todas las reglas visuales para que cualquier sprite, tileset, retrato o vehículo que se dibuje o genere encaje al 100% dentro de **Godot 4** sin mezclar estilos ni proporciones.
 

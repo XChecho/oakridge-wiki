@@ -15,7 +15,7 @@ export function Header() {
     <header className="border-line bg-surface/95 sticky top-0 z-20 border-b-2 backdrop-blur">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
         <Link href="/wiki/" className="font-mono text-sm font-bold tracking-widest uppercase">
-          <span className="text-amber">★</span> Oakridge PD{' '}
+          <span className="text-amber">★</span> Copper Hill{' '}
           <span className="text-muted">/ wiki</span>
         </Link>
         <nav aria-label="Principal" className="flex flex-wrap gap-1 text-sm">

@@ -8,7 +8,7 @@
 
 ## 1. Contexto General del Juego (Lo que se va a construir)
 
-- **Título provisional:** *Proyecto A — Oakridge PD*
+- **Título:** *Copper Hill* (nombre de código: *Proyecto A*; la ciudad sigue siendo Oakridge)
 - **Género y Referentes:** RPG policial + Simulador de vida en **2D Pixel Art (`32 x 32 px`)** estilo *Stardew Valley*, con estructura de carrera policial inspirada en *The Rookie*, patrullaje de *The Precinct* / *Beat Cop* e investigación ligera.
 - **Ciudad:** **Oakridge**, ciudad estadounidense mediana de 5 zonas conectadas:
   1. **Distrito Central (Downtown):** Comisaría Central OPD, Ayuntamiento, Tu Departamento, *Oakridge Diner*, Bar *El Ancla*, Banco, Museo, Joyería, Parque/Estadio y Esquina Caliente Sur.

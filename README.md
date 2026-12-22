@@ -1,6 +1,6 @@
-# Oakridge PD — Landing y Wiki
+# Copper Hill — Landing y Wiki
 
-Sitio estático de **Proyecto A — Oakridge PD** (RPG policial 2D pixel art, Godot 4) con dos partes:
+Sitio estático de **Proyecto A — Copper Hill** (RPG policial 2D pixel art, Godot 4) con dos partes:
 
 - **`/` — Landing promocional pública:** premisa, bucle diario, carrera, ciudad, facciones (sin spoilers), reparto con arte y paleta.
 - **`/wiki` — Wiki interna:** 60 personajes con ficha y arte, pandillas, 16 historias de NPC, grafo de relaciones, cronología y todos los documentos de diseño. Contiene spoilers, está marcada `noindex` y se puede excluir del build público.

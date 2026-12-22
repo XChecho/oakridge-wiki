@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'es_ES',
     images: [
-      { url: '/og.png', width: 512, height: 512, alt: 'Retrato del protagonista de Oakridge PD' },
+      { url: '/og.png', width: 512, height: 512, alt: 'Retrato del protagonista de Copper Hill' },
     ],
   },
   twitter: {

@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Wiki de consulta de Proyecto A — Oakridge PD (RPG policial 2D pixel art, Godot 4).",
+  "description": "Wiki de consulta de Proyecto A — Copper Hill (RPG policial 2D pixel art, Godot 4).",
   "engines": {
     "node": ">=20.9"
   },

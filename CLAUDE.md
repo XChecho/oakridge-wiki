@@ -4,7 +4,7 @@ Guía para agentes que trabajen en este repo. Idioma de comunicación y de conte
 
 ## Qué es
 
-Sitio estático con dos partes: **landing promocional pública** (`/`) y **wiki interna** (`/wiki`). La wiki estática (Next.js `output: 'export'`) que consulta el contenido de narrativa y personajes del juego **Proyecto A — Oakridge PD**. **No es la fuente de verdad del contenido**: la fuente es el repo `proyectA` (`docs/`, `docs/01_Historia_y_Guion/lore_visual/`, `assets/personajes/`). Este repo solo lo sincroniza y lo presenta.
+Sitio estático con dos partes: **landing promocional pública** (`/`) y **wiki interna** (`/wiki`). La wiki estática (Next.js `output: 'export'`) que consulta el contenido de narrativa y personajes del juego **Proyecto A — Copper Hill**. **No es la fuente de verdad del contenido**: la fuente es el repo `proyectA` (`docs/`, `docs/01_Historia_y_Guion/lore_visual/`, `assets/personajes/`). Este repo solo lo sincroniza y lo presenta.
 
 ## Reglas
 

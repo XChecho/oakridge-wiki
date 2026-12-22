@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Header } from '@/components/Header';
 
 export const metadata: Metadata = {
-  title: { default: 'Wiki', template: '%s · Wiki Oakridge PD' },
+  title: { default: 'Wiki', template: '%s · Wiki Copper Hill' },
   robots: { index: false, follow: false },
 };
 

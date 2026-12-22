@@ -1,6 +1,6 @@
 # 00 — Documento de Diseño General (GDD)
 
-> **Título provisional:** *Proyecto A* (Oakridge PD / Thin Blue Season)
+> **Título:** *Copper Hill* (definido 2026-12-22; *Proyecto A* es el nombre de código). La ciudad del juego sigue llamándose Oakridge.
 > **Género:** Simulador de vida policial + RPG 2D Pixel Art (Vista Top-Down)
 > **Motor:** Godot 4.x (GDScript)
 > **Inspiración principal:** Estructura diaria/estacional de *Stardew Valley* + patrullaje de *The Precinct* / *Beat Cop* + investigación ligera de *LA Noire*.
